@@ -34,6 +34,10 @@ The pipeline generates seeded CSVs into `data/`, scores them with the `src/`
 engine, and writes validated JSON payloads into `web/public/data/`. In the
 running app, click **Refresh data** to re-pull the JSON without a reload.
 
+Both folders are tracked in git and dates are anchored to the day you run it, so
+expect a large diff; `git checkout -- data web/public/data` discards it. To keep
+a rebuild, finish on `current`: `--all-scenarios` leaves `data/` on `crisis`.
+
 ## Run the web app
 
 ```bash
@@ -65,5 +69,5 @@ does no scoring, so testing the Python contract locks the numbers everywhere.
 - **Dashboards (decision surface):** Health, Patterns, Clusters, Workforce,
   Capacity — curated views that say what to do next.
 - **Workbench (audit surface):** `/workbench` — the same payload as raw
-  sortable/filterable tables with CSV/JSON export of the filtered rows, so any
-  dashboard figure can be verified against its source collection.
+  sortable/filterable tables with CSV/JSON export of the filtered rows, for
+  checking dashboard figures against the rows behind them.

@@ -14,12 +14,14 @@ data/*.csv ──▶ src/ scoring engine ──▶ web/public/data/data-{scenari
 1. **Generate** — `src/generate_data.py` emits seeded synthetic CSVs into
    `data/` for one of three scenarios (`healthy` / `current` / `crisis`). The
    seed makes every scenario independently reproducible.
-2. **Score** — the `src/` engine (`metrics`, `rules`, `escalation_patterns`,
-   `escalation_semantic_clusters`, `workforce_quality`, `capacity_forecast`,
-   plus the deterministic briefing generators) turns raw rows into KPIs, risk
-   scores, recurrence patterns, and forecasts. These modules accept DataFrames
-   and return scored results — no I/O, no framework coupling — and are guarded
-   by the pytest suite in `tests/`.
+2. **Score** — the `src/` engine (`metrics`, `escalation_patterns`,
+   `escalation_semantic_clusters`, `workforce_quality`, `capacity_forecast`)
+   turns raw rows into KPIs, risk scores, recurrence patterns, semantic
+   clusters, and forecasts. These modules accept DataFrames and return scored
+   results — no I/O, no framework coupling — and are guarded by the pytest
+   suite in `tests/`. Not on this path: `rules` (metric thresholds, tested) and
+   the three `*_briefing` generators (untested) lost their only callers when
+   the original UI was retired.
 3. **Emit** — `src/build_frontend_data.py` assembles one JSON payload per
    scenario into `web/public/data/`. `src/pipeline.py` orchestrates
    generate → score → emit and validates every payload against a required-keys
@@ -36,11 +38,18 @@ data/*.csv ──▶ src/ scoring engine ──▶ web/public/data/data-{scenari
 ## Single source of truth
 
 Every number on every surface comes from the same committed payload, produced
-by the same Python engine. The frontend does **no scoring** — it formats and
-navigates. When a figure needs to change, the change lands in `src/`, the
-pipeline re-emits the JSON, and every module (and the workbench, and the
-exports) moves together. There is nothing to reconcile because there is only
-one producer.
+by the same Python engine. The frontend does **no scoring** — it formats,
+applies color thresholds, and navigates. When a figure needs to change, the
+change lands in `src/`, the pipeline re-emits the JSON, and every module (and
+the workbench, and the exports) moves together.
+
+One producer does not mean one definition. Two team-level figures share a label
+across modules but measure different things, so they will not match:
+
+- **Headcount** — Health and the workbench Teams table show the full roster
+  (442 people); Workforce and Capacity count only active contributors (385).
+- **SLA** — Health and the workbench cover all completed work in the dataset;
+  Capacity covers the trailing 7 days.
 
 ## The `{section, focus}` IA model
 
@@ -65,9 +74,9 @@ quality, Capacity/SLA forecast). The **Analyst Workbench**
 (`web/src/routes/_dash.workbench.tsx`) is the **audit surface**: the same
 payload exposed as raw sortable/filterable tables (teams, escalations,
 patterns, clusters, contributors, work-type rollup) with client-side CSV/JSON
-export of the filtered rows. One payload, one source — an analyst can verify
-any dashboard figure against the raw collection behind it without leaving the
-app.
+export of the filtered rows. An analyst can check a dashboard figure against
+the rows behind it without leaving the app. The per-team risk scores behind
+Workforce and Capacity (`workforce.teams`, `capacity.*`) are not exposed there.
 
 ## Production path
 

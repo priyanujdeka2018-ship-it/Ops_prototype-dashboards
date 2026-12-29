@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-07-02T09:42:08Z",
+ "generated_at": "2026-06-22T06:02:49Z",
  "scenario": "current",
  "pipeline_version": "1.0.0",
  "row_counts": {
@@ -11,8 +11,8 @@
   "sla_events": 12728,
   "csat_events": 650
  },
- "refDate": "2026-07-01",
- "weekStart": "Jun 29",
+ "refDate": "2026-06-14",
+ "weekStart": "Jun 8",
  "region": "APAC",
  "kpis": {
   "sla_adherence": 92.9,
@@ -26,58 +26,58 @@
  },
  "kpiTrends": {
   "sla": [
-   93.7,
-   93.7,
-   95.0,
-   92.1,
-   91.5,
-   89.1,
-   87.7
+   93.3,
+   94.7,
+   93.1,
+   92.8,
+   89.8,
+   90.9,
+   78.3
   ],
   "csat": [
-   4.34,
+   4.3,
    4.31,
-   4.35,
-   4.41,
-   4.34,
+   4.37,
+   4.4,
+   4.31,
    4.28,
-   4.26
+   4.1
   ],
   "backlog": [
-   771,
-   831,
-   936,
-   1015,
-   1125,
-   1295,
-   1273
+   800,
+   873,
+   969,
+   1065,
+   1173,
+   1379,
+   1272
   ],
   "quality": [
-   88.2,
-   88.1,
-   88.8,
-   87.6,
-   87.0,
-   87.1,
-   87.3
+   88.5,
+   88.3,
+   88.3,
+   87.5,
+   86.7,
+   87.2,
+   88.3
   ],
   "esc_rate": [
-   16.0,
-   22.0,
-   24.0,
-   22.0,
+   21.0,
+   21.0,
+   20.0,
+   27.0,
    33.0,
    34.0,
-   26.0
+   0.0
   ],
   "fcr": [
-   85.5,
-   86.3,
-   88.5,
-   82.8,
-   82.6,
-   80.4,
-   79.1
+   85.3,
+   87.9,
+   86.0,
+   84.4,
+   80.0,
+   81.6,
+   72.2
   ]
  },
  "totals": {
@@ -124,60 +124,56 @@
  },
  "weeklyTrend": [
   {
+   "week": "2026-03-16",
+   "count": 11
+  },
+  {
+   "week": "2026-03-23",
+   "count": 8
+  },
+  {
    "week": "2026-03-30",
    "count": 5
   },
   {
    "week": "2026-04-06",
-   "count": 10
+   "count": 11
   },
   {
    "week": "2026-04-13",
-   "count": 6
+   "count": 4
   },
   {
    "week": "2026-04-20",
-   "count": 10
-  },
-  {
-   "week": "2026-04-27",
-   "count": 8
-  },
-  {
-   "week": "2026-05-04",
-   "count": 10
-  },
-  {
-   "week": "2026-05-11",
-   "count": 25
-  },
-  {
-   "week": "2026-05-18",
-   "count": 17
-  },
-  {
-   "week": "2026-05-25",
    "count": 23
   },
   {
+   "week": "2026-04-27",
+   "count": 18
+  },
+  {
+   "week": "2026-05-04",
+   "count": 22
+  },
+  {
+   "week": "2026-05-11",
+   "count": 23
+  },
+  {
+   "week": "2026-05-18",
+   "count": 23
+  },
+  {
+   "week": "2026-05-25",
+   "count": 29
+  },
+  {
    "week": "2026-06-01",
-   "count": 27
-  },
-  {
-   "week": "2026-06-08",
-   "count": 24
-  },
-  {
-   "week": "2026-06-15",
-   "count": 35
-  },
-  {
-   "week": "2026-06-22",
    "count": 36
   },
   {
-   "week": "2026-06-29",
-   "count": 14
+   "week": "2026-06-08",
+   "count": 37
   }
  ],
  "patterns": [
@@ -206,11 +202,11 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.0,
-   "first_seen": "2026-04-04",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-03-19",
+   "latest_seen": "2026-06-13",
    "last_14d": 16,
    "prior_14d": 11,
-   "last_30d": 27,
+   "last_30d": 28,
    "last_60d": 45,
    "days_since_latest": 1,
    "recurrence_status": "Accelerating",
@@ -247,8 +243,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.4,
-   "first_seen": "2026-04-04",
-   "latest_seen": "2026-07-01",
+   "first_seen": "2026-03-18",
+   "latest_seen": "2026-06-14",
    "last_14d": 14,
    "prior_14d": 9,
    "last_30d": 26,
@@ -289,8 +285,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 4.5,
-   "first_seen": "2026-04-23",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-04-06",
+   "latest_seen": "2026-06-13",
    "last_14d": 13,
    "prior_14d": 11,
    "last_30d": 25,
@@ -331,8 +327,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.2,
-   "first_seen": "2026-05-11",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-04-24",
+   "latest_seen": "2026-06-13",
    "last_14d": 11,
    "prior_14d": 9,
    "last_30d": 20,
@@ -345,7 +341,7 @@
    "sample_summaries": [
     "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
     "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
-    "Audio evaluation backlog growing; not enough specialist reviewers on shift."
+    "Audio evaluation throughput below inflow again due to capacity shortfall."
    ]
   },
   {
@@ -373,8 +369,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.4,
-   "first_seen": "2026-04-04",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-03-18",
+   "latest_seen": "2026-06-13",
    "last_14d": 10,
    "prior_14d": 8,
    "last_30d": 18,
@@ -413,13 +409,13 @@
     "strategic"
    ],
    "avg_days_to_resolve": 3.3,
-   "first_seen": "2026-04-10",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-03-24",
+   "latest_seen": "2026-06-14",
    "last_14d": 2,
    "prior_14d": 0,
    "last_30d": 2,
    "last_60d": 4,
-   "days_since_latest": 1,
+   "days_since_latest": 0,
    "recurrence_status": "Accelerating",
    "risk_score": 38.5,
    "risk_level": "High",
@@ -453,13 +449,13 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.2,
-   "first_seen": "2026-04-10",
-   "latest_seen": "2026-06-17",
+   "first_seen": "2026-03-24",
+   "latest_seen": "2026-06-01",
    "last_14d": 1,
    "prior_14d": 0,
    "last_30d": 1,
    "last_60d": 5,
-   "days_since_latest": 14,
+   "days_since_latest": 13,
    "recurrence_status": "Recurring",
    "risk_score": 36.5,
    "risk_level": "High",
@@ -493,8 +489,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.5,
-   "first_seen": "2026-04-20",
-   "latest_seen": "2026-06-07",
+   "first_seen": "2026-04-03",
+   "latest_seen": "2026-05-21",
    "last_14d": 0,
    "prior_14d": 1,
    "last_30d": 2,
@@ -531,8 +527,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.0,
-   "first_seen": "2026-04-06",
-   "latest_seen": "2026-05-21",
+   "first_seen": "2026-03-20",
+   "latest_seen": "2026-05-04",
    "last_14d": 0,
    "prior_14d": 0,
    "last_30d": 0,
@@ -571,8 +567,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 4.3,
-   "first_seen": "2026-04-20",
-   "latest_seen": "2026-06-29",
+   "first_seen": "2026-04-03",
+   "latest_seen": "2026-06-12",
    "last_14d": 2,
    "prior_14d": 0,
    "last_30d": 2,
@@ -608,13 +604,13 @@
     "mid_market"
    ],
    "avg_days_to_resolve": 3.6,
-   "first_seen": "2026-04-15",
-   "latest_seen": "2026-06-27",
+   "first_seen": "2026-03-29",
+   "latest_seen": "2026-06-11",
    "last_14d": 1,
    "prior_14d": 0,
    "last_30d": 2,
    "last_60d": 2,
-   "days_since_latest": 4,
+   "days_since_latest": 3,
    "recurrence_status": "Watchlist",
    "risk_score": 26.0,
    "risk_level": "High",
@@ -647,8 +643,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 3.7,
-   "first_seen": "2026-05-01",
-   "latest_seen": "2026-06-18",
+   "first_seen": "2026-04-14",
+   "latest_seen": "2026-06-01",
    "last_14d": 1,
    "prior_14d": 1,
    "last_30d": 2,
@@ -684,8 +680,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 2.5,
-   "first_seen": "2026-04-13",
-   "latest_seen": "2026-05-23",
+   "first_seen": "2026-03-27",
+   "latest_seen": "2026-05-06",
    "last_14d": 0,
    "prior_14d": 0,
    "last_30d": 0,
@@ -721,8 +717,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 6.3,
-   "first_seen": "2026-05-11",
-   "latest_seen": "2026-06-19",
+   "first_seen": "2026-04-25",
+   "latest_seen": "2026-06-02",
    "last_14d": 1,
    "prior_14d": 1,
    "last_30d": 2,
@@ -759,8 +755,8 @@
     "startup"
    ],
    "avg_days_to_resolve": 5.2,
-   "first_seen": "2026-04-03",
-   "latest_seen": "2026-05-13",
+   "first_seen": "2026-03-17",
+   "latest_seen": "2026-04-26",
    "last_14d": 0,
    "prior_14d": 0,
    "last_30d": 0,
@@ -794,8 +790,8 @@
     "mid_market"
    ],
    "avg_days_to_resolve": 6.0,
-   "first_seen": "2026-05-21",
-   "latest_seen": "2026-06-24",
+   "first_seen": "2026-05-04",
+   "latest_seen": "2026-06-07",
    "last_14d": 1,
    "prior_14d": 0,
    "last_30d": 1,
@@ -831,13 +827,13 @@
     "startup"
    ],
    "avg_days_to_resolve": 2.0,
-   "first_seen": "2026-05-01",
-   "latest_seen": "2026-06-29",
+   "first_seen": "2026-04-14",
+   "latest_seen": "2026-06-13",
    "last_14d": 1,
    "prior_14d": 0,
    "last_30d": 1,
    "last_60d": 1,
-   "days_since_latest": 2,
+   "days_since_latest": 1,
    "recurrence_status": "Low activity",
    "risk_score": 12.0,
    "risk_level": "Medium",
@@ -868,8 +864,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 2.0,
-   "first_seen": "2026-04-06",
-   "latest_seen": "2026-06-20",
+   "first_seen": "2026-03-21",
+   "latest_seen": "2026-06-03",
    "last_14d": 1,
    "prior_14d": 0,
    "last_30d": 1,
@@ -906,8 +902,8 @@
     "startup"
    ],
    "avg_days_to_resolve": 2.3,
-   "first_seen": "2026-04-23",
-   "latest_seen": "2026-05-11",
+   "first_seen": "2026-04-06",
+   "latest_seen": "2026-04-24",
    "last_14d": 0,
    "prior_14d": 0,
    "last_30d": 0,
@@ -943,8 +939,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.0,
-   "first_seen": "2026-04-06",
-   "latest_seen": "2026-04-13",
+   "first_seen": "2026-03-20",
+   "latest_seen": "2026-03-27",
    "last_14d": 0,
    "prior_14d": 0,
    "last_30d": 0,
@@ -980,13 +976,13 @@
     "strategic"
    ],
    "avg_days_to_resolve": 4.0,
-   "first_seen": "2026-06-13",
-   "latest_seen": "2026-06-21",
+   "first_seen": "2026-05-27",
+   "latest_seen": "2026-06-05",
    "last_14d": 1,
    "prior_14d": 1,
    "last_30d": 2,
    "last_60d": 2,
-   "days_since_latest": 10,
+   "days_since_latest": 9,
    "recurrence_status": "Watchlist",
    "risk_score": 8.5,
    "risk_level": "Low",
@@ -1016,13 +1012,13 @@
     "strategic"
    ],
    "avg_days_to_resolve": 7.0,
-   "first_seen": "2026-06-14",
-   "latest_seen": "2026-06-17",
+   "first_seen": "2026-05-28",
+   "latest_seen": "2026-06-01",
    "last_14d": 1,
    "prior_14d": 1,
    "last_30d": 2,
    "last_60d": 2,
-   "days_since_latest": 14,
+   "days_since_latest": 13,
    "recurrence_status": "Watchlist",
    "risk_score": 8.5,
    "risk_level": "Low",
@@ -1051,8 +1047,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 0.0,
-   "first_seen": "2026-04-28",
-   "latest_seen": "2026-04-28",
+   "first_seen": "2026-04-11",
+   "latest_seen": "2026-04-11",
    "last_14d": 0,
    "prior_14d": 0,
    "last_30d": 0,
@@ -1086,8 +1082,8 @@
     "enterprise"
    ],
    "avg_days_to_resolve": 2.0,
-   "first_seen": "2026-05-26",
-   "latest_seen": "2026-05-26",
+   "first_seen": "2026-05-09",
+   "latest_seen": "2026-05-09",
    "last_14d": 0,
    "prior_14d": 0,
    "last_30d": 0,
@@ -1104,41 +1100,199 @@
  ],
  "clusters": [
   {
-   "cluster_id": "SC_001",
+   "cluster_id": "SC_002",
    "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
    "cluster_kind": "semantic_cluster",
    "work_type": "expert_review",
    "root_cause": "customer_requirement_change",
-   "incident_count": 144,
-   "sev1_count": 12,
-   "sev2_count": 38,
-   "open_count": 48,
-   "resolved_count": 96,
-   "team_count": 15,
+   "incident_count": 18,
+   "sev1_count": 2,
+   "sev2_count": 4,
+   "open_count": 7,
+   "resolved_count": 11,
+   "team_count": 4,
    "segment_count": 4,
-   "teams": "team_apac_audio_01, team_apac_audio_02, team_apac_audio_03, team_apac_code_01, team_apac_code_02, +10 more",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "audio_evaluation, code_review, expert_review, image_annotation, rlhf_evaluation",
-   "severity_mix": "sev1: 12, sev2: 38, sev3: 57, sev4: 37",
-   "avg_days_to_resolve": 4.9,
-   "first_seen": "2026-04-03",
-   "latest_seen": "2026-07-01",
-   "last_14d": 34,
-   "prior_14d": 21,
-   "last_30d": 58,
-   "last_60d": 105,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_03",
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation",
+    "expert_review"
+   ],
+   "severity_mix": "sev1: 2, sev2: 4, sev3: 8, sev4: 4",
+   "avg_days_to_resolve": 6.0,
+   "first_seen": "2026-03-18",
+   "latest_seen": "2026-06-14",
+   "last_14d": 4,
+   "prior_14d": 4,
+   "last_30d": 9,
+   "last_60d": 13,
    "days_since_latest": 0,
-   "recurrence_status": "Accelerating",
-   "risk_score": 586.5,
+   "recurrence_status": "Recurring",
+   "risk_score": 88.5,
    "risk_level": "High",
    "sample_summaries": [
     "Expert Review escalation linked to customer requirement change.",
-    "Expert Review escalation linked to sla miss.",
-    "Rlhf Evaluation escalation linked to reviewer misalignment."
+    "Audio Evaluation escalation linked to customer requirement change."
    ]
   },
   {
-   "cluster_id": "SC_002",
+   "cluster_id": "SC_001",
+   "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "policy_ambiguity",
+   "incident_count": 20,
+   "sev1_count": 0,
+   "sev2_count": 4,
+   "open_count": 8,
+   "resolved_count": 12,
+   "team_count": 5,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation",
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev2: 4, sev3: 12, sev4: 4",
+   "avg_days_to_resolve": 4.6,
+   "first_seen": "2026-03-19",
+   "latest_seen": "2026-06-11",
+   "last_14d": 3,
+   "prior_14d": 1,
+   "last_30d": 5,
+   "last_60d": 13,
+   "days_since_latest": 3,
+   "recurrence_status": "Accelerating",
+   "risk_score": 86.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Rlhf Evaluation escalation linked to policy ambiguity.",
+    "Audio Evaluation escalation linked to policy ambiguity."
+   ]
+  },
+  {
+   "cluster_id": "SC_003",
+   "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "reviewer_misalignment",
+   "incident_count": 18,
+   "sev1_count": 0,
+   "sev2_count": 2,
+   "open_count": 8,
+   "resolved_count": 10,
+   "team_count": 7,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03",
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation",
+    "code_review",
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev2: 2, sev3: 11, sev4: 5",
+   "avg_days_to_resolve": 5.3,
+   "first_seen": "2026-03-18",
+   "latest_seen": "2026-06-13",
+   "last_14d": 4,
+   "prior_14d": 2,
+   "last_30d": 6,
+   "last_60d": 11,
+   "days_since_latest": 1,
+   "recurrence_status": "Accelerating",
+   "risk_score": 78.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Audio Evaluation escalation linked to reviewer misalignment.",
+    "Rlhf Evaluation escalation linked to reviewer misalignment.",
+    "Code Review escalation linked to reviewer misalignment."
+   ]
+  },
+  {
+   "cluster_id": "SC_004",
+   "cluster_name": "Quality defect recurrence \u2014 Code Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "code_review",
+   "root_cause": "quality_defect",
+   "incident_count": 15,
+   "sev1_count": 1,
+   "sev2_count": 3,
+   "open_count": 1,
+   "resolved_count": 14,
+   "team_count": 6,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03",
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation",
+    "code_review"
+   ],
+   "severity_mix": "sev1: 1, sev2: 3, sev3: 6, sev4: 5",
+   "avg_days_to_resolve": 4.9,
+   "first_seen": "2026-03-17",
+   "latest_seen": "2026-06-08",
+   "last_14d": 1,
+   "prior_14d": 3,
+   "last_30d": 4,
+   "last_60d": 10,
+   "days_since_latest": 6,
+   "recurrence_status": "Recurring",
+   "risk_score": 64.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Code Review escalation linked to quality defect.",
+    "Audio Evaluation escalation linked to quality defect."
+   ]
+  },
+  {
+   "cluster_id": "SC_005",
    "cluster_name": "Quality defect recurrence \u2014 Code Review",
    "cluster_kind": "semantic_cluster",
    "work_type": "code_review",
@@ -1150,13 +1304,24 @@
    "resolved_count": 8,
    "team_count": 3,
    "segment_count": 4,
-   "teams": "team_apac_code_01, team_apac_code_02, team_apac_code_03",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev1: 1, sev2: 5, sev3: 3, sev4: 2",
    "avg_days_to_resolve": 5.2,
-   "first_seen": "2026-05-17",
-   "latest_seen": "2026-06-25",
+   "first_seen": "2026-04-30",
+   "latest_seen": "2026-06-08",
    "last_14d": 4,
    "prior_14d": 4,
    "last_30d": 8,
@@ -1166,13 +1331,60 @@
    "risk_score": 63.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-    "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
     "Recurring quality defects in code review batch; gold tasks failing on edge cases."
    ]
   },
   {
-   "cluster_id": "SC_009",
+   "cluster_id": "SC_006",
+   "cluster_name": "SLA miss recurrence \u2014 Expert Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "expert_review",
+   "root_cause": "sla_miss",
+   "incident_count": 10,
+   "sev1_count": 1,
+   "sev2_count": 5,
+   "open_count": 3,
+   "resolved_count": 7,
+   "team_count": 6,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03",
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02",
+    "TEAM_APAC_IMAGE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation",
+    "expert_review",
+    "image_annotation"
+   ],
+   "severity_mix": "sev1: 1, sev2: 5, sev3: 4",
+   "avg_days_to_resolve": 3.3,
+   "first_seen": "2026-03-24",
+   "latest_seen": "2026-06-14",
+   "last_14d": 3,
+   "prior_14d": 1,
+   "last_30d": 4,
+   "last_60d": 8,
+   "days_since_latest": 0,
+   "recurrence_status": "Accelerating",
+   "risk_score": 62.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Expert Review escalation linked to sla miss.",
+    "Audio Evaluation escalation linked to sla miss.",
+    "Image Annotation escalation linked to sla miss."
+   ]
+  },
+  {
+   "cluster_id": "SC_016",
    "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "audio_evaluation",
@@ -1184,13 +1396,24 @@
    "resolved_count": 1,
    "team_count": 3,
    "segment_count": 4,
-   "teams": "team_apac_audio_01, team_apac_audio_02, team_apac_audio_03",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "audio_evaluation",
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 3, sev4: 1",
    "avg_days_to_resolve": 1.0,
-   "first_seen": "2026-05-11",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-04-24",
+   "latest_seen": "2026-06-13",
    "last_14d": 3,
    "prior_14d": 2,
    "last_30d": 5,
@@ -1200,13 +1423,11 @@
    "risk_score": 56.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
-    "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
     "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours."
    ]
   },
   {
-   "cluster_id": "SC_006",
+   "cluster_id": "SC_012",
    "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1218,13 +1439,22 @@
    "resolved_count": 4,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 3, sev3: 2",
    "avg_days_to_resolve": 4.2,
-   "first_seen": "2026-05-21",
-   "latest_seen": "2026-06-22",
+   "first_seen": "2026-05-04",
+   "latest_seen": "2026-06-05",
    "last_14d": 1,
    "prior_14d": 5,
    "last_30d": 6,
@@ -1234,13 +1464,11 @@
    "risk_score": 52.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous.",
-    "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous.",
     "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous."
    ]
   },
   {
-   "cluster_id": "SC_007",
+   "cluster_id": "SC_013",
    "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1252,13 +1480,22 @@
    "resolved_count": 4,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_03",
-   "segments": "enterprise, startup, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 3, sev3: 2",
    "avg_days_to_resolve": 4.2,
-   "first_seen": "2026-05-26",
-   "latest_seen": "2026-06-29",
+   "first_seen": "2026-05-09",
+   "latest_seen": "2026-06-12",
    "last_14d": 3,
    "prior_14d": 3,
    "last_30d": 6,
@@ -1268,13 +1505,11 @@
    "risk_score": 52.0,
    "risk_level": "High",
    "sample_summaries": [
-    "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
-    "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
     "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear."
    ]
   },
   {
-   "cluster_id": "SC_004",
+   "cluster_id": "SC_010",
    "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1286,13 +1521,23 @@
    "resolved_count": 4,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, startup, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 2, sev3: 2, sev4: 1",
    "avg_days_to_resolve": 6.8,
-   "first_seen": "2026-05-11",
-   "latest_seen": "2026-06-26",
+   "first_seen": "2026-04-24",
+   "latest_seen": "2026-06-09",
    "last_14d": 3,
    "prior_14d": 2,
    "last_30d": 5,
@@ -1302,13 +1547,11 @@
    "risk_score": 51.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Raters keep escalating borderline prompt policy questions; no canonical examples published.",
-    "Raters keep escalating borderline prompt policy questions; no canonical examples published.",
     "Raters keep escalating borderline prompt policy questions; no canonical examples published."
    ]
   },
   {
-   "cluster_id": "SC_003",
+   "cluster_id": "SC_009",
    "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
    "cluster_kind": "semantic_cluster",
    "work_type": "expert_review",
@@ -1320,13 +1563,23 @@
    "resolved_count": 4,
    "team_count": 2,
    "segment_count": 4,
-   "teams": "team_apac_expert_01, team_apac_expert_02",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "expert_review",
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
    "severity_mix": "sev1: 1, sev2: 2, sev3: 3, sev4: 2",
    "avg_days_to_resolve": 5.0,
-   "first_seen": "2026-05-08",
-   "latest_seen": "2026-06-28",
+   "first_seen": "2026-04-21",
+   "latest_seen": "2026-06-11",
    "last_14d": 3,
    "prior_14d": 2,
    "last_30d": 6,
@@ -1336,13 +1589,143 @@
    "risk_score": 50.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Expert reviewers working from stale requirements after a customer spec update.",
-    "Expert reviewers working from stale requirements after a customer spec update.",
     "Expert reviewers working from stale requirements after a customer spec update."
    ]
   },
   {
-   "cluster_id": "SC_008",
+   "cluster_id": "SC_014",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "audio_evaluation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 7,
+   "sev1_count": 0,
+   "sev2_count": 5,
+   "open_count": 4,
+   "resolved_count": 3,
+   "team_count": 3,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
+   "severity_mix": "sev2: 5, sev3: 2",
+   "avg_days_to_resolve": 2.7,
+   "first_seen": "2026-05-11",
+   "latest_seen": "2026-06-12",
+   "last_14d": 4,
+   "prior_14d": 2,
+   "last_30d": 6,
+   "last_60d": 7,
+   "days_since_latest": 2,
+   "recurrence_status": "Accelerating",
+   "risk_score": 50.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted."
+   ]
+  },
+  {
+   "cluster_id": "SC_018",
+   "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "expert_review",
+   "root_cause": "customer_requirement_change",
+   "incident_count": 6,
+   "sev1_count": 2,
+   "sev2_count": 2,
+   "open_count": 4,
+   "resolved_count": 2,
+   "team_count": 2,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
+   "severity_mix": "sev1: 2, sev2: 2, sev3: 2",
+   "avg_days_to_resolve": 5.5,
+   "first_seen": "2026-04-28",
+   "latest_seen": "2026-06-10",
+   "last_14d": 3,
+   "prior_14d": 2,
+   "last_30d": 5,
+   "last_60d": 6,
+   "days_since_latest": 4,
+   "recurrence_status": "Accelerating",
+   "risk_score": 50.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Customer requirement change invalidated expert review guidance for the active queue."
+   ]
+  },
+  {
+   "cluster_id": "SC_007",
+   "cluster_name": "Workflow handoff gap recurrence \u2014 Code Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "code_review",
+   "root_cause": "workflow_handoff_gap",
+   "incident_count": 9,
+   "sev1_count": 0,
+   "sev2_count": 2,
+   "open_count": 4,
+   "resolved_count": 5,
+   "team_count": 5,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03",
+    "TEAM_APAC_IMAGE_04"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation",
+    "code_review",
+    "image_annotation"
+   ],
+   "severity_mix": "sev2: 2, sev3: 2, sev4: 5",
+   "avg_days_to_resolve": 5.6,
+   "first_seen": "2026-04-03",
+   "latest_seen": "2026-06-07",
+   "last_14d": 1,
+   "prior_14d": 1,
+   "last_30d": 3,
+   "last_60d": 7,
+   "days_since_latest": 7,
+   "recurrence_status": "Recurring",
+   "risk_score": 49.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Audio Evaluation escalation linked to workflow handoff gap.",
+    "Code Review escalation linked to workflow handoff gap.",
+    "Image Annotation escalation linked to workflow handoff gap."
+   ]
+  },
+  {
+   "cluster_id": "SC_015",
    "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1354,13 +1737,23 @@
    "resolved_count": 3,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev2: 3, sev4: 2",
    "avg_days_to_resolve": 7.0,
-   "first_seen": "2026-05-09",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-04-22",
+   "latest_seen": "2026-06-13",
    "last_14d": 4,
    "prior_14d": 0,
    "last_30d": 4,
@@ -1370,13 +1763,58 @@
    "risk_score": 48.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording.",
-    "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording.",
     "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording."
    ]
   },
   {
-   "cluster_id": "SC_005",
+   "cluster_id": "SC_008",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 8,
+   "sev1_count": 0,
+   "sev2_count": 3,
+   "open_count": 3,
+   "resolved_count": 5,
+   "team_count": 5,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03",
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation",
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev2: 3, sev3: 3, sev4: 2",
+   "avg_days_to_resolve": 6.4,
+   "first_seen": "2026-03-20",
+   "latest_seen": "2026-05-24",
+   "last_14d": 0,
+   "prior_14d": 1,
+   "last_30d": 1,
+   "last_60d": 5,
+   "days_since_latest": 21,
+   "recurrence_status": "Recurring",
+   "risk_score": 48.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Audio Evaluation escalation linked to capacity shortfall.",
+    "Rlhf Evaluation escalation linked to capacity shortfall."
+   ]
+  },
+  {
+   "cluster_id": "SC_011",
    "cluster_name": "Quality defect recurrence \u2014 Code Review",
    "cluster_kind": "semantic_cluster",
    "work_type": "code_review",
@@ -1388,13 +1826,22 @@
    "resolved_count": 5,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_code_01, team_apac_code_03",
-   "segments": "enterprise, startup, strategic",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev1: 1, sev2: 4, sev3: 1, sev4: 1",
    "avg_days_to_resolve": 2.8,
-   "first_seen": "2026-05-17",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-04-30",
+   "latest_seen": "2026-06-13",
    "last_14d": 4,
    "prior_14d": 1,
    "last_30d": 5,
@@ -1404,13 +1851,52 @@
    "risk_score": 47.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Customer rejected code review deliverable after missed defects in error handling.",
-    "Customer rejected code review deliverable after missed defects in error handling.",
     "Customer rejected code review deliverable after missed defects in error handling."
    ]
   },
   {
-   "cluster_id": "SC_013",
+   "cluster_id": "SC_019",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "audio_evaluation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 6,
+   "sev1_count": 3,
+   "sev2_count": 1,
+   "open_count": 1,
+   "resolved_count": 5,
+   "team_count": 2,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
+   "severity_mix": "sev1: 3, sev2: 1, sev4: 2",
+   "avg_days_to_resolve": 7.6,
+   "first_seen": "2026-05-01",
+   "latest_seen": "2026-06-10",
+   "last_14d": 3,
+   "prior_14d": 1,
+   "last_30d": 4,
+   "last_60d": 6,
+   "days_since_latest": 4,
+   "recurrence_status": "Accelerating",
+   "risk_score": 47.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Audio evaluation throughput below inflow again due to capacity shortfall."
+   ]
+  },
+  {
+   "cluster_id": "SC_025",
    "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1422,13 +1908,23 @@
    "resolved_count": 2,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, startup, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev2: 3, sev3: 1",
    "avg_days_to_resolve": 7.0,
-   "first_seen": "2026-06-04",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-05-18",
+   "latest_seen": "2026-06-13",
    "last_14d": 4,
    "prior_14d": 1,
    "last_30d": 5,
@@ -1438,13 +1934,11 @@
    "risk_score": 46.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
-    "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
     "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue."
    ]
   },
   {
-   "cluster_id": "SC_012",
+   "cluster_id": "SC_024",
    "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1456,13 +1950,24 @@
    "resolved_count": 3,
    "team_count": 3,
    "segment_count": 4,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev3: 2, sev4: 1",
    "avg_days_to_resolve": 4.0,
-   "first_seen": "2026-05-14",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-04-27",
+   "latest_seen": "2026-06-13",
    "last_14d": 2,
    "prior_14d": 0,
    "last_30d": 2,
@@ -1472,13 +1977,11 @@
    "risk_score": 40.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
-    "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
     "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes."
    ]
   },
   {
-   "cluster_id": "SC_011",
+   "cluster_id": "SC_023",
    "cluster_name": "Quality defect recurrence \u2014 Code Review",
    "cluster_kind": "semantic_cluster",
    "work_type": "code_review",
@@ -1490,13 +1993,23 @@
    "resolved_count": 3,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_code_01, team_apac_code_02, team_apac_code_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev1: 2, sev2: 1, sev3: 1, sev4: 1",
    "avg_days_to_resolve": 2.7,
-   "first_seen": "2026-05-09",
-   "latest_seen": "2026-06-27",
+   "first_seen": "2026-04-22",
+   "latest_seen": "2026-06-10",
    "last_14d": 2,
    "prior_14d": 2,
    "last_30d": 4,
@@ -1506,13 +2019,11 @@
    "risk_score": 39.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Repeated quality defects found post-delivery in code review samples.",
-    "Repeated quality defects found post-delivery in code review samples.",
     "Repeated quality defects found post-delivery in code review samples."
    ]
   },
   {
-   "cluster_id": "SC_016",
+   "cluster_id": "SC_029",
    "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
    "cluster_kind": "semantic_cluster",
    "work_type": "expert_review",
@@ -1524,13 +2035,22 @@
    "resolved_count": 0,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_expert_01, team_apac_expert_02",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "expert_review",
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
    "severity_mix": "sev1: 1, sev2: 2, sev3: 1",
    "avg_days_to_resolve": 0.0,
-   "first_seen": "2026-05-28",
-   "latest_seen": "2026-06-25",
+   "first_seen": "2026-05-11",
+   "latest_seen": "2026-06-08",
    "last_14d": 3,
    "prior_14d": 0,
    "last_30d": 3,
@@ -1540,13 +2060,11 @@
    "risk_score": 39.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Expert review specs changed by customer mid-batch; rubric now out of date.",
-    "Expert review specs changed by customer mid-batch; rubric now out of date.",
     "Expert review specs changed by customer mid-batch; rubric now out of date."
    ]
   },
   {
-   "cluster_id": "SC_010",
+   "cluster_id": "SC_017",
    "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1558,13 +2076,23 @@
    "resolved_count": 5,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "mid_market, startup, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev2: 2, sev3: 1, sev4: 2",
    "avg_days_to_resolve": 5.0,
-   "first_seen": "2026-05-12",
-   "latest_seen": "2026-06-21",
+   "first_seen": "2026-04-25",
+   "latest_seen": "2026-06-04",
    "last_14d": 1,
    "prior_14d": 3,
    "last_30d": 4,
@@ -1574,13 +2102,11 @@
    "risk_score": 39.0,
    "risk_level": "High",
    "sample_summaries": [
-    "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed.",
-    "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed.",
     "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed."
    ]
   },
   {
-   "cluster_id": "SC_015",
+   "cluster_id": "SC_028",
    "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1592,13 +2118,23 @@
    "resolved_count": 2,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev2: 2, sev3: 1",
    "avg_days_to_resolve": 1.5,
-   "first_seen": "2026-05-25",
-   "latest_seen": "2026-06-29",
+   "first_seen": "2026-05-08",
+   "latest_seen": "2026-06-12",
    "last_14d": 2,
    "prior_14d": 0,
    "last_30d": 2,
@@ -1608,13 +2144,54 @@
    "risk_score": 36.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Misaligned RLHF reviewers producing conflicting labels for identical prompt types.",
-    "Misaligned RLHF reviewers producing conflicting labels for identical prompt types.",
     "Misaligned RLHF reviewers producing conflicting labels for identical prompt types."
    ]
   },
   {
-   "cluster_id": "SC_014",
+   "cluster_id": "SC_022",
+   "cluster_name": "Quality defect recurrence \u2014 Image Annotation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "image_annotation",
+   "root_cause": "quality_defect",
+   "incident_count": 5,
+   "sev1_count": 0,
+   "sev2_count": 1,
+   "open_count": 2,
+   "resolved_count": 3,
+   "team_count": 4,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_IMAGE_01",
+    "TEAM_APAC_IMAGE_02",
+    "TEAM_APAC_IMAGE_03",
+    "TEAM_APAC_IMAGE_04"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "image_annotation"
+   ],
+   "severity_mix": "sev2: 1, sev3: 2, sev4: 2",
+   "avg_days_to_resolve": 4.3,
+   "first_seen": "2026-04-03",
+   "latest_seen": "2026-06-12",
+   "last_14d": 2,
+   "prior_14d": 0,
+   "last_30d": 2,
+   "last_60d": 4,
+   "days_since_latest": 2,
+   "recurrence_status": "Accelerating",
+   "risk_score": 33.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Image Annotation escalation linked to quality defect."
+   ]
+  },
+  {
+   "cluster_id": "SC_027",
    "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "rlhf_evaluation",
@@ -1626,13 +2203,22 @@
    "resolved_count": 3,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev2: 3, sev4: 1",
    "avg_days_to_resolve": 6.7,
-   "first_seen": "2026-05-24",
-   "latest_seen": "2026-06-15",
+   "first_seen": "2026-05-07",
+   "latest_seen": "2026-05-29",
    "last_14d": 0,
    "prior_14d": 2,
    "last_30d": 2,
@@ -1642,13 +2228,134 @@
    "risk_score": 32.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family.",
-    "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family.",
     "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family."
    ]
   },
   {
-   "cluster_id": "SC_017",
+   "cluster_id": "SC_026",
+   "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "expert_review",
+   "root_cause": "customer_requirement_change",
+   "incident_count": 4,
+   "sev1_count": 1,
+   "sev2_count": 2,
+   "open_count": 1,
+   "resolved_count": 3,
+   "team_count": 2,
+   "segment_count": 1,
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
+   "severity_mix": "sev1: 1, sev2: 2, sev3: 1",
+   "avg_days_to_resolve": 3.7,
+   "first_seen": "2026-05-04",
+   "latest_seen": "2026-06-09",
+   "last_14d": 2,
+   "prior_14d": 1,
+   "last_30d": 3,
+   "last_60d": 4,
+   "days_since_latest": 5,
+   "recurrence_status": "Accelerating",
+   "risk_score": 30.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Another customer requirement change hit expert review; instructions not propagated."
+   ]
+  },
+  {
+   "cluster_id": "SC_020",
+   "cluster_name": "Tooling or workflow system recurrence \u2014 Image Annotation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "image_annotation",
+   "root_cause": "tooling_issue",
+   "incident_count": 5,
+   "sev1_count": 0,
+   "sev2_count": 1,
+   "open_count": 1,
+   "resolved_count": 4,
+   "team_count": 4,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_03",
+    "TEAM_APAC_IMAGE_01",
+    "TEAM_APAC_IMAGE_02"
+   ],
+   "segments": [
+    "enterprise",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation",
+    "image_annotation"
+   ],
+   "severity_mix": "sev2: 1, sev3: 1, sev4: 3",
+   "avg_days_to_resolve": 5.2,
+   "first_seen": "2026-03-21",
+   "latest_seen": "2026-06-03",
+   "last_14d": 2,
+   "prior_14d": 1,
+   "last_30d": 3,
+   "last_60d": 4,
+   "days_since_latest": 11,
+   "recurrence_status": "Accelerating",
+   "risk_score": 29.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Audio Evaluation escalation linked to tooling issue.",
+    "Image Annotation escalation linked to tooling issue."
+   ]
+  },
+  {
+   "cluster_id": "SC_021",
+   "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Expert Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "expert_review",
+   "root_cause": "policy_ambiguity",
+   "incident_count": 5,
+   "sev1_count": 2,
+   "sev2_count": 1,
+   "open_count": 0,
+   "resolved_count": 5,
+   "team_count": 2,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
+   "severity_mix": "sev1: 2, sev2: 1, sev3: 1, sev4: 1",
+   "avg_days_to_resolve": 3.6,
+   "first_seen": "2026-03-29",
+   "latest_seen": "2026-06-11",
+   "last_14d": 1,
+   "prior_14d": 0,
+   "last_30d": 2,
+   "last_60d": 2,
+   "days_since_latest": 3,
+   "recurrence_status": "Watchlist",
+   "risk_score": 28.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Expert Review escalation linked to policy ambiguity."
+   ]
+  },
+  {
+   "cluster_id": "SC_032",
    "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
    "cluster_kind": "semantic_cluster",
    "work_type": "expert_review",
@@ -1660,13 +2367,21 @@
    "resolved_count": 2,
    "team_count": 1,
    "segment_count": 3,
-   "teams": "team_apac_expert_01",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "expert_review",
+   "teams": [
+    "TEAM_APAC_EXPERT_01"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
    "severity_mix": "sev1: 1, sev3: 2",
    "avg_days_to_resolve": 4.0,
-   "first_seen": "2026-05-14",
-   "latest_seen": "2026-06-12",
+   "first_seen": "2026-04-27",
+   "latest_seen": "2026-05-26",
    "last_14d": 0,
    "prior_14d": 1,
    "last_30d": 2,
@@ -1676,13 +2391,11 @@
    "risk_score": 25.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Requirement churn from the customer forcing repeated expert review rework.",
-    "Requirement churn from the customer forcing repeated expert review rework.",
     "Requirement churn from the customer forcing repeated expert review rework."
    ]
   },
   {
-   "cluster_id": "SC_019",
+   "cluster_id": "SC_034",
    "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
    "cluster_kind": "semantic_cluster",
    "work_type": "audio_evaluation",
@@ -1694,13 +2407,20 @@
    "resolved_count": 2,
    "team_count": 1,
    "segment_count": 2,
-   "teams": "team_apac_audio_02",
-   "segments": "mid_market, strategic",
-   "work_types": "audio_evaluation",
+   "teams": [
+    "TEAM_APAC_AUDIO_02"
+   ],
+   "segments": [
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev3: 2",
    "avg_days_to_resolve": 4.0,
-   "first_seen": "2026-06-03",
-   "latest_seen": "2026-06-27",
+   "first_seen": "2026-05-17",
+   "latest_seen": "2026-06-10",
    "last_14d": 1,
    "prior_14d": 2,
    "last_30d": 3,
@@ -1710,13 +2430,11 @@
    "risk_score": 23.5,
    "risk_level": "Medium",
    "sample_summaries": [
-    "Audio evaluation backlog growing; not enough specialist reviewers on shift.",
-    "Audio evaluation backlog growing; not enough specialist reviewers on shift.",
     "Audio evaluation backlog growing; not enough specialist reviewers on shift."
    ]
   },
   {
-   "cluster_id": "SC_018",
+   "cluster_id": "SC_033",
    "cluster_name": "Quality defect recurrence \u2014 Code Review",
    "cluster_kind": "semantic_cluster",
    "work_type": "code_review",
@@ -1728,13 +2446,21 @@
    "resolved_count": 3,
    "team_count": 1,
    "segment_count": 3,
-   "teams": "team_apac_code_02",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev1: 1, sev2: 1, sev3: 1",
    "avg_days_to_resolve": 4.3,
-   "first_seen": "2026-06-02",
-   "latest_seen": "2026-06-23",
+   "first_seen": "2026-05-16",
+   "latest_seen": "2026-06-06",
    "last_14d": 1,
    "prior_14d": 1,
    "last_30d": 3,
@@ -1744,13 +2470,92 @@
    "risk_score": 21.0,
    "risk_level": "Medium",
    "sample_summaries": [
-    "Defect leakage in the code review queue rising; rework loops repeating weekly.",
-    "Defect leakage in the code review queue rising; rework loops repeating weekly.",
     "Defect leakage in the code review queue rising; rework loops repeating weekly."
    ]
   },
   {
-   "cluster_id": "WATCH_020",
+   "cluster_id": "SC_030",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Image Annotation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "image_annotation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 3,
+   "sev1_count": 0,
+   "sev2_count": 1,
+   "open_count": 1,
+   "resolved_count": 2,
+   "team_count": 2,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_IMAGE_02",
+    "TEAM_APAC_IMAGE_04"
+   ],
+   "segments": [
+    "enterprise",
+    "strategic"
+   ],
+   "work_types": [
+    "image_annotation"
+   ],
+   "severity_mix": "sev2: 1, sev4: 2",
+   "avg_days_to_resolve": 2.5,
+   "first_seen": "2026-03-27",
+   "latest_seen": "2026-05-06",
+   "last_14d": 0,
+   "prior_14d": 0,
+   "last_30d": 0,
+   "last_60d": 2,
+   "days_since_latest": 39,
+   "recurrence_status": "Dormant",
+   "risk_score": 19.0,
+   "risk_level": "Medium",
+   "sample_summaries": [
+    "Image Annotation escalation linked to capacity shortfall."
+   ]
+  },
+  {
+   "cluster_id": "SC_031",
+   "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Image Annotation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "image_annotation",
+   "root_cause": "policy_ambiguity",
+   "incident_count": 3,
+   "sev1_count": 0,
+   "sev2_count": 1,
+   "open_count": 0,
+   "resolved_count": 3,
+   "team_count": 3,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_IMAGE_02",
+    "TEAM_APAC_IMAGE_03",
+    "TEAM_APAC_IMAGE_04"
+   ],
+   "segments": [
+    "enterprise",
+    "startup"
+   ],
+   "work_types": [
+    "image_annotation"
+   ],
+   "severity_mix": "sev2: 1, sev3: 1, sev4: 1",
+   "avg_days_to_resolve": 2.3,
+   "first_seen": "2026-04-06",
+   "latest_seen": "2026-04-24",
+   "last_14d": 0,
+   "prior_14d": 0,
+   "last_30d": 0,
+   "last_60d": 1,
+   "days_since_latest": 51,
+   "recurrence_status": "Dormant",
+   "risk_score": 15.0,
+   "risk_level": "Medium",
+   "sample_summaries": [
+    "Image Annotation escalation linked to policy ambiguity."
+   ]
+  },
+  {
+   "cluster_id": "WATCH_035",
    "cluster_name": "Quality defect recurrence \u2014 Code Review",
    "cluster_kind": "watchlist_pair",
    "work_type": "code_review",
@@ -1762,13 +2567,20 @@
    "resolved_count": 2,
    "team_count": 1,
    "segment_count": 2,
-   "teams": "team_apac_code_01",
-   "segments": "enterprise, strategic",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01"
+   ],
+   "segments": [
+    "enterprise",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev2: 1, sev4: 1",
    "avg_days_to_resolve": 7.5,
-   "first_seen": "2026-05-07",
-   "latest_seen": "2026-06-24",
+   "first_seen": "2026-04-20",
+   "latest_seen": "2026-06-07",
    "last_14d": 1,
    "prior_14d": 0,
    "last_30d": 1,
@@ -1778,12 +2590,11 @@
    "risk_score": 14.0,
    "risk_level": "Medium",
    "sample_summaries": [
-    "Code review quality defect cluster: reviewers missing security-sensitive bugs.",
     "Code review quality defect cluster: reviewers missing security-sensitive bugs."
    ]
   },
   {
-   "cluster_id": "WATCH_021",
+   "cluster_id": "WATCH_036",
    "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
    "cluster_kind": "watchlist_pair",
    "work_type": "audio_evaluation",
@@ -1795,13 +2606,20 @@
    "resolved_count": 2,
    "team_count": 2,
    "segment_count": 1,
-   "teams": "team_apac_audio_02, team_apac_audio_03",
-   "segments": "enterprise",
-   "work_types": "audio_evaluation",
+   "teams": [
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
    "severity_mix": "sev2: 1, sev4: 1",
    "avg_days_to_resolve": 3.5,
-   "first_seen": "2026-05-26",
-   "latest_seen": "2026-06-13",
+   "first_seen": "2026-05-09",
+   "latest_seen": "2026-05-27",
    "last_14d": 0,
    "prior_14d": 1,
    "last_30d": 1,
@@ -1811,8 +2629,46 @@
    "risk_score": 10.5,
    "risk_level": "Low",
    "sample_summaries": [
-    "Specialist shortage for audio evaluation; aged backlog climbing week over week.",
     "Specialist shortage for audio evaluation; aged backlog climbing week over week."
+   ]
+  },
+  {
+   "cluster_id": "WATCH_037",
+   "cluster_name": "Customer instruction propagation recurrence \u2014 Image Annotation",
+   "cluster_kind": "watchlist_pair",
+   "work_type": "image_annotation",
+   "root_cause": "customer_requirement_change",
+   "incident_count": 2,
+   "sev1_count": 0,
+   "sev2_count": 0,
+   "open_count": 0,
+   "resolved_count": 2,
+   "team_count": 2,
+   "segment_count": 1,
+   "teams": [
+    "TEAM_APAC_IMAGE_03",
+    "TEAM_APAC_IMAGE_04"
+   ],
+   "segments": [
+    "strategic"
+   ],
+   "work_types": [
+    "image_annotation"
+   ],
+   "severity_mix": "sev3: 1, sev4: 1",
+   "avg_days_to_resolve": 7.0,
+   "first_seen": "2026-05-28",
+   "latest_seen": "2026-06-01",
+   "last_14d": 1,
+   "prior_14d": 1,
+   "last_30d": 2,
+   "last_60d": 2,
+   "days_since_latest": 13,
+   "recurrence_status": "Watchlist",
+   "risk_score": 10.5,
+   "risk_level": "Low",
+   "sample_summaries": [
+    "Image Annotation escalation linked to customer requirement change."
    ]
   }
  ],
@@ -1919,7 +2775,7 @@
    "sev1_escalations": 5,
    "open_escalations": 13,
    "sla": 90.7,
-   "csat": 4.04,
+   "csat": 4.07,
    "quality": 86.4
   },
   {
@@ -2024,7 +2880,7 @@
    "sev1_escalations": 7,
    "open_escalations": 12,
    "sla": 90.3,
-   "csat": 4.13,
+   "csat": 4.12,
    "quality": 88.9
   },
   {
@@ -2049,7 +2905,7 @@
    "teams": 3,
    "contributors": 106,
    "sla": 90.0,
-   "csat": 4.05,
+   "csat": 4.02,
    "quality": 87.8,
    "escalations": 46,
    "open_escalations": 15,
@@ -2097,7 +2953,7 @@
    "teams": 3,
    "contributors": 63,
    "sla": 91.1,
-   "csat": 4.13,
+   "csat": 4.14,
    "quality": 86.7,
    "escalations": 82,
    "open_escalations": 36,
@@ -2108,7 +2964,7 @@
  "escalations": [
   {
    "escalation_id": "ESC_000001",
-   "date": "2026-04-03",
+   "date": "2026-03-17",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev4",
@@ -2120,7 +2976,7 @@
   },
   {
    "escalation_id": "ESC_000002",
-   "date": "2026-04-04",
+   "date": "2026-03-18",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev3",
@@ -2132,19 +2988,7 @@
   },
   {
    "escalation_id": "ESC_000003",
-   "date": "2026-04-04",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev3",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000004",
-   "date": "2026-04-04",
+   "date": "2026-03-18",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev4",
@@ -2155,8 +2999,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000005",
-   "date": "2026-04-05",
+   "escalation_id": "ESC_000004",
+   "date": "2026-03-19",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -2167,8 +3011,20 @@
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000005",
+   "date": "2026-03-19",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev3",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
    "escalation_id": "ESC_000006",
-   "date": "2026-04-06",
+   "date": "2026-03-20",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev4",
@@ -2180,7 +3036,7 @@
   },
   {
    "escalation_id": "ESC_000007",
-   "date": "2026-04-06",
+   "date": "2026-03-20",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -2192,19 +3048,7 @@
   },
   {
    "escalation_id": "ESC_000008",
-   "date": "2026-04-06",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_03",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Audio Evaluation escalation linked to tooling issue.",
-   "root_cause_category": "tooling_issue",
-   "status": "resolved",
-   "days_to_resolve": 2.0
-  },
-  {
-   "escalation_id": "ESC_000009",
-   "date": "2026-04-06",
+   "date": "2026-03-20",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev3",
@@ -2215,8 +3059,8 @@
    "days_to_resolve": 4.0
   },
   {
-   "escalation_id": "ESC_000010",
-   "date": "2026-04-06",
+   "escalation_id": "ESC_000009",
+   "date": "2026-03-20",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -2227,8 +3071,20 @@
    "days_to_resolve": 3.0
   },
   {
+   "escalation_id": "ESC_000010",
+   "date": "2026-03-21",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_03",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Audio Evaluation escalation linked to tooling issue.",
+   "root_cause_category": "tooling_issue",
+   "status": "resolved",
+   "days_to_resolve": 2.0
+  },
+  {
    "escalation_id": "ESC_000011",
-   "date": "2026-04-08",
+   "date": "2026-03-22",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev4",
@@ -2240,7 +3096,7 @@
   },
   {
    "escalation_id": "ESC_000012",
-   "date": "2026-04-09",
+   "date": "2026-03-23",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -2252,19 +3108,7 @@
   },
   {
    "escalation_id": "ESC_000013",
-   "date": "2026-04-10",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Audio Evaluation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 3.0
-  },
-  {
-   "escalation_id": "ESC_000014",
-   "date": "2026-04-10",
+   "date": "2026-03-24",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev3",
@@ -2275,8 +3119,8 @@
    "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000015",
-   "date": "2026-04-10",
+   "escalation_id": "ESC_000014",
+   "date": "2026-03-24",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -2287,20 +3131,20 @@
    "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000016",
-   "date": "2026-04-13",
+   "escalation_id": "ESC_000015",
+   "date": "2026-03-25",
    "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_02",
-   "severity": "sev3",
-   "customer_segment": "strategic",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
    "escalation_summary": "Audio Evaluation escalation linked to policy ambiguity.",
    "root_cause_category": "policy_ambiguity",
    "status": "resolved",
-   "days_to_resolve": 9.0
+   "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000017",
-   "date": "2026-04-13",
+   "escalation_id": "ESC_000016",
+   "date": "2026-03-27",
    "work_type": "image_annotation",
    "team_id": "TEAM_APAC_IMAGE_04",
    "severity": "sev2",
@@ -2311,8 +3155,20 @@
    "days_to_resolve": 2.0
   },
   {
+   "escalation_id": "ESC_000017",
+   "date": "2026-03-27",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_02",
+   "severity": "sev3",
+   "customer_segment": "strategic",
+   "escalation_summary": "Audio Evaluation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 9.0
+  },
+  {
    "escalation_id": "ESC_000018",
-   "date": "2026-04-14",
+   "date": "2026-03-29",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev4",
@@ -2324,19 +3180,7 @@
   },
   {
    "escalation_id": "ESC_000019",
-   "date": "2026-04-15",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_01",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000020",
-   "date": "2026-04-15",
+   "date": "2026-03-29",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev1",
@@ -2347,8 +3191,32 @@
    "days_to_resolve": 3.0
   },
   {
+   "escalation_id": "ESC_000020",
+   "date": "2026-03-30",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_01",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
    "escalation_id": "ESC_000021",
-   "date": "2026-04-19",
+   "date": "2026-04-03",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev4",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Code Review escalation linked to workflow handoff gap.",
+   "root_cause_category": "workflow_handoff_gap",
+   "status": "resolved",
+   "days_to_resolve": 4.0
+  },
+  {
+   "escalation_id": "ESC_000022",
+   "date": "2026-04-03",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev4",
@@ -2359,20 +3227,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000022",
-   "date": "2026-04-20",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
-   "severity": "sev1",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
    "escalation_id": "ESC_000023",
-   "date": "2026-04-20",
+   "date": "2026-04-03",
    "work_type": "image_annotation",
    "team_id": "TEAM_APAC_IMAGE_03",
    "severity": "sev4",
@@ -2384,19 +3240,31 @@
   },
   {
    "escalation_id": "ESC_000024",
-   "date": "2026-04-20",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev4",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Code Review escalation linked to workflow handoff gap.",
-   "root_cause_category": "workflow_handoff_gap",
-   "status": "resolved",
-   "days_to_resolve": 4.0
+   "date": "2026-04-03",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_02",
+   "severity": "sev1",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "open",
+   "days_to_resolve": null
   },
   {
    "escalation_id": "ESC_000025",
-   "date": "2026-04-23",
+   "date": "2026-04-06",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_03",
+   "severity": "sev4",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Image Annotation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 2.0
+  },
+  {
+   "escalation_id": "ESC_000026",
+   "date": "2026-04-06",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev4",
@@ -2407,20 +3275,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000026",
-   "date": "2026-04-23",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_02",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Code Review escalation linked to reviewer misalignment.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "resolved",
-   "days_to_resolve": 11.0
-  },
-  {
    "escalation_id": "ESC_000027",
-   "date": "2026-04-23",
+   "date": "2026-04-06",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -2432,19 +3288,19 @@
   },
   {
    "escalation_id": "ESC_000028",
-   "date": "2026-04-23",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_03",
-   "severity": "sev4",
+   "date": "2026-04-07",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_02",
+   "severity": "sev3",
    "customer_segment": "enterprise",
-   "escalation_summary": "Image Annotation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
+   "escalation_summary": "Code Review escalation linked to reviewer misalignment.",
+   "root_cause_category": "reviewer_misalignment",
    "status": "resolved",
-   "days_to_resolve": 2.0
+   "days_to_resolve": 11.0
   },
   {
    "escalation_id": "ESC_000029",
-   "date": "2026-04-24",
+   "date": "2026-04-07",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev3",
@@ -2456,7 +3312,7 @@
   },
   {
    "escalation_id": "ESC_000030",
-   "date": "2026-04-24",
+   "date": "2026-04-07",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -2468,31 +3324,7 @@
   },
   {
    "escalation_id": "ESC_000031",
-   "date": "2026-04-26",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_03",
-   "severity": "sev3",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Code Review escalation linked to reviewer misalignment.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000032",
-   "date": "2026-04-27",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_04",
-   "severity": "sev2",
-   "customer_segment": "startup",
-   "escalation_summary": "Image Annotation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 4.0
-  },
-  {
-   "escalation_id": "ESC_000033",
-   "date": "2026-04-27",
+   "date": "2026-04-10",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -2503,8 +3335,32 @@
    "days_to_resolve": 5.0
   },
   {
+   "escalation_id": "ESC_000032",
+   "date": "2026-04-10",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_03",
+   "severity": "sev3",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Code Review escalation linked to reviewer misalignment.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000033",
+   "date": "2026-04-10",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_04",
+   "severity": "sev2",
+   "customer_segment": "startup",
+   "escalation_summary": "Image Annotation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 4.0
+  },
+  {
    "escalation_id": "ESC_000034",
-   "date": "2026-04-28",
+   "date": "2026-04-11",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -2516,7 +3372,7 @@
   },
   {
    "escalation_id": "ESC_000035",
-   "date": "2026-04-28",
+   "date": "2026-04-11",
    "work_type": "image_annotation",
    "team_id": "TEAM_APAC_IMAGE_04",
    "severity": "sev3",
@@ -2528,19 +3384,7 @@
   },
   {
    "escalation_id": "ESC_000036",
-   "date": "2026-04-30",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 3.0
-  },
-  {
-   "escalation_id": "ESC_000037",
-   "date": "2026-04-30",
+   "date": "2026-04-13",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -2551,8 +3395,20 @@
    "days_to_resolve": 5.0
   },
   {
+   "escalation_id": "ESC_000037",
+   "date": "2026-04-13",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 3.0
+  },
+  {
    "escalation_id": "ESC_000038",
-   "date": "2026-05-01",
+   "date": "2026-04-14",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev3",
@@ -2564,7 +3420,7 @@
   },
   {
    "escalation_id": "ESC_000039",
-   "date": "2026-05-01",
+   "date": "2026-04-14",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev3",
@@ -2576,7 +3432,7 @@
   },
   {
    "escalation_id": "ESC_000040",
-   "date": "2026-05-07",
+   "date": "2026-04-20",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev4",
@@ -2588,19 +3444,19 @@
   },
   {
    "escalation_id": "ESC_000041",
-   "date": "2026-05-07",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_01",
-   "severity": "sev3",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Image Annotation escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 6.0
+   "date": "2026-04-20",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev4",
+   "customer_segment": "startup",
+   "escalation_summary": "Code Review escalation linked to workflow handoff gap.",
+   "root_cause_category": "workflow_handoff_gap",
+   "status": "in_progress",
+   "days_to_resolve": null
   },
   {
    "escalation_id": "ESC_000042",
-   "date": "2026-05-07",
+   "date": "2026-04-20",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -2612,19 +3468,7 @@
   },
   {
    "escalation_id": "ESC_000043",
-   "date": "2026-05-07",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev4",
-   "customer_segment": "startup",
-   "escalation_summary": "Code Review escalation linked to workflow handoff gap.",
-   "root_cause_category": "workflow_handoff_gap",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000044",
-   "date": "2026-05-08",
+   "date": "2026-04-21",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev4",
@@ -2635,8 +3479,8 @@
    "days_to_resolve": 7.0
   },
   {
-   "escalation_id": "ESC_000045",
-   "date": "2026-05-08",
+   "escalation_id": "ESC_000044",
+   "date": "2026-04-21",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -2647,8 +3491,20 @@
    "days_to_resolve": 5.0
   },
   {
+   "escalation_id": "ESC_000045",
+   "date": "2026-04-21",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_01",
+   "severity": "sev3",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Image Annotation escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 6.0
+  },
+  {
    "escalation_id": "ESC_000046",
-   "date": "2026-05-09",
+   "date": "2026-04-22",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2660,7 +3516,7 @@
   },
   {
    "escalation_id": "ESC_000047",
-   "date": "2026-05-09",
+   "date": "2026-04-22",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev4",
@@ -2672,7 +3528,7 @@
   },
   {
    "escalation_id": "ESC_000048",
-   "date": "2026-05-09",
+   "date": "2026-04-22",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev4",
@@ -2684,7 +3540,7 @@
   },
   {
    "escalation_id": "ESC_000049",
-   "date": "2026-05-09",
+   "date": "2026-04-22",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -2696,19 +3552,7 @@
   },
   {
    "escalation_id": "ESC_000050",
-   "date": "2026-05-11",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_02",
-   "severity": "sev4",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Image Annotation escalation linked to tooling issue.",
-   "root_cause_category": "tooling_issue",
-   "status": "resolved",
-   "days_to_resolve": 2.0
-  },
-  {
-   "escalation_id": "ESC_000051",
-   "date": "2026-05-11",
+   "date": "2026-04-24",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev4",
@@ -2719,8 +3563,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000052",
-   "date": "2026-05-11",
+   "escalation_id": "ESC_000051",
+   "date": "2026-04-24",
    "work_type": "image_annotation",
    "team_id": "TEAM_APAC_IMAGE_02",
    "severity": "sev3",
@@ -2731,8 +3575,8 @@
    "days_to_resolve": 1.0
   },
   {
-   "escalation_id": "ESC_000053",
-   "date": "2026-05-11",
+   "escalation_id": "ESC_000052",
+   "date": "2026-04-24",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
@@ -2743,8 +3587,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000054",
-   "date": "2026-05-11",
+   "escalation_id": "ESC_000053",
+   "date": "2026-04-24",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev4",
@@ -2755,8 +3599,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000055",
-   "date": "2026-05-11",
+   "escalation_id": "ESC_000054",
+   "date": "2026-04-24",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -2767,20 +3611,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000056",
-   "date": "2026-05-12",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Rlhf Evaluation escalation linked to reviewer misalignment.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "resolved",
-   "days_to_resolve": 5.0
-  },
-  {
-   "escalation_id": "ESC_000057",
-   "date": "2026-05-12",
+   "escalation_id": "ESC_000055",
+   "date": "2026-04-25",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev4",
@@ -2791,20 +3623,20 @@
    "days_to_resolve": 5.0
   },
   {
-   "escalation_id": "ESC_000058",
-   "date": "2026-05-12",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_02",
-   "severity": "sev1",
-   "customer_segment": "startup",
-   "escalation_summary": "Code Review escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
+   "escalation_id": "ESC_000056",
+   "date": "2026-04-25",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_02",
+   "severity": "sev4",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Image Annotation escalation linked to tooling issue.",
+   "root_cause_category": "tooling_issue",
    "status": "resolved",
-   "days_to_resolve": 10.0
+   "days_to_resolve": 2.0
   },
   {
-   "escalation_id": "ESC_000059",
-   "date": "2026-05-13",
+   "escalation_id": "ESC_000057",
+   "date": "2026-04-26",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev3",
@@ -2815,8 +3647,8 @@
    "days_to_resolve": 4.0
   },
   {
-   "escalation_id": "ESC_000060",
-   "date": "2026-05-13",
+   "escalation_id": "ESC_000058",
+   "date": "2026-04-26",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -2827,8 +3659,32 @@
    "days_to_resolve": 3.0
   },
   {
+   "escalation_id": "ESC_000059",
+   "date": "2026-04-26",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_02",
+   "severity": "sev1",
+   "customer_segment": "startup",
+   "escalation_summary": "Code Review escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 10.0
+  },
+  {
+   "escalation_id": "ESC_000060",
+   "date": "2026-04-26",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Audio Evaluation escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 3.0
+  },
+  {
    "escalation_id": "ESC_000061",
-   "date": "2026-05-13",
+   "date": "2026-04-26",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -2840,43 +3696,19 @@
   },
   {
    "escalation_id": "ESC_000062",
-   "date": "2026-05-13",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev4",
+   "date": "2026-04-26",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev2",
    "customer_segment": "mid_market",
-   "escalation_summary": "Audio Evaluation escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
+   "escalation_summary": "Rlhf Evaluation escalation linked to reviewer misalignment.",
+   "root_cause_category": "reviewer_misalignment",
    "status": "resolved",
-   "days_to_resolve": 3.0
+   "days_to_resolve": 5.0
   },
   {
    "escalation_id": "ESC_000063",
-   "date": "2026-05-14",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 3.0
-  },
-  {
-   "escalation_id": "ESC_000064",
-   "date": "2026-05-14",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_02",
-   "severity": "sev4",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Image Annotation escalation linked to capacity shortfall.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000065",
-   "date": "2026-05-14",
+   "date": "2026-04-27",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -2887,8 +3719,20 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000066",
-   "date": "2026-05-15",
+   "escalation_id": "ESC_000064",
+   "date": "2026-04-27",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 3.0
+  },
+  {
+   "escalation_id": "ESC_000065",
+   "date": "2026-04-28",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -2899,8 +3743,20 @@
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000066",
+   "date": "2026-04-28",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_02",
+   "severity": "sev3",
+   "customer_segment": "strategic",
+   "escalation_summary": "Code Review escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 3.0
+  },
+  {
    "escalation_id": "ESC_000067",
-   "date": "2026-05-15",
+   "date": "2026-04-28",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -2912,31 +3768,19 @@
   },
   {
    "escalation_id": "ESC_000068",
-   "date": "2026-05-15",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_02",
-   "severity": "sev3",
-   "customer_segment": "strategic",
-   "escalation_summary": "Code Review escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 3.0
+   "date": "2026-04-28",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_02",
+   "severity": "sev4",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Image Annotation escalation linked to capacity shortfall.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "open",
+   "days_to_resolve": null
   },
   {
    "escalation_id": "ESC_000069",
-   "date": "2026-05-15",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 8.0
-  },
-  {
-   "escalation_id": "ESC_000070",
-   "date": "2026-05-16",
+   "date": "2026-04-29",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev2",
@@ -2947,8 +3791,20 @@
    "days_to_resolve": 9.0
   },
   {
+   "escalation_id": "ESC_000070",
+   "date": "2026-04-29",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 8.0
+  },
+  {
    "escalation_id": "ESC_000071",
-   "date": "2026-05-16",
+   "date": "2026-04-29",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -2960,19 +3816,7 @@
   },
   {
    "escalation_id": "ESC_000072",
-   "date": "2026-05-17",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_02",
-   "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Audio Evaluation escalation linked to sla miss.",
-   "root_cause_category": "sla_miss",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000073",
-   "date": "2026-05-17",
+   "date": "2026-04-30",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev4",
@@ -2983,8 +3827,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000074",
-   "date": "2026-05-17",
+   "escalation_id": "ESC_000073",
+   "date": "2026-04-30",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev4",
@@ -2995,8 +3839,8 @@
    "days_to_resolve": 1.0
   },
   {
-   "escalation_id": "ESC_000075",
-   "date": "2026-05-18",
+   "escalation_id": "ESC_000074",
+   "date": "2026-05-01",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev4",
@@ -3007,20 +3851,20 @@
    "days_to_resolve": 5.0
   },
   {
-   "escalation_id": "ESC_000076",
-   "date": "2026-05-19",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
+   "escalation_id": "ESC_000075",
+   "date": "2026-05-01",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "open",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Audio Evaluation escalation linked to sla miss.",
+   "root_cause_category": "sla_miss",
+   "status": "in_progress",
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000077",
-   "date": "2026-05-19",
+   "escalation_id": "ESC_000076",
+   "date": "2026-05-02",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
@@ -3031,20 +3875,20 @@
    "days_to_resolve": 2.0
   },
   {
-   "escalation_id": "ESC_000078",
-   "date": "2026-05-19",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
+   "escalation_id": "ESC_000077",
+   "date": "2026-05-03",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Code Review escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 3.0
+   "customer_segment": "strategic",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "open",
+   "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000079",
-   "date": "2026-05-20",
+   "escalation_id": "ESC_000078",
+   "date": "2026-05-03",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
@@ -3055,8 +3899,20 @@
    "days_to_resolve": 7.0
   },
   {
+   "escalation_id": "ESC_000079",
+   "date": "2026-05-03",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Code Review escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 3.0
+  },
+  {
    "escalation_id": "ESC_000080",
-   "date": "2026-05-20",
+   "date": "2026-05-03",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev4",
@@ -3068,55 +3924,7 @@
   },
   {
    "escalation_id": "ESC_000081",
-   "date": "2026-05-21",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Audio Evaluation escalation linked to workflow handoff gap.",
-   "root_cause_category": "workflow_handoff_gap",
-   "status": "resolved",
-   "days_to_resolve": 6.0
-  },
-  {
-   "escalation_id": "ESC_000082",
-   "date": "2026-05-21",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev3",
-   "customer_segment": "strategic",
-   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-   "root_cause_category": "quality_defect",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000083",
-   "date": "2026-05-21",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Another customer requirement change hit expert review; instructions not propagated.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "resolved",
-   "days_to_resolve": 1.0
-  },
-  {
-   "escalation_id": "ESC_000084",
-   "date": "2026-05-21",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
-   "severity": "sev4",
-   "customer_segment": "strategic",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000085",
-   "date": "2026-05-21",
+   "date": "2026-05-04",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -3127,8 +3935,56 @@
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000082",
+   "date": "2026-05-04",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_02",
+   "severity": "sev4",
+   "customer_segment": "strategic",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000083",
+   "date": "2026-05-04",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev3",
+   "customer_segment": "strategic",
+   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
+   "root_cause_category": "quality_defect",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000084",
+   "date": "2026-05-04",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Audio Evaluation escalation linked to workflow handoff gap.",
+   "root_cause_category": "workflow_handoff_gap",
+   "status": "resolved",
+   "days_to_resolve": 6.0
+  },
+  {
+   "escalation_id": "ESC_000085",
+   "date": "2026-05-04",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_02",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Another customer requirement change hit expert review; instructions not propagated.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "resolved",
+   "days_to_resolve": 1.0
+  },
+  {
    "escalation_id": "ESC_000086",
-   "date": "2026-05-21",
+   "date": "2026-05-04",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -3140,7 +3996,7 @@
   },
   {
    "escalation_id": "ESC_000087",
-   "date": "2026-05-22",
+   "date": "2026-05-05",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev3",
@@ -3152,19 +4008,7 @@
   },
   {
    "escalation_id": "ESC_000088",
-   "date": "2026-05-23",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_02",
-   "severity": "sev4",
-   "customer_segment": "strategic",
-   "escalation_summary": "Image Annotation escalation linked to capacity shortfall.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "resolved",
-   "days_to_resolve": 3.0
-  },
-  {
-   "escalation_id": "ESC_000089",
-   "date": "2026-05-23",
+   "date": "2026-05-06",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev4",
@@ -3175,20 +4019,20 @@
    "days_to_resolve": 5.0
   },
   {
-   "escalation_id": "ESC_000090",
-   "date": "2026-05-23",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev3",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
+   "escalation_id": "ESC_000089",
+   "date": "2026-05-06",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_02",
+   "severity": "sev4",
+   "customer_segment": "strategic",
+   "escalation_summary": "Image Annotation escalation linked to capacity shortfall.",
+   "root_cause_category": "capacity_shortfall",
    "status": "resolved",
    "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000091",
-   "date": "2026-05-24",
+   "escalation_id": "ESC_000090",
+   "date": "2026-05-07",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev4",
@@ -3199,8 +4043,20 @@
    "days_to_resolve": 6.0
   },
   {
+   "escalation_id": "ESC_000091",
+   "date": "2026-05-07",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev3",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 3.0
+  },
+  {
    "escalation_id": "ESC_000092",
-   "date": "2026-05-25",
+   "date": "2026-05-08",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
@@ -3212,7 +4068,7 @@
   },
   {
    "escalation_id": "ESC_000093",
-   "date": "2026-05-25",
+   "date": "2026-05-08",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev2",
@@ -3224,7 +4080,7 @@
   },
   {
    "escalation_id": "ESC_000094",
-   "date": "2026-05-25",
+   "date": "2026-05-08",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev4",
@@ -3236,19 +4092,7 @@
   },
   {
    "escalation_id": "ESC_000095",
-   "date": "2026-05-26",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_03",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Image Annotation escalation linked to sla miss.",
-   "root_cause_category": "sla_miss",
-   "status": "resolved",
-   "days_to_resolve": 2.0
-  },
-  {
-   "escalation_id": "ESC_000096",
-   "date": "2026-05-26",
+   "date": "2026-05-09",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev3",
@@ -3259,8 +4103,8 @@
    "days_to_resolve": 6.0
   },
   {
-   "escalation_id": "ESC_000097",
-   "date": "2026-05-26",
+   "escalation_id": "ESC_000096",
+   "date": "2026-05-09",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev2",
@@ -3271,8 +4115,20 @@
    "days_to_resolve": 5.0
   },
   {
+   "escalation_id": "ESC_000097",
+   "date": "2026-05-09",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_03",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Image Annotation escalation linked to sla miss.",
+   "root_cause_category": "sla_miss",
+   "status": "resolved",
+   "days_to_resolve": 2.0
+  },
+  {
    "escalation_id": "ESC_000098",
-   "date": "2026-05-26",
+   "date": "2026-05-09",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev4",
@@ -3284,7 +4140,19 @@
   },
   {
    "escalation_id": "ESC_000099",
-   "date": "2026-05-26",
+   "date": "2026-05-09",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev3",
+   "customer_segment": "strategic",
+   "escalation_summary": "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000100",
+   "date": "2026-05-09",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev4",
@@ -3295,20 +4163,8 @@
    "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000100",
-   "date": "2026-05-26",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev4",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 13.0
-  },
-  {
    "escalation_id": "ESC_000101",
-   "date": "2026-05-26",
+   "date": "2026-05-09",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev4",
@@ -3320,19 +4176,19 @@
   },
   {
    "escalation_id": "ESC_000102",
-   "date": "2026-05-26",
+   "date": "2026-05-09",
    "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev3",
-   "customer_segment": "strategic",
-   "escalation_summary": "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev4",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording.",
    "root_cause_category": "policy_ambiguity",
-   "status": "in_progress",
-   "days_to_resolve": null
+   "status": "resolved",
+   "days_to_resolve": 13.0
   },
   {
    "escalation_id": "ESC_000103",
-   "date": "2026-05-27",
+   "date": "2026-05-11",
    "work_type": "image_annotation",
    "team_id": "TEAM_APAC_IMAGE_02",
    "severity": "sev4",
@@ -3344,31 +4200,7 @@
   },
   {
    "escalation_id": "ESC_000104",
-   "date": "2026-05-28",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev3",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "resolved",
-   "days_to_resolve": 1.0
-  },
-  {
-   "escalation_id": "ESC_000105",
-   "date": "2026-05-28",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev3",
-   "customer_segment": "startup",
-   "escalation_summary": "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 2.0
-  },
-  {
-   "escalation_id": "ESC_000106",
-   "date": "2026-05-28",
+   "date": "2026-05-11",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -3379,8 +4211,32 @@
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000105",
+   "date": "2026-05-11",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev3",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "resolved",
+   "days_to_resolve": 1.0
+  },
+  {
+   "escalation_id": "ESC_000106",
+   "date": "2026-05-11",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev3",
+   "customer_segment": "startup",
+   "escalation_summary": "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 2.0
+  },
+  {
    "escalation_id": "ESC_000107",
-   "date": "2026-05-29",
+   "date": "2026-05-12",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -3392,19 +4248,7 @@
   },
   {
    "escalation_id": "ESC_000108",
-   "date": "2026-05-29",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Code Review escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 3.0
-  },
-  {
-   "escalation_id": "ESC_000109",
-   "date": "2026-05-29",
+   "date": "2026-05-12",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -3415,8 +4259,20 @@
    "days_to_resolve": 3.0
   },
   {
+   "escalation_id": "ESC_000109",
+   "date": "2026-05-12",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Code Review escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 3.0
+  },
+  {
    "escalation_id": "ESC_000110",
-   "date": "2026-05-29",
+   "date": "2026-05-12",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -3428,19 +4284,7 @@
   },
   {
    "escalation_id": "ESC_000111",
-   "date": "2026-05-30",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_02",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000112",
-   "date": "2026-05-30",
+   "date": "2026-05-13",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -3451,20 +4295,20 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000113",
-   "date": "2026-05-31",
+   "escalation_id": "ESC_000112",
+   "date": "2026-05-13",
    "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev3",
-   "customer_segment": "strategic",
+   "team_id": "TEAM_APAC_RLHF_02",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
    "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
    "root_cause_category": "policy_ambiguity",
-   "status": "in_progress",
+   "status": "open",
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000114",
-   "date": "2026-05-31",
+   "escalation_id": "ESC_000113",
+   "date": "2026-05-14",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev3",
@@ -3475,20 +4319,8 @@
    "days_to_resolve": 12.0
   },
   {
-   "escalation_id": "ESC_000115",
-   "date": "2026-06-01",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
-   "severity": "sev3",
-   "customer_segment": "startup",
-   "escalation_summary": "Expert reviewers working from stale requirements after a customer spec update.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000116",
-   "date": "2026-06-01",
+   "escalation_id": "ESC_000114",
+   "date": "2026-05-15",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev4",
@@ -3499,8 +4331,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000117",
-   "date": "2026-06-01",
+   "escalation_id": "ESC_000115",
+   "date": "2026-05-15",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev1",
@@ -3511,20 +4343,44 @@
    "days_to_resolve": 1.0
   },
   {
-   "escalation_id": "ESC_000118",
-   "date": "2026-06-02",
+   "escalation_id": "ESC_000116",
+   "date": "2026-05-15",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev3",
+   "customer_segment": "startup",
+   "escalation_summary": "Expert reviewers working from stale requirements after a customer spec update.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000117",
+   "date": "2026-05-15",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev3",
+   "customer_segment": "strategic",
+   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000118",
+   "date": "2026-05-16",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_01",
+   "severity": "sev3",
    "customer_segment": "mid_market",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "escalation_summary": "Requirement churn from the customer forcing repeated expert review rework.",
    "root_cause_category": "customer_requirement_change",
    "status": "resolved",
-   "days_to_resolve": 7.0
+   "days_to_resolve": 1.0
   },
   {
    "escalation_id": "ESC_000119",
-   "date": "2026-06-02",
+   "date": "2026-05-16",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev2",
@@ -3536,19 +4392,19 @@
   },
   {
    "escalation_id": "ESC_000120",
-   "date": "2026-06-02",
+   "date": "2026-05-16",
    "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_01",
+   "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev3",
    "customer_segment": "mid_market",
-   "escalation_summary": "Requirement churn from the customer forcing repeated expert review rework.",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
    "root_cause_category": "customer_requirement_change",
    "status": "resolved",
-   "days_to_resolve": 1.0
+   "days_to_resolve": 7.0
   },
   {
    "escalation_id": "ESC_000121",
-   "date": "2026-06-03",
+   "date": "2026-05-17",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -3560,7 +4416,7 @@
   },
   {
    "escalation_id": "ESC_000122",
-   "date": "2026-06-03",
+   "date": "2026-05-17",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev4",
@@ -3572,19 +4428,7 @@
   },
   {
    "escalation_id": "ESC_000123",
-   "date": "2026-06-03",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 1.0
-  },
-  {
-   "escalation_id": "ESC_000124",
-   "date": "2026-06-03",
+   "date": "2026-05-17",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev3",
@@ -3595,8 +4439,8 @@
    "days_to_resolve": 4.0
   },
   {
-   "escalation_id": "ESC_000125",
-   "date": "2026-06-03",
+   "escalation_id": "ESC_000124",
+   "date": "2026-05-17",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -3607,8 +4451,20 @@
    "days_to_resolve": 4.0
   },
   {
+   "escalation_id": "ESC_000125",
+   "date": "2026-05-17",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 1.0
+  },
+  {
    "escalation_id": "ESC_000126",
-   "date": "2026-06-04",
+   "date": "2026-05-18",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -3620,19 +4476,7 @@
   },
   {
    "escalation_id": "ESC_000127",
-   "date": "2026-06-04",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
-   "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000128",
-   "date": "2026-06-04",
+   "date": "2026-05-18",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -3643,20 +4487,8 @@
    "days_to_resolve": 6.0
   },
   {
-   "escalation_id": "ESC_000129",
-   "date": "2026-06-04",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "resolved",
-   "days_to_resolve": 9.0
-  },
-  {
-   "escalation_id": "ESC_000130",
-   "date": "2026-06-04",
+   "escalation_id": "ESC_000128",
+   "date": "2026-05-18",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev3",
@@ -3667,8 +4499,32 @@
    "days_to_resolve": 3.0
   },
   {
+   "escalation_id": "ESC_000129",
+   "date": "2026-05-18",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_02",
+   "severity": "sev2",
+   "customer_segment": "strategic",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000130",
+   "date": "2026-05-18",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "resolved",
+   "days_to_resolve": 9.0
+  },
+  {
    "escalation_id": "ESC_000131",
-   "date": "2026-06-05",
+   "date": "2026-05-19",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev2",
@@ -3680,31 +4536,7 @@
   },
   {
    "escalation_id": "ESC_000132",
-   "date": "2026-06-06",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_02",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000133",
-   "date": "2026-06-06",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_02",
-   "severity": "sev3",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Audio evaluation backlog growing; not enough specialist reviewers on shift.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "resolved",
-   "days_to_resolve": 4.0
-  },
-  {
-   "escalation_id": "ESC_000134",
-   "date": "2026-06-06",
+   "date": "2026-05-20",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev4",
@@ -3715,20 +4547,20 @@
    "days_to_resolve": 6.0
   },
   {
-   "escalation_id": "ESC_000135",
-   "date": "2026-06-06",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_02",
+   "escalation_id": "ESC_000133",
+   "date": "2026-05-20",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Repeated quality defects found post-delivery in code review samples.",
-   "root_cause_category": "quality_defect",
+   "customer_segment": "strategic",
+   "escalation_summary": "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed.",
+   "root_cause_category": "reviewer_misalignment",
    "status": "resolved",
-   "days_to_resolve": 2.0
+   "days_to_resolve": 5.0
   },
   {
-   "escalation_id": "ESC_000136",
-   "date": "2026-06-06",
+   "escalation_id": "ESC_000134",
+   "date": "2026-05-20",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev2",
@@ -3739,8 +4571,32 @@
    "days_to_resolve": 2.0
   },
   {
+   "escalation_id": "ESC_000135",
+   "date": "2026-05-20",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_02",
+   "severity": "sev3",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Audio evaluation backlog growing; not enough specialist reviewers on shift.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "resolved",
+   "days_to_resolve": 4.0
+  },
+  {
+   "escalation_id": "ESC_000136",
+   "date": "2026-05-20",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_02",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Repeated quality defects found post-delivery in code review samples.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 2.0
+  },
+  {
    "escalation_id": "ESC_000137",
-   "date": "2026-06-06",
+   "date": "2026-05-20",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev3",
@@ -3752,19 +4608,19 @@
   },
   {
    "escalation_id": "ESC_000138",
-   "date": "2026-06-06",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_02",
-   "severity": "sev3",
-   "customer_segment": "strategic",
-   "escalation_summary": "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "resolved",
-   "days_to_resolve": 5.0
+   "date": "2026-05-20",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_02",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "in_progress",
+   "days_to_resolve": null
   },
   {
    "escalation_id": "ESC_000139",
-   "date": "2026-06-07",
+   "date": "2026-05-21",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev3",
@@ -3776,19 +4632,7 @@
   },
   {
    "escalation_id": "ESC_000140",
-   "date": "2026-06-07",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Code Review escalation linked to workflow handoff gap.",
-   "root_cause_category": "workflow_handoff_gap",
-   "status": "resolved",
-   "days_to_resolve": 4.0
-  },
-  {
-   "escalation_id": "ESC_000141",
-   "date": "2026-06-07",
+   "date": "2026-05-21",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -3799,8 +4643,20 @@
    "days_to_resolve": 3.0
   },
   {
+   "escalation_id": "ESC_000141",
+   "date": "2026-05-21",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Code Review escalation linked to workflow handoff gap.",
+   "root_cause_category": "workflow_handoff_gap",
+   "status": "resolved",
+   "days_to_resolve": 4.0
+  },
+  {
    "escalation_id": "ESC_000142",
-   "date": "2026-06-08",
+   "date": "2026-05-22",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -3812,19 +4668,7 @@
   },
   {
    "escalation_id": "ESC_000143",
-   "date": "2026-06-09",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev3",
-   "customer_segment": "strategic",
-   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 5.0
-  },
-  {
-   "escalation_id": "ESC_000144",
-   "date": "2026-06-09",
+   "date": "2026-05-23",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev3",
@@ -3835,20 +4679,20 @@
    "days_to_resolve": 4.0
   },
   {
-   "escalation_id": "ESC_000145",
-   "date": "2026-06-10",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
-   "root_cause_category": "policy_ambiguity",
+   "escalation_id": "ESC_000144",
+   "date": "2026-05-23",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev3",
+   "customer_segment": "strategic",
+   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
+   "root_cause_category": "quality_defect",
    "status": "resolved",
-   "days_to_resolve": 6.0
+   "days_to_resolve": 5.0
   },
   {
-   "escalation_id": "ESC_000146",
-   "date": "2026-06-10",
+   "escalation_id": "ESC_000145",
+   "date": "2026-05-24",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev3",
@@ -3859,8 +4703,8 @@
    "days_to_resolve": 2.0
   },
   {
-   "escalation_id": "ESC_000147",
-   "date": "2026-06-10",
+   "escalation_id": "ESC_000146",
+   "date": "2026-05-24",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev3",
@@ -3871,8 +4715,20 @@
    "days_to_resolve": 11.0
   },
   {
+   "escalation_id": "ESC_000147",
+   "date": "2026-05-24",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 6.0
+  },
+  {
    "escalation_id": "ESC_000148",
-   "date": "2026-06-10",
+   "date": "2026-05-24",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -3884,43 +4740,7 @@
   },
   {
    "escalation_id": "ESC_000149",
-   "date": "2026-06-11",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Another customer requirement change hit expert review; instructions not propagated.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "resolved",
-   "days_to_resolve": 8.0
-  },
-  {
-   "escalation_id": "ESC_000150",
-   "date": "2026-06-11",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Code Review escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 1.0
-  },
-  {
-   "escalation_id": "ESC_000151",
-   "date": "2026-06-11",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_01",
-   "severity": "sev3",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "resolved",
-   "days_to_resolve": 8.0
-  },
-  {
-   "escalation_id": "ESC_000152",
-   "date": "2026-06-11",
+   "date": "2026-05-25",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -3931,8 +4751,44 @@
    "days_to_resolve": 5.0
   },
   {
+   "escalation_id": "ESC_000150",
+   "date": "2026-05-25",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_02",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Another customer requirement change hit expert review; instructions not propagated.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "resolved",
+   "days_to_resolve": 8.0
+  },
+  {
+   "escalation_id": "ESC_000151",
+   "date": "2026-05-25",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Code Review escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 1.0
+  },
+  {
+   "escalation_id": "ESC_000152",
+   "date": "2026-05-25",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_01",
+   "severity": "sev3",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "resolved",
+   "days_to_resolve": 8.0
+  },
+  {
    "escalation_id": "ESC_000153",
-   "date": "2026-06-12",
+   "date": "2026-05-26",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -3944,43 +4800,19 @@
   },
   {
    "escalation_id": "ESC_000154",
-   "date": "2026-06-13",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_02",
-   "severity": "sev3",
+   "date": "2026-05-27",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_02",
+   "severity": "sev4",
    "customer_segment": "enterprise",
-   "escalation_summary": "Rlhf Evaluation escalation linked to reviewer misalignment.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "open",
-   "days_to_resolve": null
+   "escalation_summary": "Image Annotation escalation linked to tooling issue.",
+   "root_cause_category": "tooling_issue",
+   "status": "resolved",
+   "days_to_resolve": 9.0
   },
   {
    "escalation_id": "ESC_000155",
-   "date": "2026-06-13",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "resolved",
-   "days_to_resolve": 4.0
-  },
-  {
-   "escalation_id": "ESC_000156",
-   "date": "2026-06-13",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_02",
-   "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 7.0
-  },
-  {
-   "escalation_id": "ESC_000157",
-   "date": "2026-06-13",
+   "date": "2026-05-27",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev4",
@@ -3991,8 +4823,20 @@
    "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000158",
-   "date": "2026-06-13",
+   "escalation_id": "ESC_000156",
+   "date": "2026-05-27",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev2",
+   "customer_segment": "strategic",
+   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "resolved",
+   "days_to_resolve": 4.0
+  },
+  {
+   "escalation_id": "ESC_000157",
+   "date": "2026-05-27",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -4003,8 +4847,20 @@
    "days_to_resolve": 6.0
   },
   {
+   "escalation_id": "ESC_000158",
+   "date": "2026-05-27",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev1",
+   "customer_segment": "mid_market",
+   "escalation_summary": "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "resolved",
+   "days_to_resolve": 6.0
+  },
+  {
    "escalation_id": "ESC_000159",
-   "date": "2026-06-13",
+   "date": "2026-05-27",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -4016,43 +4872,31 @@
   },
   {
    "escalation_id": "ESC_000160",
-   "date": "2026-06-13",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_02",
-   "severity": "sev4",
+   "date": "2026-05-27",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_02",
+   "severity": "sev3",
    "customer_segment": "enterprise",
-   "escalation_summary": "Image Annotation escalation linked to tooling issue.",
-   "root_cause_category": "tooling_issue",
-   "status": "resolved",
-   "days_to_resolve": 9.0
+   "escalation_summary": "Rlhf Evaluation escalation linked to reviewer misalignment.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "open",
+   "days_to_resolve": null
   },
   {
    "escalation_id": "ESC_000161",
-   "date": "2026-06-13",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev1",
-   "customer_segment": "mid_market",
-   "escalation_summary": "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed.",
-   "root_cause_category": "reviewer_misalignment",
+   "date": "2026-05-27",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_02",
+   "severity": "sev2",
+   "customer_segment": "strategic",
+   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
+   "root_cause_category": "quality_defect",
    "status": "resolved",
-   "days_to_resolve": 6.0
+   "days_to_resolve": 7.0
   },
   {
    "escalation_id": "ESC_000162",
-   "date": "2026-06-14",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_02",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 5.0
-  },
-  {
-   "escalation_id": "ESC_000163",
-   "date": "2026-06-14",
+   "date": "2026-05-28",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -4063,8 +4907,8 @@
    "days_to_resolve": 7.0
   },
   {
-   "escalation_id": "ESC_000164",
-   "date": "2026-06-14",
+   "escalation_id": "ESC_000163",
+   "date": "2026-05-28",
    "work_type": "image_annotation",
    "team_id": "TEAM_APAC_IMAGE_04",
    "severity": "sev4",
@@ -4075,8 +4919,8 @@
    "days_to_resolve": 10.0
   },
   {
-   "escalation_id": "ESC_000165",
-   "date": "2026-06-14",
+   "escalation_id": "ESC_000164",
+   "date": "2026-05-28",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev1",
@@ -4087,20 +4931,32 @@
    "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000166",
-   "date": "2026-06-15",
+   "escalation_id": "ESC_000165",
+   "date": "2026-05-28",
    "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
+   "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed.",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "resolved",
+   "days_to_resolve": 5.0
+  },
+  {
+   "escalation_id": "ESC_000166",
+   "date": "2026-05-29",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family.",
    "root_cause_category": "reviewer_misalignment",
    "status": "resolved",
-   "days_to_resolve": 4.0
+   "days_to_resolve": 5.0
   },
   {
    "escalation_id": "ESC_000167",
-   "date": "2026-06-15",
+   "date": "2026-05-29",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev1",
@@ -4112,19 +4968,19 @@
   },
   {
    "escalation_id": "ESC_000168",
-   "date": "2026-06-15",
+   "date": "2026-05-29",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Rlhf Evaluation escalation linked to reviewer misalignment.",
+   "customer_segment": "strategic",
+   "escalation_summary": "RLHF reviewer disagreement recurring on preference ranking; alignment huddle needed.",
    "root_cause_category": "reviewer_misalignment",
    "status": "resolved",
    "days_to_resolve": 4.0
   },
   {
    "escalation_id": "ESC_000169",
-   "date": "2026-06-15",
+   "date": "2026-05-29",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev1",
@@ -4136,31 +4992,19 @@
   },
   {
    "escalation_id": "ESC_000170",
-   "date": "2026-06-15",
+   "date": "2026-05-29",
    "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
+   "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family.",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Rlhf Evaluation escalation linked to reviewer misalignment.",
    "root_cause_category": "reviewer_misalignment",
    "status": "resolved",
-   "days_to_resolve": 5.0
+   "days_to_resolve": 4.0
   },
   {
    "escalation_id": "ESC_000171",
-   "date": "2026-06-16",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev1",
-   "customer_segment": "enterprise",
-   "escalation_summary": "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 5.0
-  },
-  {
-   "escalation_id": "ESC_000172",
-   "date": "2026-06-16",
+   "date": "2026-05-30",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -4171,8 +5015,8 @@
    "days_to_resolve": 9.0
   },
   {
-   "escalation_id": "ESC_000173",
-   "date": "2026-06-16",
+   "escalation_id": "ESC_000172",
+   "date": "2026-05-30",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -4183,32 +5027,44 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000174",
-   "date": "2026-06-17",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_03",
-   "severity": "sev3",
-   "customer_segment": "strategic",
-   "escalation_summary": "Image Annotation escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
+   "escalation_id": "ESC_000173",
+   "date": "2026-05-30",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev1",
+   "customer_segment": "enterprise",
+   "escalation_summary": "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
+   "root_cause_category": "policy_ambiguity",
    "status": "resolved",
-   "days_to_resolve": 4.0
+   "days_to_resolve": 5.0
   },
   {
-   "escalation_id": "ESC_000175",
-   "date": "2026-06-17",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_03",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Code Review escalation linked to reviewer misalignment.",
-   "root_cause_category": "reviewer_misalignment",
+   "escalation_id": "ESC_000174",
+   "date": "2026-05-31",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_01",
+   "severity": "sev1",
+   "customer_segment": "startup",
+   "escalation_summary": "Customer requirement change invalidated expert review guidance for the active queue.",
+   "root_cause_category": "customer_requirement_change",
    "status": "open",
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000175",
+   "date": "2026-05-31",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_02",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 8.0
+  },
+  {
    "escalation_id": "ESC_000176",
-   "date": "2026-06-17",
+   "date": "2026-05-31",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev4",
@@ -4220,19 +5076,7 @@
   },
   {
    "escalation_id": "ESC_000177",
-   "date": "2026-06-17",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_02",
-   "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 8.0
-  },
-  {
-   "escalation_id": "ESC_000178",
-   "date": "2026-06-17",
+   "date": "2026-05-31",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -4243,20 +5087,32 @@
    "days_to_resolve": 1.0
   },
   {
-   "escalation_id": "ESC_000179",
-   "date": "2026-06-17",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_01",
-   "severity": "sev1",
-   "customer_segment": "startup",
-   "escalation_summary": "Customer requirement change invalidated expert review guidance for the active queue.",
-   "root_cause_category": "customer_requirement_change",
+   "escalation_id": "ESC_000178",
+   "date": "2026-06-01",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_03",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Code Review escalation linked to reviewer misalignment.",
+   "root_cause_category": "reviewer_misalignment",
    "status": "open",
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000179",
+   "date": "2026-06-01",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_02",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
    "escalation_id": "ESC_000180",
-   "date": "2026-06-18",
+   "date": "2026-06-01",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -4268,19 +5124,7 @@
   },
   {
    "escalation_id": "ESC_000181",
-   "date": "2026-06-18",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000182",
-   "date": "2026-06-18",
+   "date": "2026-06-01",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev2",
@@ -4291,8 +5135,20 @@
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000182",
+   "date": "2026-06-01",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_03",
+   "severity": "sev2",
+   "customer_segment": "startup",
+   "escalation_summary": "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
    "escalation_id": "ESC_000183",
-   "date": "2026-06-18",
+   "date": "2026-06-01",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -4304,43 +5160,19 @@
   },
   {
    "escalation_id": "ESC_000184",
-   "date": "2026-06-18",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_03",
-   "severity": "sev2",
-   "customer_segment": "startup",
-   "escalation_summary": "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "open",
-   "days_to_resolve": null
+   "date": "2026-06-01",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_03",
+   "severity": "sev3",
+   "customer_segment": "strategic",
+   "escalation_summary": "Image Annotation escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "resolved",
+   "days_to_resolve": 4.0
   },
   {
    "escalation_id": "ESC_000185",
-   "date": "2026-06-19",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_02",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000186",
-   "date": "2026-06-19",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_01",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Expert review specs changed by customer mid-batch; rubric now out of date.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000187",
-   "date": "2026-06-19",
+   "date": "2026-06-02",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -4351,20 +5183,32 @@
    "days_to_resolve": 2.0
   },
   {
-   "escalation_id": "ESC_000188",
-   "date": "2026-06-19",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_01",
+   "escalation_id": "ESC_000186",
+   "date": "2026-06-02",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "Image Annotation escalation linked to tooling issue.",
-   "root_cause_category": "tooling_issue",
-   "status": "resolved",
-   "days_to_resolve": 8.0
+   "customer_segment": "enterprise",
+   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "in_progress",
+   "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000189",
-   "date": "2026-06-19",
+   "escalation_id": "ESC_000187",
+   "date": "2026-06-02",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_01",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Expert review specs changed by customer mid-batch; rubric now out of date.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000188",
+   "date": "2026-06-02",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev1",
@@ -4375,8 +5219,20 @@
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000189",
+   "date": "2026-06-02",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_01",
+   "severity": "sev2",
+   "customer_segment": "strategic",
+   "escalation_summary": "Image Annotation escalation linked to tooling issue.",
+   "root_cause_category": "tooling_issue",
+   "status": "resolved",
+   "days_to_resolve": 8.0
+  },
+  {
    "escalation_id": "ESC_000190",
-   "date": "2026-06-19",
+   "date": "2026-06-02",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -4388,7 +5244,7 @@
   },
   {
    "escalation_id": "ESC_000191",
-   "date": "2026-06-20",
+   "date": "2026-06-03",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev1",
@@ -4400,19 +5256,19 @@
   },
   {
    "escalation_id": "ESC_000192",
-   "date": "2026-06-20",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "open",
+   "date": "2026-06-03",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev4",
+   "customer_segment": "strategic",
+   "escalation_summary": "Audio Evaluation escalation linked to tooling issue.",
+   "root_cause_category": "tooling_issue",
+   "status": "in_progress",
    "days_to_resolve": null
   },
   {
    "escalation_id": "ESC_000193",
-   "date": "2026-06-20",
+   "date": "2026-06-03",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -4424,43 +5280,7 @@
   },
   {
    "escalation_id": "ESC_000194",
-   "date": "2026-06-20",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev4",
-   "customer_segment": "strategic",
-   "escalation_summary": "Audio Evaluation escalation linked to tooling issue.",
-   "root_cause_category": "tooling_issue",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000195",
-   "date": "2026-06-21",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_03",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000196",
-   "date": "2026-06-21",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_02",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000197",
-   "date": "2026-06-21",
+   "date": "2026-06-04",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev2",
@@ -4471,8 +5291,20 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000198",
-   "date": "2026-06-21",
+   "escalation_id": "ESC_000195",
+   "date": "2026-06-04",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_02",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000196",
+   "date": "2026-06-04",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -4483,20 +5315,32 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000199",
-   "date": "2026-06-21",
+   "escalation_id": "ESC_000197",
+   "date": "2026-06-04",
    "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev3",
-   "customer_segment": "strategic",
-   "escalation_summary": "Audio Evaluation escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "resolved",
-   "days_to_resolve": 5.0
+   "team_id": "TEAM_APAC_AUDIO_03",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "in_progress",
+   "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000200",
-   "date": "2026-06-21",
+   "escalation_id": "ESC_000198",
+   "date": "2026-06-04",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Rlhf Evaluation escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000199",
+   "date": "2026-06-04",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -4507,8 +5351,8 @@
    "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000201",
-   "date": "2026-06-22",
+   "escalation_id": "ESC_000200",
+   "date": "2026-06-05",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -4519,8 +5363,20 @@
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000201",
+   "date": "2026-06-05",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev3",
+   "customer_segment": "strategic",
+   "escalation_summary": "Audio Evaluation escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
+   "status": "resolved",
+   "days_to_resolve": 5.0
+  },
+  {
    "escalation_id": "ESC_000202",
-   "date": "2026-06-22",
+   "date": "2026-06-05",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev2",
@@ -4532,67 +5388,7 @@
   },
   {
    "escalation_id": "ESC_000203",
-   "date": "2026-06-23",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_02",
-   "severity": "sev1",
-   "customer_segment": "strategic",
-   "escalation_summary": "Defect leakage in the code review queue rising; rework loops repeating weekly.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 2.0
-  },
-  {
-   "escalation_id": "ESC_000204",
-   "date": "2026-06-23",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000205",
-   "date": "2026-06-23",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Raters keep escalating borderline prompt policy questions; no canonical examples published.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000206",
-   "date": "2026-06-23",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_02",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 6.0
-  },
-  {
-   "escalation_id": "ESC_000207",
-   "date": "2026-06-23",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev1",
-   "customer_segment": "enterprise",
-   "escalation_summary": "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000208",
-   "date": "2026-06-23",
+   "date": "2026-06-06",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev1",
@@ -4603,8 +5399,68 @@
    "days_to_resolve": 5.0
   },
   {
+   "escalation_id": "ESC_000204",
+   "date": "2026-06-06",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_02",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 6.0
+  },
+  {
+   "escalation_id": "ESC_000205",
+   "date": "2026-06-06",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_02",
+   "severity": "sev1",
+   "customer_segment": "strategic",
+   "escalation_summary": "Defect leakage in the code review queue rising; rework loops repeating weekly.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 2.0
+  },
+  {
+   "escalation_id": "ESC_000206",
+   "date": "2026-06-06",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev1",
+   "customer_segment": "enterprise",
+   "escalation_summary": "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000207",
+   "date": "2026-06-06",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Raters keep escalating borderline prompt policy questions; no canonical examples published.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000208",
+   "date": "2026-06-06",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
    "escalation_id": "ESC_000209",
-   "date": "2026-06-24",
+   "date": "2026-06-07",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -4616,31 +5472,7 @@
   },
   {
    "escalation_id": "ESC_000210",
-   "date": "2026-06-24",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_01",
-   "severity": "sev1",
-   "customer_segment": "strategic",
-   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
-   "root_cause_category": "customer_requirement_change",
-   "status": "resolved",
-   "days_to_resolve": 5.0
-  },
-  {
-   "escalation_id": "ESC_000211",
-   "date": "2026-06-24",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "Code review quality defect cluster: reviewers missing security-sensitive bugs.",
-   "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 5.0
-  },
-  {
-   "escalation_id": "ESC_000212",
-   "date": "2026-06-24",
+   "date": "2026-06-07",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev4",
@@ -4651,20 +5483,32 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000213",
-   "date": "2026-06-24",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_03",
-   "severity": "sev3",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Code Review escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
+   "escalation_id": "ESC_000211",
+   "date": "2026-06-07",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_01",
+   "severity": "sev1",
+   "customer_segment": "strategic",
+   "escalation_summary": "Expert Review escalation linked to customer requirement change.",
+   "root_cause_category": "customer_requirement_change",
    "status": "resolved",
-   "days_to_resolve": 6.0
+   "days_to_resolve": 5.0
   },
   {
-   "escalation_id": "ESC_000214",
-   "date": "2026-06-24",
+   "escalation_id": "ESC_000212",
+   "date": "2026-06-07",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
+   "severity": "sev2",
+   "customer_segment": "strategic",
+   "escalation_summary": "Code review quality defect cluster: reviewers missing security-sensitive bugs.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 5.0
+  },
+  {
+   "escalation_id": "ESC_000213",
+   "date": "2026-06-07",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -4675,8 +5519,20 @@
    "days_to_resolve": 10.0
   },
   {
+   "escalation_id": "ESC_000214",
+   "date": "2026-06-08",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Audio evaluation throughput below inflow again due to capacity shortfall.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "resolved",
+   "days_to_resolve": 13.0
+  },
+  {
    "escalation_id": "ESC_000215",
-   "date": "2026-06-25",
+   "date": "2026-06-08",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -4688,55 +5544,7 @@
   },
   {
    "escalation_id": "ESC_000216",
-   "date": "2026-06-25",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_03",
-   "severity": "sev1",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-   "root_cause_category": "quality_defect",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000217",
-   "date": "2026-06-25",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_02",
-   "severity": "sev1",
-   "customer_segment": "startup",
-   "escalation_summary": "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000218",
-   "date": "2026-06-25",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Audio evaluation throughput below inflow again due to capacity shortfall.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "resolved",
-   "days_to_resolve": 13.0
-  },
-  {
-   "escalation_id": "ESC_000219",
-   "date": "2026-06-25",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_02",
-   "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "RLHF reviewer agreement dropping; calibration drift between rater cohorts.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000220",
-   "date": "2026-06-25",
+   "date": "2026-06-08",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev1",
@@ -4747,8 +5555,56 @@
    "days_to_resolve": 3.0
   },
   {
+   "escalation_id": "ESC_000217",
+   "date": "2026-06-08",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_02",
+   "severity": "sev2",
+   "customer_segment": "strategic",
+   "escalation_summary": "RLHF reviewer agreement dropping; calibration drift between rater cohorts.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000218",
+   "date": "2026-06-08",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_03",
+   "severity": "sev3",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Code Review escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "resolved",
+   "days_to_resolve": 6.0
+  },
+  {
+   "escalation_id": "ESC_000219",
+   "date": "2026-06-08",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_02",
+   "severity": "sev1",
+   "customer_segment": "startup",
+   "escalation_summary": "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000220",
+   "date": "2026-06-08",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_03",
+   "severity": "sev1",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
+   "root_cause_category": "quality_defect",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
    "escalation_id": "ESC_000221",
-   "date": "2026-06-25",
+   "date": "2026-06-08",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -4760,19 +5616,19 @@
   },
   {
    "escalation_id": "ESC_000222",
-   "date": "2026-06-26",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_02",
-   "severity": "sev1",
-   "customer_segment": "strategic",
-   "escalation_summary": "Raters keep escalating borderline prompt policy questions; no canonical examples published.",
-   "root_cause_category": "policy_ambiguity",
+   "date": "2026-06-09",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_01",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Another customer requirement change hit expert review; instructions not propagated.",
+   "root_cause_category": "customer_requirement_change",
    "status": "open",
    "days_to_resolve": null
   },
   {
    "escalation_id": "ESC_000223",
-   "date": "2026-06-26",
+   "date": "2026-06-09",
    "work_type": "image_annotation",
    "team_id": "TEAM_APAC_IMAGE_03",
    "severity": "sev3",
@@ -4784,19 +5640,19 @@
   },
   {
    "escalation_id": "ESC_000224",
-   "date": "2026-06-26",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_01",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Another customer requirement change hit expert review; instructions not propagated.",
-   "root_cause_category": "customer_requirement_change",
+   "date": "2026-06-09",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_02",
+   "severity": "sev1",
+   "customer_segment": "strategic",
+   "escalation_summary": "Raters keep escalating borderline prompt policy questions; no canonical examples published.",
+   "root_cause_category": "policy_ambiguity",
    "status": "open",
    "days_to_resolve": null
   },
   {
    "escalation_id": "ESC_000225",
-   "date": "2026-06-26",
+   "date": "2026-06-09",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev1",
@@ -4808,43 +5664,7 @@
   },
   {
    "escalation_id": "ESC_000226",
-   "date": "2026-06-27",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_03",
-   "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Repeated quality defects found post-delivery in code review samples.",
-   "root_cause_category": "quality_defect",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000227",
-   "date": "2026-06-27",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000228",
-   "date": "2026-06-27",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_02",
-   "severity": "sev4",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Expert Review escalation linked to policy ambiguity.",
-   "root_cause_category": "policy_ambiguity",
-   "status": "resolved",
-   "days_to_resolve": 3.0
-  },
-  {
-   "escalation_id": "ESC_000229",
-   "date": "2026-06-27",
+   "date": "2026-06-10",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev1",
@@ -4855,8 +5675,20 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000230",
-   "date": "2026-06-27",
+   "escalation_id": "ESC_000227",
+   "date": "2026-06-10",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_03",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Repeated quality defects found post-delivery in code review samples.",
+   "root_cause_category": "quality_defect",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000228",
+   "date": "2026-06-10",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev1",
@@ -4867,20 +5699,8 @@
    "days_to_resolve": 1.0
   },
   {
-   "escalation_id": "ESC_000231",
-   "date": "2026-06-27",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev1",
-   "customer_segment": "startup",
-   "escalation_summary": "Audio evaluation throughput below inflow again due to capacity shortfall.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "resolved",
-   "days_to_resolve": 6.0
-  },
-  {
-   "escalation_id": "ESC_000232",
-   "date": "2026-06-27",
+   "escalation_id": "ESC_000229",
+   "date": "2026-06-10",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev1",
@@ -4891,8 +5711,20 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000233",
-   "date": "2026-06-27",
+   "escalation_id": "ESC_000230",
+   "date": "2026-06-10",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev1",
+   "customer_segment": "startup",
+   "escalation_summary": "Audio evaluation throughput below inflow again due to capacity shortfall.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "resolved",
+   "days_to_resolve": 6.0
+  },
+  {
+   "escalation_id": "ESC_000231",
+   "date": "2026-06-10",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -4903,8 +5735,32 @@
    "days_to_resolve": 3.0
   },
   {
+   "escalation_id": "ESC_000232",
+   "date": "2026-06-10",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording.",
+   "root_cause_category": "policy_ambiguity",
+   "status": "in_progress",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000233",
+   "date": "2026-06-11",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_01",
+   "severity": "sev1",
+   "customer_segment": "strategic",
+   "escalation_summary": "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "resolved",
+   "days_to_resolve": 1.0
+  },
+  {
    "escalation_id": "ESC_000234",
-   "date": "2026-06-28",
+   "date": "2026-06-11",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -4916,19 +5772,7 @@
   },
   {
    "escalation_id": "ESC_000235",
-   "date": "2026-06-28",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_01",
-   "severity": "sev1",
-   "customer_segment": "strategic",
-   "escalation_summary": "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "resolved",
-   "days_to_resolve": 1.0
-  },
-  {
-   "escalation_id": "ESC_000236",
-   "date": "2026-06-28",
+   "date": "2026-06-11",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -4939,32 +5783,20 @@
    "days_to_resolve": 5.0
   },
   {
-   "escalation_id": "ESC_000237",
-   "date": "2026-06-29",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_02",
-   "severity": "sev3",
-   "customer_segment": "startup",
-   "escalation_summary": "Audio Evaluation escalation linked to reviewer misalignment.",
-   "root_cause_category": "reviewer_misalignment",
+   "escalation_id": "ESC_000236",
+   "date": "2026-06-11",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_02",
+   "severity": "sev4",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Expert Review escalation linked to policy ambiguity.",
+   "root_cause_category": "policy_ambiguity",
    "status": "resolved",
-   "days_to_resolve": 2.0
+   "days_to_resolve": 3.0
   },
   {
-   "escalation_id": "ESC_000238",
-   "date": "2026-06-29",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_01",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Misaligned RLHF reviewers producing conflicting labels for identical prompt types.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000239",
-   "date": "2026-06-29",
+   "escalation_id": "ESC_000237",
+   "date": "2026-06-12",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -4975,44 +5807,8 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000240",
-   "date": "2026-06-29",
-   "work_type": "image_annotation",
-   "team_id": "TEAM_APAC_IMAGE_04",
-   "severity": "sev2",
-   "customer_segment": "enterprise",
-   "escalation_summary": "Image Annotation escalation linked to quality defect.",
-   "root_cause_category": "quality_defect",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000241",
-   "date": "2026-06-29",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_01",
-   "severity": "sev2",
-   "customer_segment": "strategic",
-   "escalation_summary": "Customer rejected code review deliverable after missed defects in error handling.",
-   "root_cause_category": "quality_defect",
-   "status": "in_progress",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000242",
-   "date": "2026-06-29",
-   "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_03",
-   "severity": "sev3",
-   "customer_segment": "startup",
-   "escalation_summary": "Rlhf Evaluation escalation linked to reviewer misalignment.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "resolved",
-   "days_to_resolve": 4.0
-  },
-  {
-   "escalation_id": "ESC_000243",
-   "date": "2026-06-29",
+   "escalation_id": "ESC_000238",
+   "date": "2026-06-12",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -5023,32 +5819,44 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000244",
-   "date": "2026-06-30",
+   "escalation_id": "ESC_000239",
+   "date": "2026-06-12",
    "work_type": "rlhf_evaluation",
-   "team_id": "TEAM_APAC_RLHF_02",
+   "team_id": "TEAM_APAC_RLHF_01",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Misaligned RLHF reviewers producing conflicting labels for identical prompt types.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000240",
+   "date": "2026-06-12",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev2",
    "customer_segment": "strategic",
-   "escalation_summary": "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
-   "root_cause_category": "reviewer_misalignment",
-   "status": "resolved",
-   "days_to_resolve": 5.0
-  },
-  {
-   "escalation_id": "ESC_000245",
-   "date": "2026-06-30",
-   "work_type": "code_review",
-   "team_id": "TEAM_APAC_CODE_03",
-   "severity": "sev2",
-   "customer_segment": "startup",
    "escalation_summary": "Customer rejected code review deliverable after missed defects in error handling.",
    "root_cause_category": "quality_defect",
-   "status": "resolved",
-   "days_to_resolve": 2.0
+   "status": "in_progress",
+   "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000246",
-   "date": "2026-06-30",
+   "escalation_id": "ESC_000241",
+   "date": "2026-06-12",
+   "work_type": "image_annotation",
+   "team_id": "TEAM_APAC_IMAGE_04",
+   "severity": "sev2",
+   "customer_segment": "enterprise",
+   "escalation_summary": "Image Annotation escalation linked to quality defect.",
+   "root_cause_category": "quality_defect",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000242",
+   "date": "2026-06-13",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -5059,32 +5867,20 @@
    "days_to_resolve": null
   },
   {
-   "escalation_id": "ESC_000247",
-   "date": "2026-06-30",
-   "work_type": "audio_evaluation",
-   "team_id": "TEAM_APAC_AUDIO_03",
+   "escalation_id": "ESC_000243",
+   "date": "2026-06-13",
+   "work_type": "code_review",
+   "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
-   "root_cause_category": "capacity_shortfall",
-   "status": "open",
-   "days_to_resolve": null
-  },
-  {
-   "escalation_id": "ESC_000248",
-   "date": "2026-06-30",
-   "work_type": "expert_review",
-   "team_id": "TEAM_APAC_EXPERT_01",
-   "severity": "sev2",
-   "customer_segment": "mid_market",
-   "escalation_summary": "Expert Review escalation linked to sla miss.",
-   "root_cause_category": "sla_miss",
+   "customer_segment": "startup",
+   "escalation_summary": "Customer rejected code review deliverable after missed defects in error handling.",
+   "root_cause_category": "quality_defect",
    "status": "resolved",
-   "days_to_resolve": 6.0
+   "days_to_resolve": 2.0
   },
   {
-   "escalation_id": "ESC_000249",
-   "date": "2026-06-30",
+   "escalation_id": "ESC_000244",
+   "date": "2026-06-13",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev1",
@@ -5095,8 +5891,68 @@
    "days_to_resolve": null
   },
   {
+   "escalation_id": "ESC_000245",
+   "date": "2026-06-13",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_03",
+   "severity": "sev3",
+   "customer_segment": "startup",
+   "escalation_summary": "Rlhf Evaluation escalation linked to reviewer misalignment.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "resolved",
+   "days_to_resolve": 4.0
+  },
+  {
+   "escalation_id": "ESC_000246",
+   "date": "2026-06-13",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_02",
+   "severity": "sev3",
+   "customer_segment": "startup",
+   "escalation_summary": "Audio Evaluation escalation linked to reviewer misalignment.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "resolved",
+   "days_to_resolve": 2.0
+  },
+  {
+   "escalation_id": "ESC_000247",
+   "date": "2026-06-13",
+   "work_type": "rlhf_evaluation",
+   "team_id": "TEAM_APAC_RLHF_02",
+   "severity": "sev2",
+   "customer_segment": "strategic",
+   "escalation_summary": "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
+   "root_cause_category": "reviewer_misalignment",
+   "status": "resolved",
+   "days_to_resolve": 5.0
+  },
+  {
+   "escalation_id": "ESC_000248",
+   "date": "2026-06-13",
+   "work_type": "audio_evaluation",
+   "team_id": "TEAM_APAC_AUDIO_03",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
+   "root_cause_category": "capacity_shortfall",
+   "status": "open",
+   "days_to_resolve": null
+  },
+  {
+   "escalation_id": "ESC_000249",
+   "date": "2026-06-14",
+   "work_type": "expert_review",
+   "team_id": "TEAM_APAC_EXPERT_01",
+   "severity": "sev2",
+   "customer_segment": "mid_market",
+   "escalation_summary": "Expert Review escalation linked to sla miss.",
+   "root_cause_category": "sla_miss",
+   "status": "resolved",
+   "days_to_resolve": 6.0
+  },
+  {
    "escalation_id": "ESC_000250",
-   "date": "2026-07-01",
+   "date": "2026-06-14",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -9106,7 +9962,7 @@
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
     "decision": "Approve load rebalance / intake throttle for RLHF evaluation?",
-    "riskScore": 56.5,
+    "riskScore": 58.8,
     "drivers": [
      "Backlog pressure",
      "Aged backlog over 72h",
@@ -9115,12 +9971,12 @@
      "High rework drag",
      "Quality risk overlay"
     ],
-    "utilization": 92,
-    "slaNow": 79.1,
+    "utilization": 95,
+    "slaNow": 79.6,
     "backlog": 293,
-    "backlogPressure": 2.2,
-    "inflow": 120,
-    "throughput": 134,
+    "backlogPressure": 2.1,
+    "inflow": 129,
+    "throughput": 142,
     "contributors": 55
    },
    {
@@ -9131,7 +9987,7 @@
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
     "decision": "Approve load rebalance / intake throttle for Expert review?",
-    "riskScore": 50.9,
+    "riskScore": 50.6,
     "drivers": [
      "Backlog pressure",
      "Aged backlog over 72h",
@@ -9140,12 +9996,12 @@
      "Expert capacity demand",
      "Quality risk overlay"
     ],
-    "utilization": 57,
-    "slaNow": 85.2,
+    "utilization": 63,
+    "slaNow": 85.7,
     "backlog": 101,
-    "backlogPressure": 1.9,
-    "inflow": 37,
-    "throughput": 54,
+    "backlogPressure": 1.8,
+    "inflow": 43,
+    "throughput": 56,
     "contributors": 35
    },
    {
@@ -9164,35 +10020,13 @@
      "High rework drag",
      "Quality risk overlay"
     ],
-    "utilization": 34,
+    "utilization": 35,
     "slaNow": 76.0,
     "backlog": 216,
     "backlogPressure": 2.9,
-    "inflow": 69,
+    "inflow": 72,
     "throughput": 75,
     "contributors": 93
-   },
-   {
-    "work_type": "image_annotation",
-    "forecast": "SLA at risk",
-    "riskLevel": "Medium",
-    "complexity": 26,
-    "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "headGap": 0,
-    "decision": "Approve load rebalance / intake throttle for Image annotation?",
-    "riskScore": 42.6,
-    "drivers": [
-     "Backlog pressure",
-     "Aged backlog over 72h",
-     "Backlog growing faster than throughput"
-    ],
-    "utilization": 61,
-    "slaNow": 96.5,
-    "backlog": 451,
-    "backlogPressure": 2.6,
-    "inflow": 196,
-    "throughput": 173,
-    "contributors": 121
    },
    {
     "work_type": "code_review",
@@ -9202,20 +10036,43 @@
     "action": "Run quality and workflow review before adding volume",
     "headGap": 0,
     "decision": "Approve load rebalance / intake throttle for Code review?",
-    "riskScore": 36.5,
+    "riskScore": 43.8,
     "drivers": [
      "Backlog pressure",
      "Aged backlog over 72h",
+     "SLA miss rate rising",
      "High rework drag",
      "Quality risk overlay"
     ],
-    "utilization": 53,
-    "slaNow": 92.5,
+    "utilization": 56,
+    "slaNow": 91.9,
     "backlog": 211,
-    "backlogPressure": 1.8,
-    "inflow": 111,
-    "throughput": 120,
+    "backlogPressure": 1.7,
+    "inflow": 119,
+    "throughput": 124,
     "contributors": 81
+   },
+   {
+    "work_type": "image_annotation",
+    "forecast": "SLA at risk",
+    "riskLevel": "Medium",
+    "complexity": 26,
+    "action": "Run a backlog burn-down sprint with daily SLA recovery check",
+    "headGap": 0,
+    "decision": "Approve load rebalance / intake throttle for Image annotation?",
+    "riskScore": 42.5,
+    "drivers": [
+     "Backlog pressure",
+     "Aged backlog over 72h",
+     "Backlog growing faster than throughput"
+    ],
+    "utilization": 62,
+    "slaNow": 96.7,
+    "backlog": 451,
+    "backlogPressure": 2.5,
+    "inflow": 204,
+    "throughput": 181,
+    "contributors": 121
    }
   ],
   "teams": [
@@ -9223,14 +10080,14 @@
     "team_id": "TEAM_APAC_RLHF_02",
     "name": "Arjun Mehta",
     "work_type": "rlhf_evaluation",
-    "utilization": 117,
+    "utilization": 120,
     "load": 100,
     "action": "Run quality and workflow review before adding volume",
-    "riskScore": 62.8,
+    "riskScore": 61.7,
     "riskLevel": "High",
-    "sla": 86.0,
+    "sla": 87.0,
     "backlog": 100,
-    "throughput": 43,
+    "throughput": 46,
     "contributors": 16,
     "city": "Bangalore",
     "shift": "day",
@@ -9241,14 +10098,14 @@
     "team_id": "TEAM_APAC_RLHF_01",
     "name": "Neha Kapoor",
     "work_type": "rlhf_evaluation",
-    "utilization": 92,
+    "utilization": 94,
     "load": 97,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 56.1,
+    "riskScore": 57.9,
     "riskLevel": "High",
-    "sla": 79.5,
+    "sla": 80.0,
     "backlog": 97,
-    "throughput": 44,
+    "throughput": 45,
     "contributors": 18,
     "city": "Mumbai",
     "shift": "weekend",
@@ -9259,14 +10116,14 @@
     "team_id": "TEAM_APAC_EXPERT_02",
     "name": "Sneha Reddy",
     "work_type": "expert_review",
-    "utilization": 64,
+    "utilization": 72,
     "load": 53,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 51.9,
-    "riskLevel": "Medium",
-    "sla": 84.0,
+    "riskScore": 56.2,
+    "riskLevel": "High",
+    "sla": 85.2,
     "backlog": 53,
-    "throughput": 25,
+    "throughput": 27,
     "contributors": 16,
     "city": "Bangalore",
     "shift": "follow_the_sun",
@@ -9277,7 +10134,7 @@
     "team_id": "TEAM_APAC_EXPERT_01",
     "name": "Rohan Gupta",
     "work_type": "expert_review",
-    "utilization": 52,
+    "utilization": 56,
     "load": 48,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "riskScore": 50.1,
@@ -9292,10 +10149,28 @@
     "lowTenureHighComplex": false
    },
    {
+    "team_id": "TEAM_APAC_AUDIO_01",
+    "name": "Isha Verma",
+    "work_type": "audio_evaluation",
+    "utilization": 49,
+    "load": 91,
+    "action": "Run quality and workflow review before adding volume",
+    "riskScore": 47.3,
+    "riskLevel": "Medium",
+    "sla": 85.7,
+    "backlog": 91,
+    "throughput": 28,
+    "contributors": 31,
+    "city": "Pune",
+    "shift": "day",
+    "openEsc": 3,
+    "lowTenureHighComplex": false
+   },
+   {
     "team_id": "TEAM_APAC_AUDIO_02",
     "name": "Karan Khanna",
     "work_type": "audio_evaluation",
-    "utilization": 20,
+    "utilization": 21,
     "load": 63,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "riskScore": 46.9,
@@ -9310,35 +10185,17 @@
     "lowTenureHighComplex": false
    },
    {
-    "team_id": "TEAM_APAC_AUDIO_01",
-    "name": "Isha Verma",
-    "work_type": "audio_evaluation",
-    "utilization": 48,
-    "load": 91,
-    "action": "Run quality and workflow review before adding volume",
-    "riskScore": 46.6,
-    "riskLevel": "Medium",
-    "sla": 85.7,
-    "backlog": 91,
-    "throughput": 28,
-    "contributors": 31,
-    "city": "Pune",
-    "shift": "day",
-    "openEsc": 3,
-    "lowTenureHighComplex": false
-   },
-   {
     "team_id": "TEAM_APAC_CODE_01",
     "name": "Kabir Sinha",
     "work_type": "code_review",
-    "utilization": 45,
+    "utilization": 47,
     "load": 74,
     "action": "Run quality and workflow review before adding volume",
-    "riskScore": 45.9,
+    "riskScore": 46.5,
     "riskLevel": "Medium",
-    "sla": 87.5,
+    "sla": 85.4,
     "backlog": 74,
-    "throughput": 40,
+    "throughput": 41,
     "contributors": 31,
     "city": "Bangalore",
     "shift": "hybrid",
@@ -9349,14 +10206,14 @@
     "team_id": "TEAM_APAC_RLHF_03",
     "name": "Meera Nair",
     "work_type": "rlhf_evaluation",
-    "utilization": 74,
+    "utilization": 78,
     "load": 96,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 44.0,
+    "riskScore": 43.7,
     "riskLevel": "Medium",
-    "sla": 72.3,
+    "sla": 72.5,
     "backlog": 96,
-    "throughput": 47,
+    "throughput": 51,
     "contributors": 21,
     "city": "Hyderabad",
     "shift": "hybrid",
@@ -9385,14 +10242,14 @@
     "team_id": "TEAM_APAC_CODE_03",
     "name": "Sanjay Das",
     "work_type": "code_review",
-    "utilization": 49,
+    "utilization": 51,
     "load": 63,
     "action": "Run quality and workflow review before adding volume",
-    "riskScore": 38.0,
+    "riskScore": 37.7,
     "riskLevel": "Medium",
-    "sla": 97.5,
+    "sla": 97.6,
     "backlog": 63,
-    "throughput": 40,
+    "throughput": 41,
     "contributors": 29,
     "city": "Hyderabad",
     "shift": "weekend",
@@ -9403,14 +10260,14 @@
     "team_id": "TEAM_APAC_CODE_02",
     "name": "Ritika Bose",
     "work_type": "code_review",
-    "utilization": 73,
+    "utilization": 77,
     "load": 74,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 34.6,
+    "riskScore": 35.4,
     "riskLevel": "Medium",
-    "sla": 92.5,
+    "sla": 92.9,
     "backlog": 74,
-    "throughput": 40,
+    "throughput": 42,
     "contributors": 21,
     "city": "Chennai",
     "shift": "hybrid",
@@ -9421,14 +10278,14 @@
     "team_id": "TEAM_APAC_IMAGE_04",
     "name": "Rahul Iyer",
     "work_type": "image_annotation",
-    "utilization": 60,
+    "utilization": 61,
     "load": 129,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 33.5,
+    "riskScore": 33.4,
     "riskLevel": "Medium",
-    "sla": 97.6,
+    "sla": 97.7,
     "backlog": 129,
-    "throughput": 42,
+    "throughput": 43,
     "contributors": 34,
     "city": "Chennai",
     "shift": "hybrid",
@@ -9436,37 +10293,37 @@
     "lowTenureHighComplex": false
    },
    {
-    "team_id": "TEAM_APAC_IMAGE_03",
-    "name": "Priya Sharma",
+    "team_id": "TEAM_APAC_IMAGE_01",
+    "name": "Ananya Rao",
     "work_type": "image_annotation",
-    "utilization": 72,
-    "load": 103,
+    "utilization": 64,
+    "load": 111,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 33.3,
+    "riskScore": 31.1,
     "riskLevel": "Medium",
-    "sla": 100.0,
-    "backlog": 103,
-    "throughput": 37,
-    "contributors": 23,
-    "city": "Hyderabad",
+    "sla": 94.2,
+    "backlog": 111,
+    "throughput": 52,
+    "contributors": 31,
+    "city": "Bangalore",
     "shift": "day",
     "openEsc": 0,
     "lowTenureHighComplex": false
    },
    {
-    "team_id": "TEAM_APAC_IMAGE_01",
-    "name": "Ananya Rao",
+    "team_id": "TEAM_APAC_IMAGE_03",
+    "name": "Priya Sharma",
     "work_type": "image_annotation",
-    "utilization": 62,
-    "load": 111,
+    "utilization": 73,
+    "load": 103,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 30.5,
-    "riskLevel": "Medium",
-    "sla": 94.0,
-    "backlog": 111,
-    "throughput": 50,
-    "contributors": 31,
-    "city": "Bangalore",
+    "riskScore": 29.5,
+    "riskLevel": "Low",
+    "sla": 100.0,
+    "backlog": 103,
+    "throughput": 39,
+    "contributors": 23,
+    "city": "Hyderabad",
     "shift": "day",
     "openEsc": 0,
     "lowTenureHighComplex": false
@@ -9475,14 +10332,14 @@
     "team_id": "TEAM_APAC_IMAGE_02",
     "name": "Vikram Menon",
     "work_type": "image_annotation",
-    "utilization": 54,
+    "utilization": 55,
     "load": 108,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 29.3,
+    "riskScore": 28.4,
     "riskLevel": "Low",
-    "sla": 95.5,
+    "sla": 95.7,
     "backlog": 108,
-    "throughput": 44,
+    "throughput": 47,
     "contributors": 33,
     "city": "Pune",
     "shift": "night",

@@ -7,11 +7,14 @@ in data/ — proving Python is the single source of truth (no client re-derivati
 
 from __future__ import annotations
 
+import json
+
 import pandas as pd
 import pytest
 
 from src import build_frontend_data as bfd
 from src.capacity_forecast import build_work_type_capacity_features, prepare_capacity_data
+from src.escalation_semantic_clusters import cluster_escalations, summarize_semantic_clusters
 from src.workforce_quality import build_contributor_quality_features, build_team_quality_features
 
 DATA_DIR = bfd.DATA_DIR
@@ -133,21 +136,24 @@ _CLUSTER_KEYS = {
 def test_clusters_shape_and_order(payload):
     clusters = payload["clusters"]
     assert clusters, "no semantic clusters emitted for the fixed-seed data"
+    team_ids = {t["team_id"] for t in payload["teams"]}
     for c in clusters:
         assert _CLUSTER_KEYS <= set(c), f"cluster missing keys: {_CLUSTER_KEYS - set(c)}"
         assert c["cluster_kind"] in {"semantic_cluster", "watchlist_pair"}
         assert c["risk_level"] in {"High", "Medium", "Low"}
         assert isinstance(c["sample_summaries"], list) and c["sample_summaries"]
         assert c["incident_count"] >= 2, "isolated escalations must not be emitted"
+        assert set(c["teams"]) <= team_ids, "cluster team ids must join to teams[]"
+        assert len(c["teams"]) == c["team_count"], "team list must not be truncated"
     scores = [c["risk_score"] for c in clusters]
     assert scores == sorted(scores, reverse=True), "clusters must be ranked by risk_score desc"
 
 
 def test_clusters_match_engine(payload, tables):
     """Emitted cluster scores equal summarize_semantic_clusters output."""
-    from src.escalation_semantic_clusters import cluster_escalations, summarize_semantic_clusters
-
-    summary = summarize_semantic_clusters(cluster_escalations(tables["escalation_events"]))
+    summary = summarize_semantic_clusters(
+        cluster_escalations(tables["escalation_events"], similarity_threshold=bfd.CLUSTER_SIMILARITY)
+    )
     engine = {
         str(row["semantic_cluster_id"]): float(row["risk_score"]) for _, row in summary.iterrows()
     }
@@ -162,3 +168,49 @@ def test_clusters_empty_input_is_graceful():
         "status", "days_to_resolve",
     ])
     assert bfd.build_clusters(empty) == []
+
+
+# ─── Committed snapshots ─────────────────────────────────────────────────────
+# The static site ships web/public/data/*.json exactly as committed, so these
+# check the files themselves, not only what the builder would emit today.
+
+_SNAPSHOT_SCENARIOS = {
+    "healthy": "healthy", "current": "current", "crisis": "crisis",
+    "pre-fix": "crisis", "post-fix": "healthy",
+}
+
+
+def _snapshot(name: str) -> dict:
+    return json.loads((bfd.OUTPUT_DIR / f"data-{name}.json").read_text())
+
+
+def test_committed_csvs_build_the_current_snapshot(payload):
+    """data/ must hold `current`: `--all-scenarios` finishes on crisis and leaves it there."""
+    snapshot = _snapshot("current")
+    built = json.loads(json.dumps(payload))
+    differs = [k for k in snapshot if k != "generated_at" and built.get(k) != snapshot[k]]
+    assert not differs, f"data/*.csv does not build data-current.json ({differs}); run ./scripts/rebuild.sh"
+
+
+@pytest.mark.parametrize("name, scenario", _SNAPSHOT_SCENARIOS.items())
+def test_snapshot_is_labelled_and_in_step_with_the_engine(name, scenario):
+    snapshot = _snapshot(name)
+    assert snapshot["scenario"] == scenario, "the leadership headline is built from this label"
+    emitted = bfd.build_clusters(pd.DataFrame(snapshot["escalations"]))
+    assert snapshot["clusters"] == json.loads(json.dumps(emitted))
+
+
+@pytest.mark.parametrize("name", _SNAPSHOT_SCENARIOS)
+def test_each_cluster_is_a_single_theme(name):
+    """Guards CLUSTER_SIMILARITY: set too low, unrelated incidents chain into one cluster."""
+    snapshot = _snapshot(name)
+    clustered = cluster_escalations(
+        pd.DataFrame(snapshot["escalations"]), similarity_threshold=bfd.CLUSTER_SIMILARITY
+    )
+    clustered = clustered[clustered["semantic_cluster_status"] != "isolated"]
+    root_causes = clustered.groupby("semantic_cluster_id")["root_cause_category"].nunique()
+    assert root_causes.max() == 1, f"clusters mixing root causes: {root_causes[root_causes > 1].to_dict()}"
+
+    patterns = {(p["work_type"], p["root_cause"]) for p in snapshot["patterns"]}
+    linked = {(c["work_type"], c["root_cause"]) for c in snapshot["clusters"]}
+    assert linked <= patterns, "every cluster card links to a pattern drilldown"

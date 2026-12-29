@@ -3,9 +3,8 @@
 // The five dashboards (Health / Patterns / Clusters / Workforce / Capacity) are
 // the *decision surface*: curated views that tell leadership what to do next.
 // This workbench is the *audit surface*: the same payload, exposed as raw,
-// sortable, filterable tables so an analyst can verify any number a dashboard
-// shows. One payload (useScaleData via DashProvider), one source of truth —
-// identical numbers by construction, not by reconciliation.
+// sortable, filterable tables so an analyst can check dashboard numbers against
+// the rows behind them. One payload (useScaleData via DashProvider), one source.
 import React, { useMemo, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import {
@@ -91,8 +90,10 @@ function download(filename: string, mime: string, content: string) {
 
 const PAGE_SIZE = 25;
 
+type FilterKey = (typeof FILTERS)[number]["key"];
+
 function Workbench() {
-  const { data, AUR, densityPreset, scenario } = useDash();
+  const { data, AUR, densityPreset, scenario, vintage } = useDash();
   const [collectionId, setCollectionId] = useState("teams");
   const [filters, setFilters] = useState<Record<string, string | undefined>>({});
   const [sorting, setSorting] = useState<SortingState>([]);
@@ -100,16 +101,35 @@ function Workbench() {
   const collection = COLLECTIONS.find((c) => c.id === collectionId)!;
   const allRows = useMemo(() => (data ? collection.rows(data) : []), [data, collection]);
 
+  // Choices come from the rows on screen; a filter with nothing to choose is hidden.
+  const options = useMemo(() => {
+    const out: Partial<Record<FilterKey, string[]>> = {};
+    for (const { key } of FILTERS) {
+      const col = collection.filterCols[key];
+      if (!col) continue;
+      const vals = Array.from(new Set(allRows.map((r) => cellText(r[col])).filter(Boolean))).sort();
+      if (vals.length > 1) out[key] = vals;
+    }
+    return out;
+  }, [allRows, collection]);
+
+  // A choice these rows don't offer (say, after a scenario switch) is ignored, so
+  // rows are never dropped by a filter the user can't see.
+  const applied = useMemo(() => {
+    const out: Partial<Record<FilterKey, string>> = {};
+    for (const { key } of FILTERS) {
+      const want = filters[key];
+      if (want && options[key]?.includes(want)) out[key] = want;
+    }
+    return out;
+  }, [filters, options]);
+
   // Filter before the table so export sees exactly what the table shows.
   const filteredRows = useMemo(() => {
     return allRows.filter((r) =>
-      FILTERS.every(({ key }) => {
-        const col = collection.filterCols[key];
-        const want = filters[key];
-        return !col || !want || cellText(r[col]) === want;
-      }),
+      FILTERS.every(({ key }) => !applied[key] || cellText(r[collection.filterCols[key]!]) === applied[key]),
     );
-  }, [allRows, filters, collection]);
+  }, [allRows, applied, collection]);
 
   const keys = useMemo(() => (allRows.length ? Object.keys(allRows[0]) : []), [allRows]);
 
@@ -138,15 +158,9 @@ function Workbench() {
 
   if (!data) return <Loading AUR={AUR} />;
 
-  const filterOptions = (key: (typeof FILTERS)[number]["key"]) => {
-    const col = collection.filterCols[key];
-    if (!col) return null;
-    const vals = Array.from(new Set(allRows.map((r) => cellText(r[col])).filter(Boolean))).sort();
-    return vals.length > 1 ? vals : null;
-  };
-
-  const exportRows = () => filteredRows;
-  const stamp = `${collection.id}-${scenario}`;
+  // A vintage snapshot overrides the scenario, so name what is actually on screen.
+  const source = vintage ?? scenario;
+  const stamp = `${collection.id}-${source}`;
 
   const pageIndex = table.getState().pagination.pageIndex;
   const pageCount = table.getPageCount();
@@ -156,9 +170,9 @@ function Workbench() {
       <Breadcrumb AUR={AUR} items={[{ label: "Workbench · Audit tables" }]} />
       <div>
         <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 10 }}>Analyst Workbench · Audit surface</div>
-        <h1 style={{ fontFamily: aurSerif, fontSize: 36, fontWeight: 400, letterSpacing: -1, margin: 0, lineHeight: 1.1, color: AUR.text }}>Every number, in the raw.</h1>
+        <h1 style={{ fontFamily: aurSerif, fontSize: 36, fontWeight: 400, letterSpacing: -1, margin: 0, lineHeight: 1.1, color: AUR.text }}>The rows behind the numbers.</h1>
         <p style={{ color: AUR.textDim, fontSize: 14, marginTop: 12, maxWidth: 720, lineHeight: 1.6 }}>
-          The dashboards decide; this page audits. Same payload, same scenario — the tables below are the untouched collections behind every chart, sortable and exportable.
+          The dashboards decide; this page audits. Six collections straight from the payload those dashboards read — sort them, filter them, and export the filtered rows.
         </p>
       </div>
 
@@ -176,16 +190,16 @@ function Workbench() {
         {/* cross-cutting filters — rendered only where the collection has the column */}
         <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" }}>
           {FILTERS.map(({ key, label }) => {
-            const opts = filterOptions(key);
+            const opts = options[key];
             if (!opts) return null;
             return (
               <select
                 key={key}
-                value={filters[key] ?? ""}
+                value={applied[key] ?? ""}
                 onChange={(e) => setFilters((f) => ({ ...f, [key]: e.target.value || undefined }))}
                 style={{
-                  background: AUR.surface, color: filters[key] ? AUR.accent : AUR.textDim,
-                  border: `1px solid ${filters[key] ? AUR.accent + "55" : AUR.border}`,
+                  background: AUR.surface, color: applied[key] ? AUR.accent : AUR.textDim,
+                  border: `1px solid ${applied[key] ? AUR.accent + "55" : AUR.border}`,
                   borderRadius: 999, padding: "6px 12px", fontFamily: aurSans, fontSize: 12, cursor: "pointer",
                 }}
               >
@@ -200,8 +214,8 @@ function Workbench() {
             {filteredRows.length.toLocaleString("en-US")} of {allRows.length.toLocaleString("en-US")} rows
           </span>
           <div style={{ marginLeft: "auto", display: "flex", gap: 8 }}>
-            <ExportBtn AUR={AUR} disabled={!filteredRows.length} onClick={() => download(`${stamp}.csv`, "text/csv", toCsv(exportRows(), keys))}>⤓ CSV</ExportBtn>
-            <ExportBtn AUR={AUR} disabled={!filteredRows.length} onClick={() => download(`${stamp}.json`, "application/json", JSON.stringify(exportRows(), null, 2))}>⤓ JSON</ExportBtn>
+            <ExportBtn AUR={AUR} disabled={!filteredRows.length} onClick={() => download(`${stamp}.csv`, "text/csv", toCsv(filteredRows, keys))}>⤓ CSV</ExportBtn>
+            <ExportBtn AUR={AUR} disabled={!filteredRows.length} onClick={() => download(`${stamp}.json`, "application/json", JSON.stringify(filteredRows, null, 2))}>⤓ JSON</ExportBtn>
           </div>
         </div>
       </div>
@@ -210,7 +224,7 @@ function Workbench() {
         <Panel AUR={AUR} style={{ marginTop: densityPreset.gap, textAlign: "center", padding: "48px 24px" }}>
           <div style={{ fontFamily: aurSerif, fontSize: 20, color: AUR.text, marginBottom: 6 }}>No rows in this collection</div>
           <div style={{ fontSize: 13, color: AUR.textDim }}>
-            The current payload has no <span style={{ fontFamily: aurMono }}>{collection.label.toLowerCase()}</span> rows for the <span style={{ fontFamily: aurMono }}>{scenario}</span> scenario.
+            The current payload has no <span style={{ fontFamily: aurMono }}>{collection.label.toLowerCase()}</span> rows for <span style={{ fontFamily: aurMono }}>{source}</span>.
           </div>
         </Panel>
       ) : (
@@ -275,7 +289,7 @@ function Workbench() {
 
       <div style={{ marginTop: densityPreset.gap, display: "flex", gap: 8, flexWrap: "wrap" }}>
         <AurChip AUR={AUR}>{collection.desc}</AurChip>
-        <AurChip AUR={AUR}>Scenario · {scenario}</AurChip>
+        <AurChip AUR={AUR}>{vintage ? "Vintage" : "Scenario"} · {source}</AurChip>
         <AurChip AUR={AUR}>Export = filtered rows</AurChip>
       </div>
     </>

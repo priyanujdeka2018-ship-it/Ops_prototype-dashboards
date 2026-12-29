@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-07-02T09:41:52Z",
- "scenario": "current",
+ "generated_at": "2026-06-22T06:02:44Z",
+ "scenario": "healthy",
  "pipeline_version": "1.0.0",
  "row_counts": {
   "work_items": 14000,
@@ -11,8 +11,8 @@
   "sla_events": 12728,
   "csat_events": 650
  },
- "refDate": "2026-07-01",
- "weekStart": "Jun 29",
+ "refDate": "2026-06-21",
+ "weekStart": "Jun 15",
  "region": "APAC",
  "kpis": {
   "sla_adherence": 95.7,
@@ -26,58 +26,58 @@
  },
  "kpiTrends": {
   "sla": [
-   97.0,
-   95.8,
-   97.4,
-   95.8,
-   94.4,
-   92.5,
-   90.7
+   96.1,
+   97.1,
+   95.7,
+   96.3,
+   93.5,
+   93.0,
+   79.9
   ],
   "csat": [
-   4.47,
-   4.38,
-   4.42,
    4.43,
+   4.44,
    4.39,
-   4.38,
-   4.35
+   4.45,
+   4.34,
+   4.37,
+   4.37
   ],
   "backlog": [
-   766,
-   826,
-   930,
-   1005,
-   1118,
-   1290,
-   1273
+   789,
+   880,
+   965,
+   1058,
+   1172,
+   1381,
+   1272
   ],
   "quality": [
+   92.6,
    92.4,
-   92.5,
-   92.5,
-   92.3,
-   91.7,
-   91.3,
+   92.7,
+   91.9,
+   91.4,
+   91.4,
    91.7
   ],
   "esc_rate": [
-   8.0,
-   9.0,
-   17.0,
-   17.0,
-   20.0,
-   30.0,
-   17.0
+   11.0,
+   12.0,
+   15.0,
+   19.0,
+   23.0,
+   26.0,
+   0.0
   ],
   "fcr": [
-   91.0,
-   91.2,
-   92.9,
-   90.0,
-   88.2,
-   86.7,
-   85.3
+   90.7,
+   92.4,
+   91.4,
+   91.5,
+   85.7,
+   87.7,
+   75.8
   ]
  },
  "totals": {
@@ -120,40 +120,36 @@
  },
  "weeklyTrend": [
   {
+   "week": "2026-04-27",
+   "count": 7
+  },
+  {
    "week": "2026-05-04",
-   "count": 4
-  },
-  {
-   "week": "2026-05-11",
-   "count": 9
-  },
-  {
-   "week": "2026-05-18",
    "count": 8
   },
   {
+   "week": "2026-05-11",
+   "count": 11
+  },
+  {
+   "week": "2026-05-18",
+   "count": 13
+  },
+  {
    "week": "2026-05-25",
-   "count": 9
+   "count": 17
   },
   {
    "week": "2026-06-01",
-   "count": 19
+   "count": 20
   },
   {
    "week": "2026-06-08",
-   "count": 19
+   "count": 25
   },
   {
    "week": "2026-06-15",
-   "count": 21
-  },
-  {
-   "week": "2026-06-22",
-   "count": 31
-  },
-  {
-   "week": "2026-06-29",
-   "count": 9
+   "count": 28
   }
  ],
  "patterns": [
@@ -182,8 +178,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.5,
-   "first_seen": "2026-05-09",
-   "latest_seen": "2026-06-27",
+   "first_seen": "2026-04-29",
+   "latest_seen": "2026-06-17",
    "last_14d": 14,
    "prior_14d": 9,
    "last_30d": 23,
@@ -224,8 +220,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 3.9,
-   "first_seen": "2026-05-07",
-   "latest_seen": "2026-07-01",
+   "first_seen": "2026-04-27",
+   "latest_seen": "2026-06-21",
    "last_14d": 11,
    "prior_14d": 9,
    "last_30d": 21,
@@ -266,8 +262,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.1,
-   "first_seen": "2026-05-10",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-04-30",
+   "latest_seen": "2026-06-20",
    "last_14d": 11,
    "prior_14d": 7,
    "last_30d": 20,
@@ -307,8 +303,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 5.1,
-   "first_seen": "2026-05-12",
-   "latest_seen": "2026-07-01",
+   "first_seen": "2026-05-02",
+   "latest_seen": "2026-06-21",
    "last_14d": 11,
    "prior_14d": 7,
    "last_30d": 19,
@@ -349,8 +345,8 @@
     "strategic"
    ],
    "avg_days_to_resolve": 3.8,
-   "first_seen": "2026-05-12",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-05-02",
+   "latest_seen": "2026-06-20",
    "last_14d": 9,
    "prior_14d": 6,
    "last_30d": 16,
@@ -381,13 +377,24 @@
    "resolved_count": 11,
    "team_count": 3,
    "segment_count": 4,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 3, sev2: 4, sev3: 4",
    "avg_days_to_resolve": 5.9,
-   "first_seen": "2026-05-21",
-   "latest_seen": "2026-06-26",
+   "first_seen": "2026-05-11",
+   "latest_seen": "2026-06-16",
    "last_14d": 5,
    "prior_14d": 4,
    "last_30d": 9,
@@ -397,8 +404,6 @@
    "risk_score": 62.5,
    "risk_level": "High",
    "sample_summaries": [
-    "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
-    "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear.",
     "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear."
    ]
   },
@@ -415,13 +420,23 @@
    "resolved_count": 1,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 2, sev3: 3, sev4: 1",
    "avg_days_to_resolve": 5.0,
-   "first_seen": "2026-05-23",
-   "latest_seen": "2026-06-26",
+   "first_seen": "2026-05-13",
+   "latest_seen": "2026-06-16",
    "last_14d": 4,
    "prior_14d": 2,
    "last_30d": 6,
@@ -431,8 +446,6 @@
    "risk_score": 61.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
-    "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes.",
     "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes."
    ]
   },
@@ -449,13 +462,24 @@
    "resolved_count": 1,
    "team_count": 3,
    "segment_count": 4,
-   "teams": "team_apac_code_01, team_apac_code_02, team_apac_code_03",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev1: 3, sev2: 1, sev3: 2",
    "avg_days_to_resolve": 2.0,
-   "first_seen": "2026-05-17",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-05-07",
+   "latest_seen": "2026-06-20",
    "last_14d": 4,
    "prior_14d": 1,
    "last_30d": 5,
@@ -465,8 +489,6 @@
    "risk_score": 55.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Customer rejected code review deliverable after missed defects in error handling.",
-    "Customer rejected code review deliverable after missed defects in error handling.",
     "Customer rejected code review deliverable after missed defects in error handling."
    ]
   },
@@ -483,13 +505,23 @@
    "resolved_count": 6,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_audio_01, team_apac_audio_02, team_apac_audio_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "audio_evaluation",
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 4, sev3: 1",
    "avg_days_to_resolve": 4.3,
-   "first_seen": "2026-05-16",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-05-06",
+   "latest_seen": "2026-06-20",
    "last_14d": 5,
    "prior_14d": 1,
    "last_30d": 6,
@@ -499,8 +531,6 @@
    "risk_score": 53.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Audio evaluation backlog growing; not enough specialist reviewers on shift.",
-    "Audio evaluation backlog growing; not enough specialist reviewers on shift.",
     "Audio evaluation backlog growing; not enough specialist reviewers on shift."
    ]
   },
@@ -517,13 +547,22 @@
    "resolved_count": 2,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_expert_01, team_apac_expert_02",
-   "segments": "enterprise, startup, strategic",
-   "work_types": "expert_review",
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
    "severity_mix": "sev1: 3, sev2: 1, sev3: 1, sev4: 1",
    "avg_days_to_resolve": 3.5,
-   "first_seen": "2026-05-12",
-   "latest_seen": "2026-06-29",
+   "first_seen": "2026-05-02",
+   "latest_seen": "2026-06-19",
    "last_14d": 4,
    "prior_14d": 0,
    "last_30d": 4,
@@ -533,8 +572,6 @@
    "risk_score": 50.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Another customer requirement change hit expert review; instructions not propagated.",
-    "Another customer requirement change hit expert review; instructions not propagated.",
     "Another customer requirement change hit expert review; instructions not propagated."
    ]
   },
@@ -551,13 +588,23 @@
    "resolved_count": 3,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_audio_01, team_apac_audio_02, team_apac_audio_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "audio_evaluation",
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 2, sev4: 2",
    "avg_days_to_resolve": 7.3,
-   "first_seen": "2026-05-10",
-   "latest_seen": "2026-06-25",
+   "first_seen": "2026-04-30",
+   "latest_seen": "2026-06-15",
    "last_14d": 2,
    "prior_14d": 2,
    "last_30d": 4,
@@ -567,8 +614,6 @@
    "risk_score": 49.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Specialist shortage for audio evaluation; aged backlog climbing week over week.",
-    "Specialist shortage for audio evaluation; aged backlog climbing week over week.",
     "Specialist shortage for audio evaluation; aged backlog climbing week over week."
    ]
   },
@@ -585,13 +630,22 @@
    "resolved_count": 2,
    "team_count": 3,
    "segment_count": 2,
-   "teams": "team_apac_code_01, team_apac_code_02, team_apac_code_03",
-   "segments": "enterprise, mid_market",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev2: 4, sev3: 2",
    "avg_days_to_resolve": 3.0,
-   "first_seen": "2026-05-29",
-   "latest_seen": "2026-07-01",
+   "first_seen": "2026-05-19",
+   "latest_seen": "2026-06-21",
    "last_14d": 3,
    "prior_14d": 1,
    "last_30d": 5,
@@ -601,8 +655,6 @@
    "risk_score": 44.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Defect leakage in the code review queue rising; rework loops repeating weekly.",
-    "Defect leakage in the code review queue rising; rework loops repeating weekly.",
     "Defect leakage in the code review queue rising; rework loops repeating weekly."
    ]
   },
@@ -619,13 +671,22 @@
    "resolved_count": 4,
    "team_count": 3,
    "segment_count": 2,
-   "teams": "team_apac_code_01, team_apac_code_02, team_apac_code_03",
-   "segments": "enterprise, startup",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "startup"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev1: 2, sev2: 1, sev3: 2, sev4: 1",
    "avg_days_to_resolve": 6.8,
-   "first_seen": "2026-05-07",
-   "latest_seen": "2026-06-20",
+   "first_seen": "2026-04-27",
+   "latest_seen": "2026-06-10",
    "last_14d": 1,
    "prior_14d": 3,
    "last_30d": 4,
@@ -635,8 +696,6 @@
    "risk_score": 41.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Repeated quality defects found post-delivery in code review samples.",
-    "Repeated quality defects found post-delivery in code review samples.",
     "Repeated quality defects found post-delivery in code review samples."
    ]
   },
@@ -653,13 +712,23 @@
    "resolved_count": 6,
    "team_count": 2,
    "segment_count": 4,
-   "teams": "team_apac_expert_01, team_apac_expert_02",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "expert_review",
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
    "severity_mix": "sev1: 1, sev2: 4, sev4: 1",
    "avg_days_to_resolve": 5.0,
-   "first_seen": "2026-05-18",
-   "latest_seen": "2026-07-01",
+   "first_seen": "2026-05-08",
+   "latest_seen": "2026-06-21",
    "last_14d": 3,
    "prior_14d": 2,
    "last_30d": 5,
@@ -669,8 +738,6 @@
    "risk_score": 41.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Expert reviewers working from stale requirements after a customer spec update.",
-    "Expert reviewers working from stale requirements after a customer spec update.",
     "Expert reviewers working from stale requirements after a customer spec update."
    ]
   },
@@ -687,13 +754,22 @@
    "resolved_count": 6,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 1, sev3: 4",
    "avg_days_to_resolve": 3.7,
-   "first_seen": "2026-05-27",
-   "latest_seen": "2026-06-22",
+   "first_seen": "2026-05-17",
+   "latest_seen": "2026-06-12",
    "last_14d": 2,
    "prior_14d": 3,
    "last_30d": 6,
@@ -703,8 +779,6 @@
    "risk_score": 40.5,
    "risk_level": "High",
    "sample_summaries": [
-    "RLHF reviewer agreement dropping; calibration drift between rater cohorts.",
-    "RLHF reviewer agreement dropping; calibration drift between rater cohorts.",
     "RLHF reviewer agreement dropping; calibration drift between rater cohorts."
    ]
   },
@@ -721,13 +795,21 @@
    "resolved_count": 2,
    "team_count": 2,
    "segment_count": 2,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev2: 2, sev3: 2",
    "avg_days_to_resolve": 1.5,
-   "first_seen": "2026-05-15",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-05-05",
+   "latest_seen": "2026-06-20",
    "last_14d": 3,
    "prior_14d": 1,
    "last_30d": 4,
@@ -737,8 +819,6 @@
    "risk_score": 38.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family.",
-    "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family.",
     "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family."
    ]
   },
@@ -755,13 +835,22 @@
    "resolved_count": 2,
    "team_count": 3,
    "segment_count": 2,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev2: 2, sev4: 1",
    "avg_days_to_resolve": 7.0,
-   "first_seen": "2026-05-23",
-   "latest_seen": "2026-06-27",
+   "first_seen": "2026-05-13",
+   "latest_seen": "2026-06-17",
    "last_14d": 2,
    "prior_14d": 1,
    "last_30d": 3,
@@ -771,8 +860,6 @@
    "risk_score": 38.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Misaligned RLHF reviewers producing conflicting labels for identical prompt types.",
-    "Misaligned RLHF reviewers producing conflicting labels for identical prompt types.",
     "Misaligned RLHF reviewers producing conflicting labels for identical prompt types."
    ]
   },
@@ -789,13 +876,22 @@
    "resolved_count": 3,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_audio_01, team_apac_audio_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "audio_evaluation",
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 2",
    "avg_days_to_resolve": 3.0,
-   "first_seen": "2026-06-09",
-   "latest_seen": "2026-06-23",
+   "first_seen": "2026-05-30",
+   "latest_seen": "2026-06-13",
    "last_14d": 1,
    "prior_14d": 3,
    "last_30d": 4,
@@ -805,8 +901,6 @@
    "risk_score": 37.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
-    "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours.",
     "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours."
    ]
   },
@@ -823,13 +917,21 @@
    "resolved_count": 2,
    "team_count": 3,
    "segment_count": 1,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "mid_market",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "mid_market"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 2, sev2: 1, sev4: 1",
    "avg_days_to_resolve": 4.0,
-   "first_seen": "2026-05-09",
-   "latest_seen": "2026-06-24",
+   "first_seen": "2026-04-29",
+   "latest_seen": "2026-06-14",
    "last_14d": 2,
    "prior_14d": 1,
    "last_30d": 3,
@@ -839,8 +941,6 @@
    "risk_score": 37.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording.",
-    "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording.",
     "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording."
    ]
   },
@@ -857,13 +957,22 @@
    "resolved_count": 2,
    "team_count": 3,
    "segment_count": 2,
-   "teams": "team_apac_audio_01, team_apac_audio_02, team_apac_audio_03",
-   "segments": "mid_market, strategic",
-   "work_types": "audio_evaluation",
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev2: 2, sev4: 1",
    "avg_days_to_resolve": 8.0,
-   "first_seen": "2026-05-23",
-   "latest_seen": "2026-06-28",
+   "first_seen": "2026-05-13",
+   "latest_seen": "2026-06-18",
    "last_14d": 1,
    "prior_14d": 0,
    "last_30d": 3,
@@ -873,8 +982,6 @@
    "risk_score": 37.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
-    "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted.",
     "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted."
    ]
   },
@@ -891,13 +998,22 @@
    "resolved_count": 5,
    "team_count": 3,
    "segment_count": 2,
-   "teams": "team_apac_code_01, team_apac_code_02, team_apac_code_03",
-   "segments": "enterprise, mid_market",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev2: 3, sev3: 2, sev4: 1",
    "avg_days_to_resolve": 3.2,
-   "first_seen": "2026-05-15",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-05-05",
+   "latest_seen": "2026-06-20",
    "last_14d": 2,
    "prior_14d": 2,
    "last_30d": 4,
@@ -907,8 +1023,6 @@
    "risk_score": 34.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
-    "Recurring quality defects in code review batch; gold tasks failing on edge cases.",
     "Recurring quality defects in code review batch; gold tasks failing on edge cases."
    ]
   },
@@ -925,13 +1039,21 @@
    "resolved_count": 2,
    "team_count": 2,
    "segment_count": 2,
-   "teams": "team_apac_code_01, team_apac_code_03",
-   "segments": "enterprise, strategic",
-   "work_types": "code_review",
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
    "severity_mix": "sev1: 1, sev2: 2, sev3: 1",
    "avg_days_to_resolve": 2.0,
-   "first_seen": "2026-05-27",
-   "latest_seen": "2026-06-22",
+   "first_seen": "2026-05-17",
+   "latest_seen": "2026-06-12",
    "last_14d": 1,
    "prior_14d": 2,
    "last_30d": 3,
@@ -941,8 +1063,6 @@
    "risk_score": 33.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Code review quality defect cluster: reviewers missing security-sensitive bugs.",
-    "Code review quality defect cluster: reviewers missing security-sensitive bugs.",
     "Code review quality defect cluster: reviewers missing security-sensitive bugs."
    ]
   },
@@ -959,13 +1079,23 @@
    "resolved_count": 7,
    "team_count": 2,
    "segment_count": 4,
-   "teams": "team_apac_expert_01, team_apac_expert_02",
-   "segments": "enterprise, mid_market, startup, strategic",
-   "work_types": "expert_review",
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
    "severity_mix": "sev2: 3, sev3: 2, sev4: 2",
    "avg_days_to_resolve": 5.9,
-   "first_seen": "2026-05-18",
-   "latest_seen": "2026-06-26",
+   "first_seen": "2026-05-08",
+   "latest_seen": "2026-06-16",
    "last_14d": 1,
    "prior_14d": 3,
    "last_30d": 4,
@@ -975,8 +1105,6 @@
    "risk_score": 32.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Requirement churn from the customer forcing repeated expert review rework.",
-    "Requirement churn from the customer forcing repeated expert review rework.",
     "Requirement churn from the customer forcing repeated expert review rework."
    ]
   },
@@ -993,13 +1121,23 @@
    "resolved_count": 5,
    "team_count": 3,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_02, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev2: 3, sev3: 2",
    "avg_days_to_resolve": 5.4,
-   "first_seen": "2026-05-11",
-   "latest_seen": "2026-06-27",
+   "first_seen": "2026-05-01",
+   "latest_seen": "2026-06-17",
    "last_14d": 2,
    "prior_14d": 1,
    "last_30d": 3,
@@ -1009,8 +1147,6 @@
    "risk_score": 31.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous.",
-    "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous.",
     "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous."
    ]
   },
@@ -1027,13 +1163,22 @@
    "resolved_count": 2,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_01, team_apac_rlhf_03",
-   "segments": "enterprise, mid_market, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev2: 2, sev3: 2",
    "avg_days_to_resolve": 5.5,
-   "first_seen": "2026-05-15",
-   "latest_seen": "2026-06-25",
+   "first_seen": "2026-05-05",
+   "latest_seen": "2026-06-15",
    "last_14d": 1,
    "prior_14d": 1,
    "last_30d": 2,
@@ -1043,8 +1188,6 @@
    "risk_score": 31.0,
    "risk_level": "High",
    "sample_summaries": [
-    "Raters keep escalating borderline prompt policy questions; no canonical examples published.",
-    "Raters keep escalating borderline prompt policy questions; no canonical examples published.",
     "Raters keep escalating borderline prompt policy questions; no canonical examples published."
    ]
   },
@@ -1061,13 +1204,21 @@
    "resolved_count": 2,
    "team_count": 2,
    "segment_count": 2,
-   "teams": "team_apac_audio_02, team_apac_audio_03",
-   "segments": "mid_market, startup",
-   "work_types": "audio_evaluation",
+   "teams": [
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "mid_market",
+    "startup"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
    "severity_mix": "sev2: 3",
    "avg_days_to_resolve": 4.0,
-   "first_seen": "2026-06-11",
-   "latest_seen": "2026-06-27",
+   "first_seen": "2026-06-01",
+   "latest_seen": "2026-06-17",
    "last_14d": 2,
    "prior_14d": 1,
    "last_30d": 3,
@@ -1077,8 +1228,6 @@
    "risk_score": 29.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Audio evaluation throughput below inflow again due to capacity shortfall.",
-    "Audio evaluation throughput below inflow again due to capacity shortfall.",
     "Audio evaluation throughput below inflow again due to capacity shortfall."
    ]
   },
@@ -1095,13 +1244,21 @@
    "resolved_count": 2,
    "team_count": 1,
    "segment_count": 3,
-   "teams": "team_apac_rlhf_02",
-   "segments": "enterprise, startup, strategic",
-   "work_types": "rlhf_evaluation",
+   "teams": [
+    "TEAM_APAC_RLHF_02"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
    "severity_mix": "sev1: 1, sev2: 1, sev4: 1",
    "avg_days_to_resolve": 2.0,
-   "first_seen": "2026-05-12",
-   "latest_seen": "2026-06-23",
+   "first_seen": "2026-05-02",
+   "latest_seen": "2026-06-13",
    "last_14d": 1,
    "prior_14d": 1,
    "last_30d": 2,
@@ -1111,8 +1268,6 @@
    "risk_score": 26.5,
    "risk_level": "High",
    "sample_summaries": [
-    "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
-    "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue.",
     "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue."
    ]
   },
@@ -1129,13 +1284,22 @@
    "resolved_count": 4,
    "team_count": 2,
    "segment_count": 3,
-   "teams": "team_apac_expert_01, team_apac_expert_02",
-   "segments": "enterprise, mid_market, startup",
-   "work_types": "expert_review",
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
    "severity_mix": "sev2: 2, sev3: 2",
    "avg_days_to_resolve": 4.8,
-   "first_seen": "2026-06-03",
-   "latest_seen": "2026-06-30",
+   "first_seen": "2026-05-24",
+   "latest_seen": "2026-06-20",
    "last_14d": 2,
    "prior_14d": 2,
    "last_30d": 4,
@@ -1145,8 +1309,6 @@
    "risk_score": 22.0,
    "risk_level": "Medium",
    "sample_summaries": [
-    "Expert review specs changed by customer mid-batch; rubric now out of date.",
-    "Expert review specs changed by customer mid-batch; rubric now out of date.",
     "Expert review specs changed by customer mid-batch; rubric now out of date."
    ]
   },
@@ -1163,13 +1325,19 @@
    "resolved_count": 2,
    "team_count": 1,
    "segment_count": 1,
-   "teams": "team_apac_expert_01",
-   "segments": "strategic",
-   "work_types": "expert_review",
+   "teams": [
+    "TEAM_APAC_EXPERT_01"
+   ],
+   "segments": [
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
    "severity_mix": "sev2: 2",
    "avg_days_to_resolve": 5.5,
-   "first_seen": "2026-06-02",
-   "latest_seen": "2026-07-01",
+   "first_seen": "2026-05-23",
+   "latest_seen": "2026-06-21",
    "last_14d": 1,
    "prior_14d": 0,
    "last_30d": 2,
@@ -1179,7 +1347,6 @@
    "risk_score": 14.0,
    "risk_level": "Medium",
    "sample_summaries": [
-    "Customer requirement change invalidated expert review guidance for the active queue.",
     "Customer requirement change invalidated expert review guidance for the active queue."
    ]
   }
@@ -1287,7 +1454,7 @@
    "sev1_escalations": 4,
    "open_escalations": 9,
    "sla": 93.5,
-   "csat": 4.29,
+   "csat": 4.27,
    "quality": 91.0
   },
   {
@@ -1377,7 +1544,7 @@
    "sev1_escalations": 2,
    "open_escalations": 2,
    "sla": 91.7,
-   "csat": 4.1,
+   "csat": 4.08,
    "quality": 92.0
   },
   {
@@ -1465,7 +1632,7 @@
    "teams": 3,
    "contributors": 63,
    "sla": 93.9,
-   "csat": 4.15,
+   "csat": 4.14,
    "quality": 91.2,
    "escalations": 52,
    "open_escalations": 18,
@@ -1476,7 +1643,7 @@
  "escalations": [
   {
    "escalation_id": "ESC_000001",
-   "date": "2026-05-07",
+   "date": "2026-04-27",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev4",
@@ -1488,7 +1655,7 @@
   },
   {
    "escalation_id": "ESC_000002",
-   "date": "2026-05-08",
+   "date": "2026-04-28",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -1500,7 +1667,7 @@
   },
   {
    "escalation_id": "ESC_000003",
-   "date": "2026-05-09",
+   "date": "2026-04-29",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev4",
@@ -1512,7 +1679,7 @@
   },
   {
    "escalation_id": "ESC_000004",
-   "date": "2026-05-10",
+   "date": "2026-04-30",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev4",
@@ -1524,7 +1691,7 @@
   },
   {
    "escalation_id": "ESC_000005",
-   "date": "2026-05-11",
+   "date": "2026-05-01",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -1536,7 +1703,7 @@
   },
   {
    "escalation_id": "ESC_000006",
-   "date": "2026-05-12",
+   "date": "2026-05-02",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev4",
@@ -1548,7 +1715,7 @@
   },
   {
    "escalation_id": "ESC_000007",
-   "date": "2026-05-12",
+   "date": "2026-05-02",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -1560,7 +1727,7 @@
   },
   {
    "escalation_id": "ESC_000008",
-   "date": "2026-05-15",
+   "date": "2026-05-05",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -1572,7 +1739,7 @@
   },
   {
    "escalation_id": "ESC_000009",
-   "date": "2026-05-15",
+   "date": "2026-05-05",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -1584,7 +1751,7 @@
   },
   {
    "escalation_id": "ESC_000010",
-   "date": "2026-05-15",
+   "date": "2026-05-05",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev4",
@@ -1596,7 +1763,7 @@
   },
   {
    "escalation_id": "ESC_000011",
-   "date": "2026-05-16",
+   "date": "2026-05-06",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev3",
@@ -1608,7 +1775,7 @@
   },
   {
    "escalation_id": "ESC_000012",
-   "date": "2026-05-17",
+   "date": "2026-05-07",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
@@ -1620,7 +1787,7 @@
   },
   {
    "escalation_id": "ESC_000013",
-   "date": "2026-05-17",
+   "date": "2026-05-07",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev3",
@@ -1632,7 +1799,7 @@
   },
   {
    "escalation_id": "ESC_000014",
-   "date": "2026-05-18",
+   "date": "2026-05-08",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev4",
@@ -1644,7 +1811,7 @@
   },
   {
    "escalation_id": "ESC_000015",
-   "date": "2026-05-18",
+   "date": "2026-05-08",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev4",
@@ -1656,7 +1823,7 @@
   },
   {
    "escalation_id": "ESC_000016",
-   "date": "2026-05-21",
+   "date": "2026-05-11",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev4",
@@ -1668,7 +1835,7 @@
   },
   {
    "escalation_id": "ESC_000017",
-   "date": "2026-05-21",
+   "date": "2026-05-11",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -1680,7 +1847,7 @@
   },
   {
    "escalation_id": "ESC_000018",
-   "date": "2026-05-23",
+   "date": "2026-05-13",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev4",
@@ -1692,7 +1859,7 @@
   },
   {
    "escalation_id": "ESC_000019",
-   "date": "2026-05-23",
+   "date": "2026-05-13",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -1704,7 +1871,7 @@
   },
   {
    "escalation_id": "ESC_000020",
-   "date": "2026-05-23",
+   "date": "2026-05-13",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev4",
@@ -1716,7 +1883,7 @@
   },
   {
    "escalation_id": "ESC_000021",
-   "date": "2026-05-24",
+   "date": "2026-05-14",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev3",
@@ -1728,7 +1895,7 @@
   },
   {
    "escalation_id": "ESC_000022",
-   "date": "2026-05-25",
+   "date": "2026-05-15",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev4",
@@ -1740,7 +1907,7 @@
   },
   {
    "escalation_id": "ESC_000023",
-   "date": "2026-05-25",
+   "date": "2026-05-15",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev4",
@@ -1752,7 +1919,7 @@
   },
   {
    "escalation_id": "ESC_000024",
-   "date": "2026-05-26",
+   "date": "2026-05-16",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev4",
@@ -1764,7 +1931,7 @@
   },
   {
    "escalation_id": "ESC_000025",
-   "date": "2026-05-27",
+   "date": "2026-05-17",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -1776,7 +1943,7 @@
   },
   {
    "escalation_id": "ESC_000026",
-   "date": "2026-05-27",
+   "date": "2026-05-17",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -1788,7 +1955,7 @@
   },
   {
    "escalation_id": "ESC_000027",
-   "date": "2026-05-29",
+   "date": "2026-05-19",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev3",
@@ -1800,7 +1967,7 @@
   },
   {
    "escalation_id": "ESC_000028",
-   "date": "2026-05-29",
+   "date": "2026-05-19",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -1812,7 +1979,7 @@
   },
   {
    "escalation_id": "ESC_000029",
-   "date": "2026-05-30",
+   "date": "2026-05-20",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -1824,7 +1991,7 @@
   },
   {
    "escalation_id": "ESC_000030",
-   "date": "2026-05-30",
+   "date": "2026-05-20",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev3",
@@ -1836,7 +2003,7 @@
   },
   {
    "escalation_id": "ESC_000031",
-   "date": "2026-06-01",
+   "date": "2026-05-22",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev2",
@@ -1848,7 +2015,7 @@
   },
   {
    "escalation_id": "ESC_000032",
-   "date": "2026-06-01",
+   "date": "2026-05-22",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -1860,7 +2027,7 @@
   },
   {
    "escalation_id": "ESC_000033",
-   "date": "2026-06-02",
+   "date": "2026-05-23",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev2",
@@ -1872,7 +2039,7 @@
   },
   {
    "escalation_id": "ESC_000034",
-   "date": "2026-06-02",
+   "date": "2026-05-23",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev2",
@@ -1884,7 +2051,7 @@
   },
   {
    "escalation_id": "ESC_000035",
-   "date": "2026-06-02",
+   "date": "2026-05-23",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -1896,7 +2063,7 @@
   },
   {
    "escalation_id": "ESC_000036",
-   "date": "2026-06-03",
+   "date": "2026-05-24",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -1908,7 +2075,7 @@
   },
   {
    "escalation_id": "ESC_000037",
-   "date": "2026-06-03",
+   "date": "2026-05-24",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -1920,7 +2087,7 @@
   },
   {
    "escalation_id": "ESC_000038",
-   "date": "2026-06-03",
+   "date": "2026-05-24",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
@@ -1932,7 +2099,7 @@
   },
   {
    "escalation_id": "ESC_000039",
-   "date": "2026-06-03",
+   "date": "2026-05-24",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev3",
@@ -1944,7 +2111,7 @@
   },
   {
    "escalation_id": "ESC_000040",
-   "date": "2026-06-04",
+   "date": "2026-05-25",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev3",
@@ -1956,7 +2123,7 @@
   },
   {
    "escalation_id": "ESC_000041",
-   "date": "2026-06-04",
+   "date": "2026-05-25",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -1968,7 +2135,7 @@
   },
   {
    "escalation_id": "ESC_000042",
-   "date": "2026-06-05",
+   "date": "2026-05-26",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev3",
@@ -1980,7 +2147,7 @@
   },
   {
    "escalation_id": "ESC_000043",
-   "date": "2026-06-05",
+   "date": "2026-05-26",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev3",
@@ -1992,7 +2159,7 @@
   },
   {
    "escalation_id": "ESC_000044",
-   "date": "2026-06-06",
+   "date": "2026-05-27",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev3",
@@ -2004,7 +2171,7 @@
   },
   {
    "escalation_id": "ESC_000045",
-   "date": "2026-06-06",
+   "date": "2026-05-27",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -2016,7 +2183,7 @@
   },
   {
    "escalation_id": "ESC_000046",
-   "date": "2026-06-06",
+   "date": "2026-05-27",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
@@ -2028,7 +2195,7 @@
   },
   {
    "escalation_id": "ESC_000047",
-   "date": "2026-06-07",
+   "date": "2026-05-28",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2040,7 +2207,7 @@
   },
   {
    "escalation_id": "ESC_000048",
-   "date": "2026-06-07",
+   "date": "2026-05-28",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev2",
@@ -2052,7 +2219,7 @@
   },
   {
    "escalation_id": "ESC_000049",
-   "date": "2026-06-07",
+   "date": "2026-05-28",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev2",
@@ -2064,7 +2231,7 @@
   },
   {
    "escalation_id": "ESC_000050",
-   "date": "2026-06-08",
+   "date": "2026-05-29",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev3",
@@ -2076,7 +2243,7 @@
   },
   {
    "escalation_id": "ESC_000051",
-   "date": "2026-06-08",
+   "date": "2026-05-29",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev3",
@@ -2088,7 +2255,7 @@
   },
   {
    "escalation_id": "ESC_000052",
-   "date": "2026-06-09",
+   "date": "2026-05-30",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev2",
@@ -2100,7 +2267,7 @@
   },
   {
    "escalation_id": "ESC_000053",
-   "date": "2026-06-09",
+   "date": "2026-05-30",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -2112,7 +2279,7 @@
   },
   {
    "escalation_id": "ESC_000054",
-   "date": "2026-06-09",
+   "date": "2026-05-30",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev3",
@@ -2124,7 +2291,7 @@
   },
   {
    "escalation_id": "ESC_000055",
-   "date": "2026-06-10",
+   "date": "2026-05-31",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev2",
@@ -2136,7 +2303,7 @@
   },
   {
    "escalation_id": "ESC_000056",
-   "date": "2026-06-10",
+   "date": "2026-05-31",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -2148,7 +2315,7 @@
   },
   {
    "escalation_id": "ESC_000057",
-   "date": "2026-06-11",
+   "date": "2026-06-01",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -2160,7 +2327,7 @@
   },
   {
    "escalation_id": "ESC_000058",
-   "date": "2026-06-11",
+   "date": "2026-06-01",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev2",
@@ -2172,7 +2339,7 @@
   },
   {
    "escalation_id": "ESC_000059",
-   "date": "2026-06-11",
+   "date": "2026-06-01",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev2",
@@ -2184,7 +2351,7 @@
   },
   {
    "escalation_id": "ESC_000060",
-   "date": "2026-06-13",
+   "date": "2026-06-03",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -2196,7 +2363,7 @@
   },
   {
    "escalation_id": "ESC_000061",
-   "date": "2026-06-13",
+   "date": "2026-06-03",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -2208,7 +2375,7 @@
   },
   {
    "escalation_id": "ESC_000062",
-   "date": "2026-06-13",
+   "date": "2026-06-03",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev1",
@@ -2220,7 +2387,7 @@
   },
   {
    "escalation_id": "ESC_000063",
-   "date": "2026-06-13",
+   "date": "2026-06-03",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev1",
@@ -2232,7 +2399,7 @@
   },
   {
    "escalation_id": "ESC_000064",
-   "date": "2026-06-14",
+   "date": "2026-06-04",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev2",
@@ -2244,7 +2411,7 @@
   },
   {
    "escalation_id": "ESC_000065",
-   "date": "2026-06-14",
+   "date": "2026-06-04",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev2",
@@ -2256,7 +2423,7 @@
   },
   {
    "escalation_id": "ESC_000066",
-   "date": "2026-06-14",
+   "date": "2026-06-04",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -2268,7 +2435,7 @@
   },
   {
    "escalation_id": "ESC_000067",
-   "date": "2026-06-14",
+   "date": "2026-06-04",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev1",
@@ -2280,7 +2447,7 @@
   },
   {
    "escalation_id": "ESC_000068",
-   "date": "2026-06-14",
+   "date": "2026-06-04",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2292,7 +2459,7 @@
   },
   {
    "escalation_id": "ESC_000069",
-   "date": "2026-06-15",
+   "date": "2026-06-05",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev1",
@@ -2304,7 +2471,7 @@
   },
   {
    "escalation_id": "ESC_000070",
-   "date": "2026-06-15",
+   "date": "2026-06-05",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2316,7 +2483,7 @@
   },
   {
    "escalation_id": "ESC_000071",
-   "date": "2026-06-16",
+   "date": "2026-06-06",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev1",
@@ -2328,7 +2495,7 @@
   },
   {
    "escalation_id": "ESC_000072",
-   "date": "2026-06-16",
+   "date": "2026-06-06",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -2340,7 +2507,7 @@
   },
   {
    "escalation_id": "ESC_000073",
-   "date": "2026-06-16",
+   "date": "2026-06-06",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev2",
@@ -2352,7 +2519,7 @@
   },
   {
    "escalation_id": "ESC_000074",
-   "date": "2026-06-17",
+   "date": "2026-06-07",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -2364,7 +2531,7 @@
   },
   {
    "escalation_id": "ESC_000075",
-   "date": "2026-06-17",
+   "date": "2026-06-07",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -2376,7 +2543,7 @@
   },
   {
    "escalation_id": "ESC_000076",
-   "date": "2026-06-17",
+   "date": "2026-06-07",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2388,7 +2555,7 @@
   },
   {
    "escalation_id": "ESC_000077",
-   "date": "2026-06-18",
+   "date": "2026-06-08",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -2400,7 +2567,7 @@
   },
   {
    "escalation_id": "ESC_000078",
-   "date": "2026-06-18",
+   "date": "2026-06-08",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev2",
@@ -2412,7 +2579,7 @@
   },
   {
    "escalation_id": "ESC_000079",
-   "date": "2026-06-18",
+   "date": "2026-06-08",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -2424,7 +2591,7 @@
   },
   {
    "escalation_id": "ESC_000080",
-   "date": "2026-06-18",
+   "date": "2026-06-08",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2436,7 +2603,7 @@
   },
   {
    "escalation_id": "ESC_000081",
-   "date": "2026-06-18",
+   "date": "2026-06-08",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev2",
@@ -2448,7 +2615,7 @@
   },
   {
    "escalation_id": "ESC_000082",
-   "date": "2026-06-19",
+   "date": "2026-06-09",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev2",
@@ -2460,7 +2627,7 @@
   },
   {
    "escalation_id": "ESC_000083",
-   "date": "2026-06-19",
+   "date": "2026-06-09",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev1",
@@ -2472,7 +2639,7 @@
   },
   {
    "escalation_id": "ESC_000084",
-   "date": "2026-06-20",
+   "date": "2026-06-10",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -2484,7 +2651,7 @@
   },
   {
    "escalation_id": "ESC_000085",
-   "date": "2026-06-20",
+   "date": "2026-06-10",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev1",
@@ -2496,7 +2663,7 @@
   },
   {
    "escalation_id": "ESC_000086",
-   "date": "2026-06-20",
+   "date": "2026-06-10",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev1",
@@ -2508,7 +2675,7 @@
   },
   {
    "escalation_id": "ESC_000087",
-   "date": "2026-06-21",
+   "date": "2026-06-11",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2520,7 +2687,7 @@
   },
   {
    "escalation_id": "ESC_000088",
-   "date": "2026-06-21",
+   "date": "2026-06-11",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2532,7 +2699,7 @@
   },
   {
    "escalation_id": "ESC_000089",
-   "date": "2026-06-21",
+   "date": "2026-06-11",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev2",
@@ -2544,7 +2711,7 @@
   },
   {
    "escalation_id": "ESC_000090",
-   "date": "2026-06-22",
+   "date": "2026-06-12",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -2556,7 +2723,7 @@
   },
   {
    "escalation_id": "ESC_000091",
-   "date": "2026-06-22",
+   "date": "2026-06-12",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev1",
@@ -2568,7 +2735,7 @@
   },
   {
    "escalation_id": "ESC_000092",
-   "date": "2026-06-22",
+   "date": "2026-06-12",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev1",
@@ -2580,7 +2747,7 @@
   },
   {
    "escalation_id": "ESC_000093",
-   "date": "2026-06-22",
+   "date": "2026-06-12",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -2592,7 +2759,7 @@
   },
   {
    "escalation_id": "ESC_000094",
-   "date": "2026-06-22",
+   "date": "2026-06-12",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -2604,7 +2771,7 @@
   },
   {
    "escalation_id": "ESC_000095",
-   "date": "2026-06-23",
+   "date": "2026-06-13",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev2",
@@ -2616,7 +2783,7 @@
   },
   {
    "escalation_id": "ESC_000096",
-   "date": "2026-06-23",
+   "date": "2026-06-13",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev2",
@@ -2628,7 +2795,7 @@
   },
   {
    "escalation_id": "ESC_000097",
-   "date": "2026-06-23",
+   "date": "2026-06-13",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -2640,7 +2807,7 @@
   },
   {
    "escalation_id": "ESC_000098",
-   "date": "2026-06-23",
+   "date": "2026-06-13",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -2652,7 +2819,7 @@
   },
   {
    "escalation_id": "ESC_000099",
-   "date": "2026-06-24",
+   "date": "2026-06-14",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -2664,7 +2831,7 @@
   },
   {
    "escalation_id": "ESC_000100",
-   "date": "2026-06-24",
+   "date": "2026-06-14",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -2676,7 +2843,7 @@
   },
   {
    "escalation_id": "ESC_000101",
-   "date": "2026-06-24",
+   "date": "2026-06-14",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -2688,7 +2855,7 @@
   },
   {
    "escalation_id": "ESC_000102",
-   "date": "2026-06-25",
+   "date": "2026-06-15",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev1",
@@ -2700,7 +2867,7 @@
   },
   {
    "escalation_id": "ESC_000103",
-   "date": "2026-06-25",
+   "date": "2026-06-15",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2712,7 +2879,7 @@
   },
   {
    "escalation_id": "ESC_000104",
-   "date": "2026-06-25",
+   "date": "2026-06-15",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev1",
@@ -2724,7 +2891,7 @@
   },
   {
    "escalation_id": "ESC_000105",
-   "date": "2026-06-25",
+   "date": "2026-06-15",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev1",
@@ -2736,7 +2903,7 @@
   },
   {
    "escalation_id": "ESC_000106",
-   "date": "2026-06-26",
+   "date": "2026-06-16",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev1",
@@ -2748,7 +2915,7 @@
   },
   {
    "escalation_id": "ESC_000107",
-   "date": "2026-06-26",
+   "date": "2026-06-16",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev1",
@@ -2760,7 +2927,7 @@
   },
   {
    "escalation_id": "ESC_000108",
-   "date": "2026-06-26",
+   "date": "2026-06-16",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_02",
    "severity": "sev2",
@@ -2772,7 +2939,7 @@
   },
   {
    "escalation_id": "ESC_000109",
-   "date": "2026-06-26",
+   "date": "2026-06-16",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2784,7 +2951,7 @@
   },
   {
    "escalation_id": "ESC_000110",
-   "date": "2026-06-26",
+   "date": "2026-06-16",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev2",
@@ -2796,7 +2963,7 @@
   },
   {
    "escalation_id": "ESC_000111",
-   "date": "2026-06-26",
+   "date": "2026-06-16",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -2808,7 +2975,7 @@
   },
   {
    "escalation_id": "ESC_000112",
-   "date": "2026-06-26",
+   "date": "2026-06-16",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev1",
@@ -2820,7 +2987,7 @@
   },
   {
    "escalation_id": "ESC_000113",
-   "date": "2026-06-27",
+   "date": "2026-06-17",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev2",
@@ -2832,7 +2999,7 @@
   },
   {
    "escalation_id": "ESC_000114",
-   "date": "2026-06-27",
+   "date": "2026-06-17",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -2844,7 +3011,7 @@
   },
   {
    "escalation_id": "ESC_000115",
-   "date": "2026-06-27",
+   "date": "2026-06-17",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_03",
    "severity": "sev2",
@@ -2856,7 +3023,7 @@
   },
   {
    "escalation_id": "ESC_000116",
-   "date": "2026-06-27",
+   "date": "2026-06-17",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_01",
    "severity": "sev2",
@@ -2868,7 +3035,7 @@
   },
   {
    "escalation_id": "ESC_000117",
-   "date": "2026-06-27",
+   "date": "2026-06-17",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -2880,7 +3047,7 @@
   },
   {
    "escalation_id": "ESC_000118",
-   "date": "2026-06-28",
+   "date": "2026-06-18",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev1",
@@ -2892,7 +3059,7 @@
   },
   {
    "escalation_id": "ESC_000119",
-   "date": "2026-06-28",
+   "date": "2026-06-18",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_01",
    "severity": "sev2",
@@ -2904,7 +3071,7 @@
   },
   {
    "escalation_id": "ESC_000120",
-   "date": "2026-06-28",
+   "date": "2026-06-18",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_02",
    "severity": "sev1",
@@ -2916,7 +3083,7 @@
   },
   {
    "escalation_id": "ESC_000121",
-   "date": "2026-06-29",
+   "date": "2026-06-19",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -2928,7 +3095,7 @@
   },
   {
    "escalation_id": "ESC_000122",
-   "date": "2026-06-30",
+   "date": "2026-06-20",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev1",
@@ -2940,7 +3107,7 @@
   },
   {
    "escalation_id": "ESC_000123",
-   "date": "2026-06-30",
+   "date": "2026-06-20",
    "work_type": "audio_evaluation",
    "team_id": "TEAM_APAC_AUDIO_01",
    "severity": "sev2",
@@ -2952,7 +3119,7 @@
   },
   {
    "escalation_id": "ESC_000124",
-   "date": "2026-06-30",
+   "date": "2026-06-20",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_02",
    "severity": "sev2",
@@ -2964,7 +3131,7 @@
   },
   {
    "escalation_id": "ESC_000125",
-   "date": "2026-06-30",
+   "date": "2026-06-20",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_02",
    "severity": "sev2",
@@ -2976,7 +3143,7 @@
   },
   {
    "escalation_id": "ESC_000126",
-   "date": "2026-06-30",
+   "date": "2026-06-20",
    "work_type": "rlhf_evaluation",
    "team_id": "TEAM_APAC_RLHF_03",
    "severity": "sev1",
@@ -2988,7 +3155,7 @@
   },
   {
    "escalation_id": "ESC_000127",
-   "date": "2026-07-01",
+   "date": "2026-06-21",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev1",
@@ -3000,7 +3167,7 @@
   },
   {
    "escalation_id": "ESC_000128",
-   "date": "2026-07-01",
+   "date": "2026-06-21",
    "work_type": "code_review",
    "team_id": "TEAM_APAC_CODE_03",
    "severity": "sev2",
@@ -3012,7 +3179,7 @@
   },
   {
    "escalation_id": "ESC_000129",
-   "date": "2026-07-01",
+   "date": "2026-06-21",
    "work_type": "expert_review",
    "team_id": "TEAM_APAC_EXPERT_01",
    "severity": "sev2",
@@ -4422,7 +4589,7 @@
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
     "decision": "Approve load rebalance / intake throttle for Expert review?",
-    "riskScore": 49.8,
+    "riskScore": 50.1,
     "drivers": [
      "Backlog pressure",
      "Aged backlog over 72h",
@@ -4430,12 +4597,12 @@
      "High-complexity work mix",
      "Expert capacity demand"
     ],
-    "utilization": 57,
-    "slaNow": 85.2,
+    "utilization": 58,
+    "slaNow": 84.6,
     "backlog": 101,
     "backlogPressure": 1.9,
     "inflow": 37,
-    "throughput": 54,
+    "throughput": 52,
     "contributors": 35
    },
    {
@@ -4446,18 +4613,18 @@
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
     "decision": "Approve load rebalance / intake throttle for Image annotation?",
-    "riskScore": 42.7,
+    "riskScore": 40.3,
     "drivers": [
      "Backlog pressure",
      "Aged backlog over 72h",
      "Backlog growing faster than throughput"
     ],
-    "utilization": 60,
+    "utilization": 58,
     "slaNow": 100.0,
     "backlog": 451,
     "backlogPressure": 2.7,
-    "inflow": 196,
-    "throughput": 170,
+    "inflow": 186,
+    "throughput": 167,
     "contributors": 121
    },
    {
@@ -4468,18 +4635,18 @@
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
     "decision": "Maintain current staffing.",
-    "riskScore": 38.5,
+    "riskScore": 38.7,
     "drivers": [
      "Backlog pressure",
      "Aged backlog over 72h",
      "SLA miss rate rising"
     ],
-    "utilization": 34,
-    "slaNow": 81.1,
+    "utilization": 33,
+    "slaNow": 81.2,
     "backlog": 216,
-    "backlogPressure": 2.9,
-    "inflow": 69,
-    "throughput": 74,
+    "backlogPressure": 3.1,
+    "inflow": 66,
+    "throughput": 69,
     "contributors": 93
    },
    {
@@ -4490,18 +4657,18 @@
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
     "decision": "Maintain current staffing.",
-    "riskScore": 36.8,
+    "riskScore": 37.1,
     "drivers": [
      "Backlog pressure",
      "Aged backlog over 72h",
      "SLA miss rate rising"
     ],
-    "utilization": 87,
-    "slaNow": 83.5,
+    "utilization": 85,
+    "slaNow": 82.9,
     "backlog": 293,
-    "backlogPressure": 2.2,
-    "inflow": 120,
-    "throughput": 133,
+    "backlogPressure": 2.3,
+    "inflow": 116,
+    "throughput": 129,
     "contributors": 55
    },
    {
@@ -4512,57 +4679,57 @@
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
     "decision": "Maintain current staffing.",
-    "riskScore": 31.0,
+    "riskScore": 31.1,
     "drivers": [
      "Backlog pressure",
      "Aged backlog over 72h",
      "High rework drag",
      "Quality risk overlay"
     ],
-    "utilization": 51,
-    "slaNow": 93.3,
+    "utilization": 50,
+    "slaNow": 93.2,
     "backlog": 211,
     "backlogPressure": 1.8,
-    "inflow": 111,
-    "throughput": 120,
+    "inflow": 106,
+    "throughput": 117,
     "contributors": 81
    }
   ],
   "teams": [
    {
-    "team_id": "TEAM_APAC_RLHF_02",
-    "name": "Arjun Mehta",
-    "work_type": "rlhf_evaluation",
-    "utilization": 103,
-    "load": 100,
-    "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 51.0,
-    "riskLevel": "Medium",
-    "sla": 88.4,
-    "backlog": 100,
-    "throughput": 43,
-    "contributors": 16,
-    "city": "Bangalore",
-    "shift": "day",
-    "openEsc": 5,
-    "lowTenureHighComplex": false
-   },
-   {
     "team_id": "TEAM_APAC_EXPERT_02",
     "name": "Sneha Reddy",
     "work_type": "expert_review",
-    "utilization": 64,
+    "utilization": 65,
     "load": 53,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 50.5,
-    "riskLevel": "Medium",
-    "sla": 84.0,
+    "riskScore": 55.2,
+    "riskLevel": "High",
+    "sla": 82.6,
     "backlog": 53,
-    "throughput": 25,
+    "throughput": 23,
     "contributors": 16,
     "city": "Bangalore",
     "shift": "follow_the_sun",
     "openEsc": 1,
+    "lowTenureHighComplex": false
+   },
+   {
+    "team_id": "TEAM_APAC_RLHF_02",
+    "name": "Arjun Mehta",
+    "work_type": "rlhf_evaluation",
+    "utilization": 102,
+    "load": 100,
+    "action": "Run a backlog burn-down sprint with daily SLA recovery check",
+    "riskScore": 51.3,
+    "riskLevel": "Medium",
+    "sla": 87.8,
+    "backlog": 100,
+    "throughput": 41,
+    "contributors": 16,
+    "city": "Bangalore",
+    "shift": "day",
+    "openEsc": 5,
     "lowTenureHighComplex": false
    },
    {
@@ -4590,11 +4757,11 @@
     "utilization": 19,
     "load": 63,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 43.1,
+    "riskScore": 43.9,
     "riskLevel": "Medium",
-    "sla": 70.0,
+    "sla": 68.4,
     "backlog": 63,
-    "throughput": 20,
+    "throughput": 19,
     "contributors": 39,
     "city": "Hyderabad",
     "shift": "weekend",
@@ -4602,35 +4769,17 @@
     "lowTenureHighComplex": false
    },
    {
-    "team_id": "TEAM_APAC_CODE_01",
-    "name": "Kabir Sinha",
-    "work_type": "code_review",
-    "utilization": 45,
-    "load": 74,
-    "action": "Run quality and workflow review before adding volume",
-    "riskScore": 41.2,
-    "riskLevel": "Medium",
-    "sla": 90.0,
-    "backlog": 74,
-    "throughput": 40,
-    "contributors": 31,
-    "city": "Bangalore",
-    "shift": "hybrid",
-    "openEsc": 4,
-    "lowTenureHighComplex": false
-   },
-   {
     "team_id": "TEAM_APAC_AUDIO_03",
     "name": "Aditi Pillai",
     "work_type": "audio_evaluation",
-    "utilization": 42,
+    "utilization": 41,
     "load": 62,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 39.6,
+    "riskScore": 42.7,
     "riskLevel": "Medium",
-    "sla": 76.9,
+    "sla": 79.2,
     "backlog": 62,
-    "throughput": 26,
+    "throughput": 24,
     "contributors": 23,
     "city": "Pune",
     "shift": "night",
@@ -4638,17 +4787,35 @@
     "lowTenureHighComplex": false
    },
    {
+    "team_id": "TEAM_APAC_CODE_01",
+    "name": "Kabir Sinha",
+    "work_type": "code_review",
+    "utilization": 44,
+    "load": 74,
+    "action": "Run quality and workflow review before adding volume",
+    "riskScore": 41.9,
+    "riskLevel": "Medium",
+    "sla": 89.5,
+    "backlog": 74,
+    "throughput": 38,
+    "contributors": 31,
+    "city": "Bangalore",
+    "shift": "hybrid",
+    "openEsc": 4,
+    "lowTenureHighComplex": false
+   },
+   {
     "team_id": "TEAM_APAC_RLHF_03",
     "name": "Meera Nair",
     "work_type": "rlhf_evaluation",
-    "utilization": 73,
+    "utilization": 71,
     "load": 96,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 38.8,
+    "riskScore": 39.0,
     "riskLevel": "Medium",
-    "sla": 78.3,
+    "sla": 77.8,
     "backlog": 96,
-    "throughput": 46,
+    "throughput": 45,
     "contributors": 21,
     "city": "Hyderabad",
     "shift": "hybrid",
@@ -4659,14 +4826,14 @@
     "team_id": "TEAM_APAC_RLHF_01",
     "name": "Neha Kapoor",
     "work_type": "rlhf_evaluation",
-    "utilization": 88,
+    "utilization": 87,
     "load": 97,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 36.6,
+    "riskScore": 36.8,
     "riskLevel": "Medium",
-    "sla": 84.1,
+    "sla": 83.7,
     "backlog": 97,
-    "throughput": 44,
+    "throughput": 43,
     "contributors": 18,
     "city": "Mumbai",
     "shift": "weekend",
@@ -4680,33 +4847,15 @@
     "utilization": 46,
     "load": 91,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 33.5,
+    "riskScore": 34.8,
     "riskLevel": "Medium",
-    "sla": 92.9,
+    "sla": 92.3,
     "backlog": 91,
-    "throughput": 28,
+    "throughput": 26,
     "contributors": 31,
     "city": "Pune",
     "shift": "day",
     "openEsc": 3,
-    "lowTenureHighComplex": false
-   },
-   {
-    "team_id": "TEAM_APAC_IMAGE_04",
-    "name": "Rahul Iyer",
-    "work_type": "image_annotation",
-    "utilization": 58,
-    "load": 129,
-    "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 33.5,
-    "riskLevel": "Medium",
-    "sla": 100.0,
-    "backlog": 129,
-    "throughput": 42,
-    "contributors": 34,
-    "city": "Chennai",
-    "shift": "hybrid",
-    "openEsc": 0,
     "lowTenureHighComplex": false
    },
    {
@@ -4720,7 +4869,7 @@
     "riskLevel": "Medium",
     "sla": 100.0,
     "backlog": 111,
-    "throughput": 49,
+    "throughput": 48,
     "contributors": 31,
     "city": "Bangalore",
     "shift": "day",
@@ -4731,7 +4880,7 @@
     "team_id": "TEAM_APAC_CODE_02",
     "name": "Ritika Bose",
     "work_type": "code_review",
-    "utilization": 73,
+    "utilization": 71,
     "load": 74,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "riskScore": 31.2,
@@ -4746,20 +4895,20 @@
     "lowTenureHighComplex": false
    },
    {
-    "team_id": "TEAM_APAC_IMAGE_02",
-    "name": "Vikram Menon",
+    "team_id": "TEAM_APAC_IMAGE_04",
+    "name": "Rahul Iyer",
     "work_type": "image_annotation",
-    "utilization": 53,
-    "load": 108,
+    "utilization": 55,
+    "load": 129,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 30.9,
+    "riskScore": 30.6,
     "riskLevel": "Medium",
     "sla": 100.0,
-    "backlog": 108,
+    "backlog": 129,
     "throughput": 42,
-    "contributors": 33,
-    "city": "Pune",
-    "shift": "night",
+    "contributors": 34,
+    "city": "Chennai",
+    "shift": "hybrid",
     "openEsc": 0,
     "lowTenureHighComplex": false
    },
@@ -4767,17 +4916,35 @@
     "team_id": "TEAM_APAC_IMAGE_03",
     "name": "Priya Sharma",
     "work_type": "image_annotation",
-    "utilization": 70,
+    "utilization": 69,
     "load": 103,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
-    "riskScore": 29.6,
+    "riskScore": 29.7,
     "riskLevel": "Low",
     "sla": 100.0,
     "backlog": 103,
-    "throughput": 37,
+    "throughput": 36,
     "contributors": 23,
     "city": "Hyderabad",
     "shift": "day",
+    "openEsc": 0,
+    "lowTenureHighComplex": false
+   },
+   {
+    "team_id": "TEAM_APAC_IMAGE_02",
+    "name": "Vikram Menon",
+    "work_type": "image_annotation",
+    "utilization": 51,
+    "load": 108,
+    "action": "Run a backlog burn-down sprint with daily SLA recovery check",
+    "riskScore": 28.8,
+    "riskLevel": "Low",
+    "sla": 100.0,
+    "backlog": 108,
+    "throughput": 41,
+    "contributors": 33,
+    "city": "Pune",
+    "shift": "night",
     "openEsc": 0,
     "lowTenureHighComplex": false
    },
@@ -4790,9 +4957,9 @@
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "riskScore": 26.3,
     "riskLevel": "Low",
-    "sla": 97.5,
+    "sla": 97.4,
     "backlog": 63,
-    "throughput": 40,
+    "throughput": 39,
     "contributors": 29,
     "city": "Hyderabad",
     "shift": "weekend",
@@ -4802,7 +4969,7 @@
   ]
  },
  "leadership": {
-  "headline": "Current scenario \u00b7 SLA 95.7% \u00b7 2 work types with SLA at risk \u00b7 1 team flagged for quality.",
+  "headline": "Healthy scenario \u00b7 SLA 95.7% \u00b7 2 work types with SLA at risk \u00b7 1 team flagged for quality.",
   "alerts": [
    {
     "kind": "pattern",

@@ -1,5 +1,5 @@
 // Module B v2 · Semantic Clusters — cards with Breadcrumb on top and
-// "Open related patterns →" links + ThreadNav at the bottom.
+// "Open related pattern →" links + ThreadNav at the bottom.
 // Reads the payload's `clusters` collection: real TF-IDF + cosine components
 // computed by src/escalation_semantic_clusters.py in the pipeline.
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -7,13 +7,13 @@ import { useDash } from "@/dashboards/app-context";
 // @ts-expect-error jsx
 import { AurStatusPill, Breadcrumb, ThreadNav, Panel, aurMono, aurSerif } from "@/dashboards/atoms.jsx";
 // @ts-expect-error jsx
-import { ROOT_CAUSE_FIX, ROOT_CAUSE_DECISION } from "@/dashboards/data-utils.jsx";
+import { WORK_TYPE_LABELS, ROOT_CAUSE_LABELS, ROOT_CAUSE_FIX, ROOT_CAUSE_DECISION } from "@/dashboards/data-utils.jsx";
 import { Loading } from "./_dash.index";
 
 export const Route = createFileRoute("/_dash/clusters")({
   head: () => ({ meta: [
     { title: "Semantic Clusters · Scale Ops" },
-    { name: "description", content: "Module B v2: TF-IDF + cosine clusters that catch repeat themes across different root-cause labels." },
+    { name: "description", content: "Module B v2: TF-IDF + cosine clusters that catch the same breakdown across teams and work types." },
   ]}),
   component: Clusters,
 });
@@ -21,7 +21,8 @@ export const Route = createFileRoute("/_dash/clusters")({
 function Clusters() {
   const { data, AUR, densityPreset } = useDash();
   if (!data) return <Loading AUR={AUR} />;
-  const clusters = (data.clusters ?? []).slice(0, 6);
+  const all = data.clusters ?? [];
+  const clusters = all.slice(0, 6); // ranked by risk score in the pipeline
 
   return (
     <>
@@ -30,7 +31,8 @@ function Clusters() {
         <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 10 }}>Module B v2 · Semantic Clusters</div>
         <h1 style={{ fontFamily: aurSerif, fontSize: 36, fontWeight: 400, letterSpacing: -1, margin: 0, lineHeight: 1.1, color: AUR.text }}>When different teams describe the same breakdown.</h1>
         <p style={{ color: AUR.textDim, fontSize: 14, marginTop: 12, maxWidth: 720, lineHeight: 1.6 }}>
-          TF-IDF and cosine similarity find repeat themes that don't share a root-cause label. Each cluster becomes a structural fix card with an owner, a metric to watch, and a decision.
+          TF-IDF and cosine similarity group escalations by how teams describe them, so one breakdown reads as one theme even when it spans work types. Each cluster becomes a structural fix card with an owner, a metric to watch, and a decision.
+          {all.length > clusters.length && <> Showing the {clusters.length} highest-risk of {all.length} themes; the rest are in the Workbench.</>}
         </p>
       </div>
 
@@ -45,6 +47,7 @@ function Clusters() {
           const fix = ROOT_CAUSE_FIX[c.root_cause] || { fix: "Manager review", owner: "Regional ops", metric: "Escalation count" };
           const decision = ROOT_CAUSE_DECISION[c.root_cause] || "Assign owner + prevention plan";
           const accent = c.risk_level === "High" ? AUR.bad : c.risk_level === "Medium" ? AUR.warn : AUR.accent;
+          const pattern = data.patterns.find((p: any) => p.root_cause === c.root_cause && p.work_type === c.work_type);
           return (
             <Panel key={c.cluster_id} AUR={AUR} style={{ overflow: "hidden", position: "relative" }}>
               <div style={{ position: "absolute", top: 0, right: 0, width: 130, height: 130, background: `radial-gradient(circle at top right, ${accent}22, transparent 62%)`, pointerEvents: "none" }} />
@@ -54,7 +57,7 @@ function Clusters() {
                   <AurStatusPill AUR={AUR} status={c.recurrence_status} />
                 </div>
                 <div style={{ fontFamily: aurSerif, fontSize: 24, color: AUR.text, letterSpacing: -0.4, marginBottom: 8, lineHeight: 1.15 }}>
-                  {c.cluster_name}
+                  {ROOT_CAUSE_LABELS[c.root_cause]} in {WORK_TYPE_LABELS[c.work_type]}{c.work_types.length > 1 && <span style={{ color: AUR.textFaint, whiteSpace: "nowrap" }}> + {c.work_types.length - 1} more</span>}
                 </div>
                 <div style={{ color: AUR.textDim, fontSize: 13, lineHeight: 1.55, marginBottom: 14 }}>
                   <strong style={{ color: AUR.text }}>{c.incident_count} related incidents</strong> · {c.open_count} open · {c.sev1_count} sev1 + {c.sev2_count} sev2 · spans {c.team_count} teams across {c.segment_count} segments.
@@ -71,7 +74,7 @@ function Clusters() {
                   <div style={{ fontFamily: aurMono, fontSize: 10, color: AUR.accent, letterSpacing: 0.6, textTransform: "uppercase", marginBottom: 5 }}>Decision needed this week</div>
                   <div style={{ fontSize: 13, color: AUR.text, lineHeight: 1.45 }}>{decision}</div>
                 </div>
-                <Link to="/patterns" search={((prev: any) => ({ ...prev, workType: c.work_type })) as any} style={{ color: AUR.accent, fontFamily: aurMono, fontSize: 12, letterSpacing: 0.5, textTransform: "uppercase", textDecoration: "none" }}>Open related patterns →</Link>
+                <Link to="/patterns" search={((prev: any) => ({ ...prev, patternId: pattern?.pattern_id })) as any} style={{ color: AUR.accent, fontFamily: aurMono, fontSize: 12, letterSpacing: 0.5, textTransform: "uppercase", textDecoration: "none" }}>Open related pattern →</Link>
               </div>
             </Panel>
           );

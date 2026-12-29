@@ -53,6 +53,13 @@ PIPELINE_VERSION = "1.0.0"
 OPEN_STATUSES = {"open", "in_progress"}
 TREND_WEEKS = 7
 
+# How alike two escalation summaries must be to count as the same theme. Clusters
+# link transitively, so a low cut-off lets the stock phrase "escalation linked to"
+# chain unrelated incidents: the engine's 0.35 default put 58% of `current` and 80%
+# of `crisis` into one cluster. From 0.62 up, no cluster mixes root causes in any
+# committed snapshot; by 0.70, themes that span work types have begun to split.
+CLUSTER_SIMILARITY = 0.65
+
 
 def _week_start(dates: pd.Series) -> pd.Series:
     return pd.to_datetime(dates).dt.to_period("W").dt.start_time
@@ -193,14 +200,18 @@ def build_clusters(escalation_events: pd.DataFrame) -> list[dict]:
 
     TF-IDF + cosine components over escalation summaries; isolated escalations
     are excluded by the summarizer, so only real clusters and watchlist pairs
-    are emitted.
+    are emitted. The summarizer lower-cases ids and truncates long lists, so the
+    member lists come from the original rows, as in build_patterns.
     """
     if escalation_events.empty:
         return []
-    clustered = cluster_escalations(escalation_events)
+    clustered = cluster_escalations(escalation_events, similarity_threshold=CLUSTER_SIMILARITY)
     summary = summarize_semantic_clusters(clustered)
+    cluster_of = clustered.set_index("escalation_id")["semantic_cluster_id"]
+    members = escalation_events.groupby(escalation_events["escalation_id"].map(cluster_of))
     rows = []
     for _, c in summary.iterrows():
+        group = members.get_group(c["semantic_cluster_id"])
         rows.append(
             {
                 "cluster_id": str(c["semantic_cluster_id"]),
@@ -215,9 +226,9 @@ def build_clusters(escalation_events: pd.DataFrame) -> list[dict]:
                 "resolved_count": int(c["resolved_count"]),
                 "team_count": int(c["affected_team_count"]),
                 "segment_count": int(c["affected_customer_segment_count"]),
-                "teams": str(c["affected_teams"]),
-                "segments": str(c["affected_customer_segments"]),
-                "work_types": str(c["affected_work_types"]),
+                "teams": sorted(group["team_id"].dropna().unique().tolist()),
+                "segments": sorted(group["customer_segment"].dropna().unique().tolist()),
+                "work_types": sorted(group["work_type"].dropna().unique().tolist()),
                 "severity_mix": str(c["severity_mix"]),
                 "avg_days_to_resolve": _numf(c["avg_days_to_resolve"]),
                 "first_seen": str(c["first_seen_date"]),
@@ -230,9 +241,10 @@ def build_clusters(escalation_events: pd.DataFrame) -> list[dict]:
                 "recurrence_status": str(c["recurrence_status"]),
                 "risk_score": float(c["risk_score"]),
                 "risk_level": _risk_level_short(c["risk_level"]),
-                "sample_summaries": [
-                    s.strip() for s in str(c["sample_summaries"]).split(" | ") if s.strip()
-                ],
+                "sample_summaries": (
+                    group.sort_values("date", ascending=False)["escalation_summary"]
+                    .dropna().astype(str).drop_duplicates().head(3).tolist()
+                ),
             }
         )
     return rows
