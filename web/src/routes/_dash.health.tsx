@@ -21,7 +21,7 @@ function Health() {
   const { data, AUR } = useDash();
   const { workType: wt, teamId: tm } = Route.useSearch() as any;
   if (!data) return <Loading AUR={AUR} />;
-  if (tm && wt) return <TeamLevel data={data} wt={wt} tm={tm} AUR={AUR} />;
+  if (tm) return <TeamLevel data={data} wt={wt} tm={tm} AUR={AUR} />;
   if (wt) return <WorkTypeLevel data={data} wt={wt} AUR={AUR} />;
   return <Board data={data} AUR={AUR} />;
 }

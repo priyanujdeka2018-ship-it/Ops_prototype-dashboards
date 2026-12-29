@@ -81,7 +81,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             return (
               <Link
                 key={n.to} to={n.to as any}
-                search={((prev: any) => ({ s: prev.s, t: prev.t, d: prev.d })) as any}
+                search={((prev: any) => ({ s: prev.s, t: prev.t, d: prev.d, v: prev.v })) as any}
                 style={{
                   textDecoration: "none", padding: "9px 10px", borderRadius: 10,
                   background: active ? AUR.accentSoft : "transparent",

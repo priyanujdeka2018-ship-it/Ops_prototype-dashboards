@@ -94,7 +94,7 @@ function Home() {
       >
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: densityPreset.gap }}>
           {gateways.map((g) => (
-            <Link key={g.to} to={g.to as any} search={((prev:any) => ({ s: prev.s, t: prev.t, d: prev.d })) as any} style={{ textDecoration: "none" }}>
+            <Link key={g.to} to={g.to as any} search={((prev:any) => ({ s: prev.s, t: prev.t, d: prev.d, v: prev.v })) as any} style={{ textDecoration: "none" }}>
               <Panel AUR={AUR} hoverable style={{ display: "flex", flexDirection: "column", gap: 12, minHeight: 188 }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
                   <span style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase" }}>{g.eyebrow}</span>
