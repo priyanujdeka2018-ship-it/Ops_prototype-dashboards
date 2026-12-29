@@ -36,7 +36,7 @@ function Home() {
   const gateways = [
     { to: "/health",    eyebrow: "Module A",   title: "Regional Health",   stat: String(breachWts.length), statLabel: breachWts.length === 1 ? "work type breaching" : "work types breaching", status: breachWts.length ? "bad" : "good", body: "SLA, CSAT, quality and escalation pressure across every work type and team." },
     { to: "/patterns",  eyebrow: "Module B",   title: "Escalation Patterns", stat: String(d.patterns.filter((p:any) => p.risk_level === "High").length), statLabel: "high-risk patterns", status: d.patterns.filter((p:any) => p.risk_level === "High").length ? "bad" : "warn", body: "Which breakdowns recur — scored, ranked, and turned into fixes." },
-    { to: "/clusters",  eyebrow: "Module B v2", title: "Semantic Clusters", stat: String(d.patterns.filter((p:any) => p.recurrence_status === "Accelerating" || p.recurrence_status === "Recurring").length), statLabel: "live themes", status: "warn", body: "Repeat themes detected even when teams describe the same breakdown differently." },
+    { to: "/clusters",  eyebrow: "Module B v2", title: "Semantic Clusters", stat: String((d.clusters ?? []).filter((c:any) => c.recurrence_status === "Accelerating" || c.recurrence_status === "Recurring").length), statLabel: "live themes", status: "warn", body: "Repeat themes detected even when teams describe the same breakdown differently." },
     { to: "/workforce", eyebrow: "Module C",   title: "Workforce Quality", stat: String(wf.region.highRiskTeams), statLabel: "teams at quality risk", status: wf.region.highRiskTeams > 2 ? "bad" : wf.region.highRiskTeams ? "warn" : "good", body: "Where quality is drifting, and who needs coaching, calibration or support." },
     { to: "/capacity",  eyebrow: "Module D",   title: "Capacity & SLA",    stat: String(cap.region.atRisk), statLabel: "work types at SLA risk", status: cap.region.atRisk > 2 ? "bad" : cap.region.atRisk ? "warn" : "good", body: "Next-week SLA forecast, staffing gaps, and where to rebalance." },
   ];
@@ -94,7 +94,7 @@ function Home() {
       >
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: densityPreset.gap }}>
           {gateways.map((g) => (
-            <Link key={g.to} to={g.to as any} search={((prev:any) => ({ s: prev.s, t: prev.t, d: prev.d })) as any} style={{ textDecoration: "none" }}>
+            <Link key={g.to} to={g.to as any} search={((prev:any) => ({ s: prev.s, t: prev.t, d: prev.d, v: prev.v })) as any} style={{ textDecoration: "none" }}>
               <Panel AUR={AUR} hoverable style={{ display: "flex", flexDirection: "column", gap: 12, minHeight: 188 }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
                   <span style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase" }}>{g.eyebrow}</span>

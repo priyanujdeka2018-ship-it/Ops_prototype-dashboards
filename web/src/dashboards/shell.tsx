@@ -19,6 +19,7 @@ const NAV = [
   { to: "/clusters",  badge: "B2", label: "Clusters",   desc: "Semantic" },
   { to: "/workforce", badge: "C",  label: "Workforce",  desc: "Quality risk" },
   { to: "/capacity",  badge: "D",  label: "Capacity",   desc: "SLA forecast" },
+  { to: "/workbench", badge: "WB", label: "Workbench",  desc: "Audit tables" },
   { to: "/about",     badge: "··", label: "About",      desc: "Audience + production" },
 ] as const;
 
@@ -81,7 +82,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             return (
               <Link
                 key={n.to} to={n.to as any}
-                search={((prev: any) => ({ s: prev.s, t: prev.t, d: prev.d })) as any}
+                search={((prev: any) => ({ s: prev.s, t: prev.t, d: prev.d, v: prev.v })) as any}
                 style={{
                   textDecoration: "none", padding: "9px 10px", borderRadius: 10,
                   background: active ? AUR.accentSoft : "transparent",

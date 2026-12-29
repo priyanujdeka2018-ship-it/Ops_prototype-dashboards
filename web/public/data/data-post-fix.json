@@ -363,6 +363,994 @@
    ]
   }
  ],
+ "clusters": [
+  {
+   "cluster_id": "SC_001",
+   "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "policy_ambiguity",
+   "incident_count": 11,
+   "sev1_count": 3,
+   "sev2_count": 4,
+   "open_count": 0,
+   "resolved_count": 11,
+   "team_count": 3,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev1: 3, sev2: 4, sev3: 4",
+   "avg_days_to_resolve": 5.9,
+   "first_seen": "2026-05-11",
+   "latest_seen": "2026-06-16",
+   "last_14d": 5,
+   "prior_14d": 4,
+   "last_30d": 9,
+   "last_60d": 11,
+   "days_since_latest": 5,
+   "recurrence_status": "Accelerating",
+   "risk_score": 62.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "RLHF raters disagree on refusal policy for borderline prompts; guidance unclear."
+   ]
+  },
+  {
+   "cluster_id": "SC_002",
+   "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "policy_ambiguity",
+   "incident_count": 8,
+   "sev1_count": 2,
+   "sev2_count": 2,
+   "open_count": 7,
+   "resolved_count": 1,
+   "team_count": 3,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev1: 2, sev2: 2, sev3: 3, sev4: 1",
+   "avg_days_to_resolve": 5.0,
+   "first_seen": "2026-05-13",
+   "latest_seen": "2026-06-16",
+   "last_14d": 4,
+   "prior_14d": 2,
+   "last_30d": 6,
+   "last_60d": 8,
+   "days_since_latest": 5,
+   "recurrence_status": "Accelerating",
+   "risk_score": 61.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Policy ambiguity in the RLHF evaluation rubric causing repeated rating disputes."
+   ]
+  },
+  {
+   "cluster_id": "SC_010",
+   "cluster_name": "Quality defect recurrence \u2014 Code Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "code_review",
+   "root_cause": "quality_defect",
+   "incident_count": 6,
+   "sev1_count": 3,
+   "sev2_count": 1,
+   "open_count": 5,
+   "resolved_count": 1,
+   "team_count": 3,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
+   "severity_mix": "sev1: 3, sev2: 1, sev3: 2",
+   "avg_days_to_resolve": 2.0,
+   "first_seen": "2026-05-07",
+   "latest_seen": "2026-06-20",
+   "last_14d": 4,
+   "prior_14d": 1,
+   "last_30d": 5,
+   "last_60d": 6,
+   "days_since_latest": 1,
+   "recurrence_status": "Accelerating",
+   "risk_score": 55.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Customer rejected code review deliverable after missed defects in error handling."
+   ]
+  },
+  {
+   "cluster_id": "SC_003",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "audio_evaluation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 7,
+   "sev1_count": 2,
+   "sev2_count": 4,
+   "open_count": 1,
+   "resolved_count": 6,
+   "team_count": 3,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
+   "severity_mix": "sev1: 2, sev2: 4, sev3: 1",
+   "avg_days_to_resolve": 4.3,
+   "first_seen": "2026-05-06",
+   "latest_seen": "2026-06-20",
+   "last_14d": 5,
+   "prior_14d": 1,
+   "last_30d": 6,
+   "last_60d": 7,
+   "days_since_latest": 1,
+   "recurrence_status": "Accelerating",
+   "risk_score": 53.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Audio evaluation backlog growing; not enough specialist reviewers on shift."
+   ]
+  },
+  {
+   "cluster_id": "SC_008",
+   "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "expert_review",
+   "root_cause": "customer_requirement_change",
+   "incident_count": 6,
+   "sev1_count": 3,
+   "sev2_count": 1,
+   "open_count": 4,
+   "resolved_count": 2,
+   "team_count": 2,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
+   "severity_mix": "sev1: 3, sev2: 1, sev3: 1, sev4: 1",
+   "avg_days_to_resolve": 3.5,
+   "first_seen": "2026-05-02",
+   "latest_seen": "2026-06-19",
+   "last_14d": 4,
+   "prior_14d": 0,
+   "last_30d": 4,
+   "last_60d": 6,
+   "days_since_latest": 2,
+   "recurrence_status": "Accelerating",
+   "risk_score": 50.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Another customer requirement change hit expert review; instructions not propagated."
+   ]
+  },
+  {
+   "cluster_id": "SC_007",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "audio_evaluation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 6,
+   "sev1_count": 2,
+   "sev2_count": 2,
+   "open_count": 3,
+   "resolved_count": 3,
+   "team_count": 3,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
+   "severity_mix": "sev1: 2, sev2: 2, sev4: 2",
+   "avg_days_to_resolve": 7.3,
+   "first_seen": "2026-04-30",
+   "latest_seen": "2026-06-15",
+   "last_14d": 2,
+   "prior_14d": 2,
+   "last_30d": 4,
+   "last_60d": 6,
+   "days_since_latest": 6,
+   "recurrence_status": "Recurring",
+   "risk_score": 49.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Specialist shortage for audio evaluation; aged backlog climbing week over week."
+   ]
+  },
+  {
+   "cluster_id": "SC_012",
+   "cluster_name": "Quality defect recurrence \u2014 Code Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "code_review",
+   "root_cause": "quality_defect",
+   "incident_count": 6,
+   "sev1_count": 0,
+   "sev2_count": 4,
+   "open_count": 4,
+   "resolved_count": 2,
+   "team_count": 3,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market"
+   ],
+   "work_types": [
+    "code_review"
+   ],
+   "severity_mix": "sev2: 4, sev3: 2",
+   "avg_days_to_resolve": 3.0,
+   "first_seen": "2026-05-19",
+   "latest_seen": "2026-06-21",
+   "last_14d": 3,
+   "prior_14d": 1,
+   "last_30d": 5,
+   "last_60d": 6,
+   "days_since_latest": 0,
+   "recurrence_status": "Accelerating",
+   "risk_score": 44.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Defect leakage in the code review queue rising; rework loops repeating weekly."
+   ]
+  },
+  {
+   "cluster_id": "SC_006",
+   "cluster_name": "Quality defect recurrence \u2014 Code Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "code_review",
+   "root_cause": "quality_defect",
+   "incident_count": 6,
+   "sev1_count": 2,
+   "sev2_count": 1,
+   "open_count": 2,
+   "resolved_count": 4,
+   "team_count": 3,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "startup"
+   ],
+   "work_types": [
+    "code_review"
+   ],
+   "severity_mix": "sev1: 2, sev2: 1, sev3: 2, sev4: 1",
+   "avg_days_to_resolve": 6.8,
+   "first_seen": "2026-04-27",
+   "latest_seen": "2026-06-10",
+   "last_14d": 1,
+   "prior_14d": 3,
+   "last_30d": 4,
+   "last_60d": 6,
+   "days_since_latest": 11,
+   "recurrence_status": "Recurring",
+   "risk_score": 41.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Repeated quality defects found post-delivery in code review samples."
+   ]
+  },
+  {
+   "cluster_id": "SC_011",
+   "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "expert_review",
+   "root_cause": "customer_requirement_change",
+   "incident_count": 6,
+   "sev1_count": 1,
+   "sev2_count": 4,
+   "open_count": 0,
+   "resolved_count": 6,
+   "team_count": 2,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
+   "severity_mix": "sev1: 1, sev2: 4, sev4: 1",
+   "avg_days_to_resolve": 5.0,
+   "first_seen": "2026-05-08",
+   "latest_seen": "2026-06-21",
+   "last_14d": 3,
+   "prior_14d": 2,
+   "last_30d": 5,
+   "last_60d": 6,
+   "days_since_latest": 0,
+   "recurrence_status": "Accelerating",
+   "risk_score": 41.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Expert reviewers working from stale requirements after a customer spec update."
+   ]
+  },
+  {
+   "cluster_id": "SC_005",
+   "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "reviewer_misalignment",
+   "incident_count": 7,
+   "sev1_count": 2,
+   "sev2_count": 1,
+   "open_count": 1,
+   "resolved_count": 6,
+   "team_count": 2,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev1: 2, sev2: 1, sev3: 4",
+   "avg_days_to_resolve": 3.7,
+   "first_seen": "2026-05-17",
+   "latest_seen": "2026-06-12",
+   "last_14d": 2,
+   "prior_14d": 3,
+   "last_30d": 6,
+   "last_60d": 7,
+   "days_since_latest": 9,
+   "recurrence_status": "Recurring",
+   "risk_score": 40.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "RLHF reviewer agreement dropping; calibration drift between rater cohorts."
+   ]
+  },
+  {
+   "cluster_id": "SC_014",
+   "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "reviewer_misalignment",
+   "incident_count": 5,
+   "sev1_count": 1,
+   "sev2_count": 2,
+   "open_count": 3,
+   "resolved_count": 2,
+   "team_count": 2,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev1: 1, sev2: 2, sev3: 2",
+   "avg_days_to_resolve": 1.5,
+   "first_seen": "2026-05-05",
+   "latest_seen": "2026-06-20",
+   "last_14d": 3,
+   "prior_14d": 1,
+   "last_30d": 4,
+   "last_60d": 5,
+   "days_since_latest": 1,
+   "recurrence_status": "Accelerating",
+   "risk_score": 38.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Reviewer misalignment in RLHF evaluations; overrides spiking on the same task family."
+   ]
+  },
+  {
+   "cluster_id": "SC_017",
+   "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "reviewer_misalignment",
+   "incident_count": 4,
+   "sev1_count": 1,
+   "sev2_count": 2,
+   "open_count": 2,
+   "resolved_count": 2,
+   "team_count": 3,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev1: 1, sev2: 2, sev4: 1",
+   "avg_days_to_resolve": 7.0,
+   "first_seen": "2026-05-13",
+   "latest_seen": "2026-06-17",
+   "last_14d": 2,
+   "prior_14d": 1,
+   "last_30d": 3,
+   "last_60d": 4,
+   "days_since_latest": 4,
+   "recurrence_status": "Accelerating",
+   "risk_score": 38.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Misaligned RLHF reviewers producing conflicting labels for identical prompt types."
+   ]
+  },
+  {
+   "cluster_id": "SC_021",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "audio_evaluation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 4,
+   "sev1_count": 2,
+   "sev2_count": 2,
+   "open_count": 1,
+   "resolved_count": 3,
+   "team_count": 2,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
+   "severity_mix": "sev1: 2, sev2: 2",
+   "avg_days_to_resolve": 3.0,
+   "first_seen": "2026-05-30",
+   "latest_seen": "2026-06-13",
+   "last_14d": 1,
+   "prior_14d": 3,
+   "last_30d": 4,
+   "last_60d": 4,
+   "days_since_latest": 8,
+   "recurrence_status": "Recurring",
+   "risk_score": 37.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Audio eval staffing gap repeating during weekend coverage; queue aging past 72 hours."
+   ]
+  },
+  {
+   "cluster_id": "SC_015",
+   "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "policy_ambiguity",
+   "incident_count": 4,
+   "sev1_count": 2,
+   "sev2_count": 1,
+   "open_count": 2,
+   "resolved_count": 2,
+   "team_count": 3,
+   "segment_count": 1,
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "mid_market"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev1: 2, sev2: 1, sev4: 1",
+   "avg_days_to_resolve": 4.0,
+   "first_seen": "2026-04-29",
+   "latest_seen": "2026-06-14",
+   "last_14d": 2,
+   "prior_14d": 1,
+   "last_30d": 3,
+   "last_60d": 4,
+   "days_since_latest": 7,
+   "recurrence_status": "Accelerating",
+   "risk_score": 37.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Customer flagged inconsistent RLHF ratings traced to ambiguous policy wording."
+   ]
+  },
+  {
+   "cluster_id": "SC_018",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "audio_evaluation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 4,
+   "sev1_count": 1,
+   "sev2_count": 2,
+   "open_count": 2,
+   "resolved_count": 2,
+   "team_count": 3,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_AUDIO_01",
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
+   "severity_mix": "sev1: 1, sev2: 2, sev4: 1",
+   "avg_days_to_resolve": 8.0,
+   "first_seen": "2026-05-13",
+   "latest_seen": "2026-06-18",
+   "last_14d": 1,
+   "prior_14d": 0,
+   "last_30d": 3,
+   "last_60d": 4,
+   "days_since_latest": 3,
+   "recurrence_status": "Recurring",
+   "risk_score": 37.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Capacity shortfall in the audio evaluation queue; SLA buffer exhausted."
+   ]
+  },
+  {
+   "cluster_id": "SC_009",
+   "cluster_name": "Quality defect recurrence \u2014 Code Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "code_review",
+   "root_cause": "quality_defect",
+   "incident_count": 6,
+   "sev1_count": 0,
+   "sev2_count": 3,
+   "open_count": 1,
+   "resolved_count": 5,
+   "team_count": 3,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_02",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market"
+   ],
+   "work_types": [
+    "code_review"
+   ],
+   "severity_mix": "sev2: 3, sev3: 2, sev4: 1",
+   "avg_days_to_resolve": 3.2,
+   "first_seen": "2026-05-05",
+   "latest_seen": "2026-06-20",
+   "last_14d": 2,
+   "prior_14d": 2,
+   "last_30d": 4,
+   "last_60d": 6,
+   "days_since_latest": 1,
+   "recurrence_status": "Recurring",
+   "risk_score": 34.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Recurring quality defects in code review batch; gold tasks failing on edge cases."
+   ]
+  },
+  {
+   "cluster_id": "SC_019",
+   "cluster_name": "Quality defect recurrence \u2014 Code Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "code_review",
+   "root_cause": "quality_defect",
+   "incident_count": 4,
+   "sev1_count": 1,
+   "sev2_count": 2,
+   "open_count": 2,
+   "resolved_count": 2,
+   "team_count": 2,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_CODE_01",
+    "TEAM_APAC_CODE_03"
+   ],
+   "segments": [
+    "enterprise",
+    "strategic"
+   ],
+   "work_types": [
+    "code_review"
+   ],
+   "severity_mix": "sev1: 1, sev2: 2, sev3: 1",
+   "avg_days_to_resolve": 2.0,
+   "first_seen": "2026-05-17",
+   "latest_seen": "2026-06-12",
+   "last_14d": 1,
+   "prior_14d": 2,
+   "last_30d": 3,
+   "last_60d": 4,
+   "days_since_latest": 9,
+   "recurrence_status": "Recurring",
+   "risk_score": 33.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Code review quality defect cluster: reviewers missing security-sensitive bugs."
+   ]
+  },
+  {
+   "cluster_id": "SC_004",
+   "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "expert_review",
+   "root_cause": "customer_requirement_change",
+   "incident_count": 7,
+   "sev1_count": 0,
+   "sev2_count": 3,
+   "open_count": 0,
+   "resolved_count": 7,
+   "team_count": 2,
+   "segment_count": 4,
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
+   "severity_mix": "sev2: 3, sev3: 2, sev4: 2",
+   "avg_days_to_resolve": 5.9,
+   "first_seen": "2026-05-08",
+   "latest_seen": "2026-06-16",
+   "last_14d": 1,
+   "prior_14d": 3,
+   "last_30d": 4,
+   "last_60d": 7,
+   "days_since_latest": 5,
+   "recurrence_status": "Resolved",
+   "risk_score": 32.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Requirement churn from the customer forcing repeated expert review rework."
+   ]
+  },
+  {
+   "cluster_id": "SC_013",
+   "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "policy_ambiguity",
+   "incident_count": 5,
+   "sev1_count": 0,
+   "sev2_count": 3,
+   "open_count": 0,
+   "resolved_count": 5,
+   "team_count": 3,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_02",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev2: 3, sev3: 2",
+   "avg_days_to_resolve": 5.4,
+   "first_seen": "2026-05-01",
+   "latest_seen": "2026-06-17",
+   "last_14d": 2,
+   "prior_14d": 1,
+   "last_30d": 3,
+   "last_60d": 5,
+   "days_since_latest": 4,
+   "recurrence_status": "Accelerating",
+   "risk_score": 31.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Preference ranking blocked because policy guidance for sensitive prompts is ambiguous."
+   ]
+  },
+  {
+   "cluster_id": "SC_016",
+   "cluster_name": "Policy / SOP ambiguity recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "policy_ambiguity",
+   "incident_count": 4,
+   "sev1_count": 0,
+   "sev2_count": 2,
+   "open_count": 2,
+   "resolved_count": 2,
+   "team_count": 2,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_RLHF_01",
+    "TEAM_APAC_RLHF_03"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev2: 2, sev3: 2",
+   "avg_days_to_resolve": 5.5,
+   "first_seen": "2026-05-05",
+   "latest_seen": "2026-06-15",
+   "last_14d": 1,
+   "prior_14d": 1,
+   "last_30d": 2,
+   "last_60d": 4,
+   "days_since_latest": 6,
+   "recurrence_status": "Recurring",
+   "risk_score": 31.0,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Raters keep escalating borderline prompt policy questions; no canonical examples published."
+   ]
+  },
+  {
+   "cluster_id": "SC_023",
+   "cluster_name": "Capacity shortfall recurrence \u2014 Audio Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "audio_evaluation",
+   "root_cause": "capacity_shortfall",
+   "incident_count": 3,
+   "sev1_count": 0,
+   "sev2_count": 3,
+   "open_count": 1,
+   "resolved_count": 2,
+   "team_count": 2,
+   "segment_count": 2,
+   "teams": [
+    "TEAM_APAC_AUDIO_02",
+    "TEAM_APAC_AUDIO_03"
+   ],
+   "segments": [
+    "mid_market",
+    "startup"
+   ],
+   "work_types": [
+    "audio_evaluation"
+   ],
+   "severity_mix": "sev2: 3",
+   "avg_days_to_resolve": 4.0,
+   "first_seen": "2026-06-01",
+   "latest_seen": "2026-06-17",
+   "last_14d": 2,
+   "prior_14d": 1,
+   "last_30d": 3,
+   "last_60d": 3,
+   "days_since_latest": 4,
+   "recurrence_status": "Accelerating",
+   "risk_score": 29.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Audio evaluation throughput below inflow again due to capacity shortfall."
+   ]
+  },
+  {
+   "cluster_id": "SC_022",
+   "cluster_name": "Reviewer calibration drift recurrence \u2014 Rlhf Evaluation",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "rlhf_evaluation",
+   "root_cause": "reviewer_misalignment",
+   "incident_count": 3,
+   "sev1_count": 1,
+   "sev2_count": 1,
+   "open_count": 1,
+   "resolved_count": 2,
+   "team_count": 1,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_RLHF_02"
+   ],
+   "segments": [
+    "enterprise",
+    "startup",
+    "strategic"
+   ],
+   "work_types": [
+    "rlhf_evaluation"
+   ],
+   "severity_mix": "sev1: 1, sev2: 1, sev4: 1",
+   "avg_days_to_resolve": 2.0,
+   "first_seen": "2026-05-02",
+   "latest_seen": "2026-06-13",
+   "last_14d": 1,
+   "prior_14d": 1,
+   "last_30d": 2,
+   "last_60d": 3,
+   "days_since_latest": 8,
+   "recurrence_status": "Recurring",
+   "risk_score": 26.5,
+   "risk_level": "High",
+   "sample_summaries": [
+    "Two RLHF reviewer pods scoring the same prompts differently; calibration overdue."
+   ]
+  },
+  {
+   "cluster_id": "SC_020",
+   "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
+   "cluster_kind": "semantic_cluster",
+   "work_type": "expert_review",
+   "root_cause": "customer_requirement_change",
+   "incident_count": 4,
+   "sev1_count": 0,
+   "sev2_count": 2,
+   "open_count": 0,
+   "resolved_count": 4,
+   "team_count": 2,
+   "segment_count": 3,
+   "teams": [
+    "TEAM_APAC_EXPERT_01",
+    "TEAM_APAC_EXPERT_02"
+   ],
+   "segments": [
+    "enterprise",
+    "mid_market",
+    "startup"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
+   "severity_mix": "sev2: 2, sev3: 2",
+   "avg_days_to_resolve": 4.8,
+   "first_seen": "2026-05-24",
+   "latest_seen": "2026-06-20",
+   "last_14d": 2,
+   "prior_14d": 2,
+   "last_30d": 4,
+   "last_60d": 4,
+   "days_since_latest": 1,
+   "recurrence_status": "Resolved",
+   "risk_score": 22.0,
+   "risk_level": "Medium",
+   "sample_summaries": [
+    "Expert review specs changed by customer mid-batch; rubric now out of date."
+   ]
+  },
+  {
+   "cluster_id": "WATCH_024",
+   "cluster_name": "Customer instruction propagation recurrence \u2014 Expert Review",
+   "cluster_kind": "watchlist_pair",
+   "work_type": "expert_review",
+   "root_cause": "customer_requirement_change",
+   "incident_count": 2,
+   "sev1_count": 0,
+   "sev2_count": 2,
+   "open_count": 0,
+   "resolved_count": 2,
+   "team_count": 1,
+   "segment_count": 1,
+   "teams": [
+    "TEAM_APAC_EXPERT_01"
+   ],
+   "segments": [
+    "strategic"
+   ],
+   "work_types": [
+    "expert_review"
+   ],
+   "severity_mix": "sev2: 2",
+   "avg_days_to_resolve": 5.5,
+   "first_seen": "2026-05-23",
+   "latest_seen": "2026-06-21",
+   "last_14d": 1,
+   "prior_14d": 0,
+   "last_30d": 2,
+   "last_60d": 2,
+   "days_since_latest": 0,
+   "recurrence_status": "Watchlist",
+   "risk_score": 14.0,
+   "risk_level": "Medium",
+   "sample_summaries": [
+    "Customer requirement change invalidated expert review guidance for the active queue."
+   ]
+  }
+ ],
  "teams": [
   {
    "team_id": "TEAM_APAC_IMAGE_01",
