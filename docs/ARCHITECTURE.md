@@ -19,9 +19,8 @@ data/*.csv ──▶ src/ scoring engine ──▶ web/public/data/data-{scenari
    turns raw rows into KPIs, risk scores, recurrence patterns, semantic
    clusters, and forecasts. These modules accept DataFrames and return scored
    results — no I/O, no framework coupling — and are guarded by the pytest
-   suite in `tests/`. Not on this path: `rules` (metric thresholds, tested) and
-   the three `*_briefing` generators (untested) lost their only callers when
-   the original UI was retired.
+   suite in `tests/`. Not on this path: `rules` (metric thresholds) is
+   tested but has had no other caller since the original UI was retired.
 3. **Emit** — `src/build_frontend_data.py` assembles one JSON payload per
    scenario into `web/public/data/`. `src/pipeline.py` orchestrates
    generate → score → emit and validates every payload against a required-keys
