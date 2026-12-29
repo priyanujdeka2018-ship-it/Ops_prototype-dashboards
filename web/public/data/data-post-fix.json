@@ -4573,7 +4573,7 @@
  },
  "capacity": {
   "region": {
-   "atRisk": 2,
+   "atRisk": 4,
    "agedShare": 93,
    "forecast": "SLA at risk",
    "backlog": 1272,
@@ -4629,12 +4629,12 @@
    },
    {
     "work_type": "audio_evaluation",
-    "forecast": "SLA likely stable",
+    "forecast": "SLA at risk",
     "riskLevel": "Medium",
     "complexity": 27,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
-    "decision": "Maintain current staffing.",
+    "decision": "Approve load rebalance / intake throttle for Audio evaluation?",
     "riskScore": 38.7,
     "drivers": [
      "Backlog pressure",
@@ -4651,12 +4651,12 @@
    },
    {
     "work_type": "rlhf_evaluation",
-    "forecast": "SLA likely stable",
+    "forecast": "SLA at risk",
     "riskLevel": "Medium",
     "complexity": 27,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
-    "decision": "Maintain current staffing.",
+    "decision": "Approve load rebalance / intake throttle for RLHF evaluation?",
     "riskScore": 37.1,
     "drivers": [
      "Backlog pressure",
@@ -4969,7 +4969,7 @@
   ]
  },
  "leadership": {
-  "headline": "Healthy scenario \u00b7 SLA 95.7% \u00b7 2 work types with SLA at risk \u00b7 1 team flagged for quality.",
+  "headline": "Healthy scenario \u00b7 SLA 95.7% \u00b7 4 work types with SLA at risk \u00b7 1 team flagged for quality.",
   "alerts": [
    {
     "kind": "pattern",

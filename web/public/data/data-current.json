@@ -9946,7 +9946,7 @@
  },
  "capacity": {
   "region": {
-   "atRisk": 4,
+   "atRisk": 5,
    "agedShare": 93,
    "forecast": "SLA at risk",
    "backlog": 1272,
@@ -10006,12 +10006,12 @@
    },
    {
     "work_type": "audio_evaluation",
-    "forecast": "SLA likely stable",
+    "forecast": "SLA at risk",
     "riskLevel": "Medium",
     "complexity": 27,
     "action": "Run a backlog burn-down sprint with daily SLA recovery check",
     "headGap": 0,
-    "decision": "Maintain current staffing.",
+    "decision": "Approve load rebalance / intake throttle for Audio evaluation?",
     "riskScore": 46.4,
     "drivers": [
      "Backlog pressure",
@@ -10349,7 +10349,7 @@
   ]
  },
  "leadership": {
-  "headline": "Current scenario \u00b7 SLA 92.9% \u00b7 4 work types with SLA at risk \u00b7 6 teams flagged for quality.",
+  "headline": "Current scenario \u00b7 SLA 92.9% \u00b7 5 work types with SLA at risk \u00b7 6 teams flagged for quality.",
   "alerts": [
    {
     "kind": "pattern",
