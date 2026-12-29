@@ -19,6 +19,7 @@ const NAV = [
   { to: "/clusters",  badge: "B2", label: "Clusters",   desc: "Semantic" },
   { to: "/workforce", badge: "C",  label: "Workforce",  desc: "Quality risk" },
   { to: "/capacity",  badge: "D",  label: "Capacity",   desc: "SLA forecast" },
+  { to: "/workbench", badge: "WB", label: "Workbench",  desc: "Audit tables" },
   { to: "/about",     badge: "··", label: "About",      desc: "Audience + production" },
 ] as const;
 
@@ -32,6 +33,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const updateSearch = (patch: Partial<{ s: ScenarioId; t: ThemeId; d: DensityId; v: string }>) => {
     navigate({ to: pathname as any, search: ((prev: any) => ({ ...prev, ...patch })) as any });
   };
+
+  // A vintage overrides the scenario, so badges describe the data on screen.
+  const shownScenario = (vintage && data?.scenario) || scenario;
+  const scenarioTone = shownScenario === "healthy" ? AUR.good : shownScenario === "crisis" ? AUR.bad : AUR.warn;
+  const sourceTone = vintage ? AUR.warn : AUR.good;
+  const sourceLabel = vintage === "pre-fix" ? "Pre-fix" : vintage === "post-fix" ? "Post-fix" : "Live";
 
   const padX = densityPreset.padX;
   const padY = densityPreset.padY;
@@ -68,8 +75,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <div style={{ fontFamily: aurSerif, fontSize: 18, color: AUR.text, letterSpacing: -0.3 }}>{data ? data.region : "APAC"}</div>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-            <span style={{ width: 7, height: 7, borderRadius: "50%", background: scenario === "healthy" ? AUR.good : scenario === "crisis" ? AUR.bad : AUR.warn, boxShadow: `0 0 8px ${scenario === "healthy" ? AUR.good : scenario === "crisis" ? AUR.bad : AUR.warn}` }} />
-            <span style={{ fontFamily: aurMono, fontSize: 10, color: scenario === "healthy" ? AUR.good : scenario === "crisis" ? AUR.bad : AUR.warn, textTransform: "capitalize" }}>{scenario}</span>
+            <span style={{ width: 7, height: 7, borderRadius: "50%", background: scenarioTone, boxShadow: `0 0 8px ${scenarioTone}` }} />
+            <span style={{ fontFamily: aurMono, fontSize: 10, color: scenarioTone, textTransform: "capitalize" }}>{shownScenario}</span>
           </div>
         </div>
 
@@ -104,7 +111,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <SideControl label="Scenario" AUR={AUR}>
             <SegRow AUR={AUR}>
               {(["healthy","current","crisis"] as ScenarioId[]).map((s) => (
-                <SegBtn key={s} active={scenario === s} AUR={AUR} onClick={() => updateSearch({ s })}>{s[0].toUpperCase() + s.slice(1)}</SegBtn>
+                <SegBtn key={s} active={!vintage && scenario === s} AUR={AUR} onClick={() => updateSearch({ s, v: "live" })}>{s[0].toUpperCase() + s.slice(1)}</SegBtn>
               ))}
             </SegRow>
           </SideControl>
@@ -156,7 +163,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <div style={{ position: "relative", zIndex: 1, padding: `${padY}px ${padX}px ${padY + 24}px`, minWidth: 0 }}>
         <header style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 24, marginBottom: 24, flexWrap: "wrap" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
-            <AurChip AUR={AUR} color={AUR.good}><span style={{ width: 6, height: 6, borderRadius: "50%", background: AUR.good, boxShadow: `0 0 8px ${AUR.good}` }} />Live</AurChip>
+            <AurChip AUR={AUR} color={sourceTone}><span style={{ width: 6, height: 6, borderRadius: "50%", background: sourceTone, boxShadow: `0 0 8px ${sourceTone}` }} />{sourceLabel}</AurChip>
             {data && <AurChip AUR={AUR}>{data.region}</AurChip>}
             {data && <AurChip AUR={AUR}>Week of {data.weekStart} → {data.refDate}</AurChip>}
             {loading && <span style={{ fontFamily: aurMono, fontSize: 10, color: AUR.textFaint }}>loading scenario…</span>}
