@@ -1,272 +1,421 @@
-// Module D · Capacity & SLA Forecasting — 3-level progressive disclosure,
-// reading the Python-emitted data.capacity (no client derivation).
+// Capacity & SLA Forecast: 3-level progressive disclosure, reading the
+// Python-emitted data.capacity (no client derivation).
 // L1: region · L2 (?workType=X): work-type capacity · L3 (?teamId=Y): team load
-import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useDash } from "@/dashboards/app-context";
+import {
+  Chips,
+  Decision,
+  Defs,
+  Drivers,
+  Empty,
+  Forecast,
+  Loading,
+  Meter,
+  NextSteps,
+  PageHead,
+  Panel,
+  Reading,
+  RiskLevel,
+  Section,
+  Stats,
+  Table,
+  Target,
+  merge,
+  riskTone,
+  toneClass,
+} from "@/dashboards/atoms";
 // @ts-expect-error jsx
-import { Breadcrumb, ThreadNav, PillRow, Panel, AurRiskBadge, ForecastPill, DriverList, AurChip, aurMono, aurSerif } from "@/dashboards/atoms.jsx";
-// @ts-expect-error jsx
-import { WORK_TYPE_LABELS, classifyMetric, fmt } from "@/dashboards/data-utils.jsx";
-import { Loading } from "./_dash.index";
+import { WORK_TYPE_LABELS, TARGETS, classifyMetric, fmt } from "@/dashboards/data-utils.jsx";
 
 export const Route = createFileRoute("/_dash/capacity")({
-  head: () => ({ meta: [
-    { title: "Capacity & SLA Forecast · Scale Ops" },
-    { name: "description", content: "Module D: SLA forecast, backlog pressure and staffing gap per work type and team." },
-  ]}),
+  head: () => ({
+    meta: [
+      { title: "Capacity & SLA Forecast · Scale Ops" },
+      {
+        name: "description",
+        content: "SLA forecast, backlog pressure and staffing gap per work type and team.",
+      },
+    ],
+  }),
   component: Capacity,
 });
 
 function Capacity() {
-  const { data, AUR } = useDash();
+  const { data } = useDash();
   const { workType, teamId } = Route.useSearch() as any;
-  if (!data) return <Loading AUR={AUR} />;
+  if (!data) return <Loading />;
   const cap = data.capacity;
-  if (teamId) return <TeamLevel cap={cap} teamId={teamId} AUR={AUR} />;
-  if (workType) return <WorkTypeLevel data={data} cap={cap} workType={workType} AUR={AUR} />;
-  return <Overview cap={cap} AUR={AUR} />;
+  if (teamId) return <TeamLevel cap={cap} teamId={teamId} />;
+  if (workType) return <WorkTypeLevel data={data} cap={cap} workType={workType} />;
+  return <Overview cap={cap} />;
 }
 
-const statusColor = (AUR: any, s: string) => s === "good" ? AUR.good : s === "warn" ? AUR.warn : s === "bad" ? AUR.bad : AUR.text;
+const shortTeam = (id: string) => id.replace("TEAM_APAC_", "");
+const HOME = {
+  label: "Capacity",
+  to: "/capacity",
+  search: merge({ workType: undefined, teamId: undefined }),
+};
+const Sla = ({ v }: { v: number }) => (
+  <Reading tone={classifyMetric("sla", v)}>{fmt.pct(v)}</Reading>
+);
 
-// ─── L1 · Region forecast ───────────────────────────────────────────────────
-function Overview({ cap, AUR }: any) {
-  const { densityPreset } = useDash();
-  const stats = [
-    { label: "Open backlog", value: fmt.num(cap.region.backlog), sub: `${cap.region.agedShare}% aged >72h`, status: cap.region.agedShare > 50 ? "bad" : cap.region.agedShare > 20 ? "warn" : "good" },
-    { label: "At SLA risk", value: String(cap.region.atRisk), sub: "work types next week", status: cap.region.atRisk > 2 ? "bad" : cap.region.atRisk ? "warn" : "good" },
-    { label: "Head gap", value: cap.region.totalHeadGap > 0 ? `+${cap.region.totalHeadGap}` : "0", sub: "trained heads short", status: cap.region.totalHeadGap > 12 ? "bad" : cap.region.totalHeadGap ? "warn" : "good" },
-    { label: "Region SLA", value: fmt.pct(cap.region.avgSla), sub: "target ≥ 95%", status: classifyMetric("sla", cap.region.avgSla) },
-  ];
+/** Bars run to 140% so overload stays visible; the tick is the safe limit. */
+const Utilization = ({ v }: { v: number }) => {
+  const tone = classifyMetric("utilization", v);
+  return (
+    <span
+      style={{
+        display: "grid",
+        gridTemplateColumns: "minmax(0, 1fr) 44px",
+        gap: 12,
+        alignItems: "center",
+      }}
+    >
+      <Meter value={v} max={140} target={TARGETS.utilization} tone={tone} />
+      <span className={toneClass(tone)}>{v}%</span>
+    </span>
+  );
+};
+const utilizationCol = {
+  label: (
+    <span style={{ display: "flex", flexWrap: "wrap", gap: "0 12px" }}>
+      Utilization<Target>{TARGETS.utilization}% limit</Target>
+    </span>
+  ),
+  w: "minmax(0, 1.3fr)",
+  low: true,
+};
 
+// ─── L1 · Region ────────────────────────────────────────────────────────────
+function Overview({ cap }: any) {
+  const r = cap.region,
+    total = cap.byWorkType.length;
   return (
     <>
-      <Breadcrumb AUR={AUR} items={[{ label: "Module D · Capacity & SLA" }]} />
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 24, flexWrap: "wrap" }}>
-        <div>
-          <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 10 }}>Module D · Capacity & SLA</div>
-          <h1 style={{ fontFamily: aurSerif, fontSize: 36, fontWeight: 400, letterSpacing: -1, margin: 0, lineHeight: 1.1, color: AUR.text }}>Will the region hold SLA next week?</h1>
-          <p style={{ color: AUR.textDim, fontSize: 14, marginTop: 12, maxWidth: 720, lineHeight: 1.6 }}>
-            Backlog, inflow, throughput, complexity and contributor availability become an early-warning view — so managers can rebalance, cross-train or add coverage before customer impact lands.
-          </p>
-        </div>
-        <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-          <AurChip AUR={AUR} color={AUR.good}><span style={{ width: 6, height: 6, borderRadius: "50%", background: AUR.good }} />Stable</AurChip>
-          <AurChip AUR={AUR} color={AUR.warn}><span style={{ width: 6, height: 6, borderRadius: "50%", background: AUR.warn }} />Watchlist</AurChip>
-          <AurChip AUR={AUR} color={AUR.bad}><span style={{ width: 6, height: 6, borderRadius: "50%", background: AUR.bad }} />At risk</AurChip>
-        </div>
-      </div>
-
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 12, marginTop: 22 }}>
-        {stats.map((s, i) => <SummaryTile key={i} AUR={AUR} {...s} />)}
-      </div>
-
-      <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, letterSpacing: 0.6, textTransform: "uppercase", marginTop: densityPreset.sectionGap, marginBottom: 16 }}>Capacity & SLA forecast by work type</div>
-      <Panel AUR={AUR} pad={0} style={{ overflow: "hidden" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "1.6fr 1.2fr 0.8fr 1fr 0.7fr 28px", padding: "16px 22px", borderBottom: `1px solid ${AUR.border}` }}>
-          {["Work type","Utilization","SLA now","Forecast","Risk",""].map((h, i) => (
-            <span key={i} style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, letterSpacing: 0.6, textTransform: "uppercase", textAlign: i === 2 ? "right" : "left" }}>{h}</span>
-          ))}
-        </div>
-        {cap.byWorkType.map((w: any, i: number) => (
-          <Link key={w.work_type} to="/capacity" search={((prev: any) => ({ ...prev, workType: w.work_type, teamId: undefined })) as any}
-            style={{
-              display: "grid", gridTemplateColumns: "1.6fr 1.2fr 0.8fr 1fr 0.7fr 28px",
-              padding: "18px 22px", borderBottom: i === cap.byWorkType.length - 1 ? "none" : `1px solid ${AUR.border}`,
-              alignItems: "center", textDecoration: "none", color: AUR.text,
-            }}>
-            <div>
-              <div style={{ fontFamily: aurSerif, fontSize: 18, color: AUR.text, letterSpacing: -0.3 }}>{WORK_TYPE_LABELS[w.work_type]}</div>
-              <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, marginTop: 3 }}>{w.contributors} heads · {w.backlogPressure}wk backlog{w.headGap > 0 ? ` · short ${w.headGap}` : ""}</div>
-            </div>
-            <div style={{ paddingRight: 18 }}>
-              <div style={{ height: 6, background: AUR.surfaceHi, borderRadius: 6, overflow: "hidden" }}>
-                <div style={{ width: `${Math.min(100, (w.utilization / 140) * 100)}%`, height: "100%", background: w.utilization > 110 ? AUR.bad : w.utilization > 100 ? AUR.warn : AUR.good }} />
-              </div>
-              <div style={{ fontFamily: aurMono, fontSize: 10, color: AUR.textFaint, marginTop: 5 }}>{w.utilization}% util</div>
-            </div>
-            <span style={{ fontFamily: aurMono, fontSize: 12.5, color: statusColor(AUR, classifyMetric("sla", w.slaNow)), textAlign: "right" }}>{w.slaNow.toFixed(1)}</span>
-            <ForecastPill AUR={AUR} forecast={w.forecast} />
-            <AurRiskBadge AUR={AUR} level={w.riskLevel} />
-            <span style={{ color: AUR.textFaint, textAlign: "right", fontSize: 15 }}>→</span>
-          </Link>
-        ))}
-      </Panel>
-
-      <div style={{ marginTop: densityPreset.sectionGap, padding: "14px 16px", background: AUR.accentSoft, borderRadius: 12, borderLeft: `2px solid ${AUR.accent}` }}>
-        <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.6, textTransform: "uppercase", marginBottom: 5 }}>Operating principle</div>
-        <div style={{ fontSize: 13, color: AUR.textDim, lineHeight: 1.5 }}>A capacity-planning, workload-balancing and SLA-protection system — not a productivity-surveillance tool.</div>
-      </div>
-
-      <ThreadNav AUR={AUR} density={densityPreset} items={[
-        { kicker: "Module A", title: "Where is SLA breaking", hint: "Health board across work types.", to: "/health" },
-        { kicker: "Module B", title: "What keeps escalating", hint: "Pattern detector and structural fixes.", to: "/patterns" },
-        { kicker: "Module C", title: "Is quality drifting too", hint: "When capacity strains, quality slips first.", to: "/workforce" },
-      ]} />
+      <PageHead
+        wide
+        title={
+          r.atRisk === 0
+            ? "No work type is at SLA risk next week"
+            : `${r.atRisk === total ? `All ${total}` : `${r.atRisk} of ${total}`} work types are at SLA risk next week`
+        }
+        lede="Forecast from backlog, inflow, throughput, complexity and who is available, early enough to rebalance, cross-train or add coverage. It plans capacity and protects SLA. It does not monitor individual productivity."
+      />
+      <Stats
+        items={[
+          {
+            label: "Open backlog",
+            value: fmt.num(r.backlog),
+            sub: `${r.agedShare}% aged over 72h`,
+            tone: r.agedShare > 50 ? "bad" : r.agedShare > 20 ? "warn" : "good",
+          },
+          {
+            label: "At SLA risk",
+            value: r.atRisk,
+            sub: `of ${total} work types`,
+            tone: r.atRisk > 2 ? "bad" : r.atRisk ? "warn" : "good",
+          },
+          {
+            label: "Head gap",
+            value: r.totalHeadGap,
+            sub: "trained heads short",
+            tone: r.totalHeadGap > 12 ? "bad" : r.totalHeadGap ? "warn" : "good",
+          },
+          {
+            label: "Region SLA",
+            value: fmt.pct(r.avgSla),
+            target: `${TARGETS.sla}%`,
+            tone: classifyMetric("sla", r.avgSla),
+          },
+        ]}
+      />
+      <Section title="Forecast by work type" lede="SLA is for the last 7 days">
+        <Table
+          label="Forecast by work type"
+          first="Work type"
+          cols={[
+            utilizationCol,
+            { label: "SLA now", w: "72px", right: true },
+            { label: "Next week", w: "minmax(96px, 0.8fr)" },
+            { label: "Capacity risk", w: "88px", low: true },
+          ]}
+          rows={cap.byWorkType.map((w: any) => ({
+            key: w.work_type,
+            to: "/capacity",
+            search: merge({ workType: w.work_type, teamId: undefined }),
+            name: WORK_TYPE_LABELS[w.work_type],
+            sub: `${w.contributors} heads, ${w.backlogPressure} weeks of backlog${w.headGap > 0 ? `, short ${w.headGap}` : ""}`,
+            cells: [
+              <Utilization v={w.utilization} />,
+              <Sla v={w.slaNow} />,
+              <Forecast forecast={w.forecast} />,
+              <RiskLevel level={w.riskLevel} />,
+            ],
+          }))}
+        />
+      </Section>
+      <NextSteps
+        items={[
+          {
+            page: "Health",
+            title: "Where SLA is breaking",
+            hint: "Health board across work types",
+            to: "/health",
+          },
+          {
+            page: "Patterns",
+            title: "What keeps escalating",
+            hint: "Recurring breakdowns and their fixes",
+            to: "/patterns",
+          },
+          {
+            page: "Workforce",
+            title: "Is quality drifting too",
+            hint: "When capacity strains, quality slips first",
+            to: "/workforce",
+          },
+        ]}
+      />
     </>
   );
 }
 
-// ─── L2 · Work-type ─────────────────────────────────────────────────────────
-function WorkTypeLevel({ data, cap, workType, AUR }: any) {
-  const { densityPreset } = useDash();
+// ─── L2 · Work type ─────────────────────────────────────────────────────────
+function WorkTypeLevel({ data, cap, workType }: any) {
   const navigate = useNavigate();
   const w = cap.byWorkType.find((x: any) => x.work_type === workType);
-  if (!w) return <div style={{ padding: 40, color: AUR.textFaint, textAlign: "center", fontStyle: "italic" }}>Work type not found.</div>;
-  const teams = cap.teams.filter((t: any) => t.work_type === workType).sort((a: any, b: any) => b.riskScore - a.riskScore);
-
-  const tiles = [
-    { label: "SLA now",      value: `${w.slaNow.toFixed(1)}%`, status: classifyMetric("sla", w.slaNow) },
-    { label: "Utilization",  value: `${w.utilization}%`, status: w.utilization > 110 ? "bad" : w.utilization > 100 ? "warn" : "good" },
-    { label: "Backlog",      value: `${w.backlogPressure}wk`, sub: `${fmt.num(w.backlog)} items`, status: w.backlogPressure > 1.5 ? "bad" : w.backlogPressure > 1 ? "warn" : "good" },
-    { label: "Inflow / wk",  value: fmt.num(w.inflow), sub: `vs ${fmt.num(w.throughput)} done`, status: w.inflow > w.throughput ? "warn" : "good" },
-    { label: "Head gap",     value: w.headGap > 0 ? `+${w.headGap}` : "0", sub: w.headGap > 0 ? "to clear load" : "balanced", status: w.headGap > 4 ? "bad" : w.headGap > 0 ? "warn" : "good" },
-    { label: "Complexity",   value: `${w.complexity}%`, sub: "high-complexity", status: w.complexity > 50 ? "warn" : "good" },
-  ];
-
+  if (!w) return <Empty title="Work type not found" />;
+  const teams = cap.teams
+    .filter((t: any) => t.work_type === workType)
+    .sort((a: any, b: any) => b.riskScore - a.riskScore);
+  const name = WORK_TYPE_LABELS[workType];
   return (
     <>
-      <Breadcrumb AUR={AUR} items={[
-        { label: "Module D · Capacity & SLA", to: "/capacity", search: ((prev: any) => ({ ...prev, workType: undefined, teamId: undefined })) },
-        { label: WORK_TYPE_LABELS[workType] },
-      ]} />
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 24, flexWrap: "wrap" }}>
-        <div>
-          <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 10 }}>Module D · {WORK_TYPE_LABELS[workType]}</div>
-          <h1 style={{ fontFamily: aurSerif, fontSize: 36, fontWeight: 400, letterSpacing: -1, margin: 0, lineHeight: 1.1, color: AUR.text }}>Capacity outlook & SLA forecast.</h1>
-          <p style={{ color: AUR.textDim, fontSize: 14, marginTop: 12, maxWidth: 720, lineHeight: 1.6 }}>
-            {w.complexity}% of this queue is high-complexity work. The forecast and risk score below are built from backlog, utilization, SLA trend and quality + escalation overlays.
-          </p>
-        </div>
-        <PillRow AUR={AUR} options={data.workTypeRollup.map((r: any) => r.work_type)} value={workType}
-          onChange={(v: string) => navigate({ to: "/capacity", search: ((prev: any) => ({ ...prev, workType: v, teamId: undefined })) as any })}
-          getLabel={(o: string) => WORK_TYPE_LABELS[o]} />
-      </div>
-
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(6, 1fr)", gap: 12, marginTop: 22 }}>
-        {tiles.map((s, i) => <SummaryTile key={i} AUR={AUR} {...s} />)}
-      </div>
-
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14, marginTop: densityPreset.sectionGap }}>
-        <Panel AUR={AUR}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 18 }}>
-            <span style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, letterSpacing: 0.6, textTransform: "uppercase" }}>Capacity risk drivers</span>
-            <span style={{ fontFamily: aurSerif, fontSize: 34, color: w.riskLevel === "High" ? AUR.bad : w.riskLevel === "Medium" ? AUR.warn : AUR.text }}>{w.riskScore}</span>
+      <PageHead
+        wide
+        crumbs={[HOME, { label: name }]}
+        title={`${name} capacity and SLA forecast`}
+        lede={`${w.complexity}% of this queue is high-complexity work. The forecast weighs backlog, utilization, SLA trend, quality and escalations.`}
+        aside={
+          <Chips
+            label="Work type"
+            options={data.workTypeRollup.map((r: any) => r.work_type)}
+            value={workType}
+            getLabel={(o) => WORK_TYPE_LABELS[o]}
+            onChange={(v) =>
+              navigate({ to: "/capacity", search: merge({ workType: v, teamId: undefined }) })
+            }
+          />
+        }
+      />
+      <Stats
+        items={[
+          {
+            label: "SLA now",
+            value: fmt.pct(w.slaNow),
+            target: `${TARGETS.sla}%`,
+            tone: classifyMetric("sla", w.slaNow),
+          },
+          {
+            label: "Utilization",
+            value: `${w.utilization}%`,
+            sub: <Target>{TARGETS.utilization}% limit</Target>,
+            tone: classifyMetric("utilization", w.utilization),
+          },
+          {
+            label: "Backlog",
+            value: fmt.num(w.backlog),
+            sub: `${w.backlogPressure} weeks of work`,
+            tone: w.backlogPressure > 1.5 ? "bad" : w.backlogPressure > 1 ? "warn" : "good",
+          },
+          {
+            label: "Inflow, 7 days",
+            value: fmt.num(w.inflow),
+            sub: `${fmt.num(w.throughput)} completed`,
+            tone: w.inflow > w.throughput ? "warn" : "good",
+          },
+          {
+            label: "Head gap",
+            value: w.headGap,
+            sub: w.headGap > 0 ? "heads short" : "balanced",
+            tone: w.headGap > 4 ? "bad" : w.headGap > 0 ? "warn" : "good",
+          },
+          {
+            label: "High complexity",
+            value: `${w.complexity}%`,
+            sub: "of the queue",
+            tone: w.complexity > 50 ? "warn" : "good",
+          },
+        ]}
+      />
+      <div className="so-section so-split so-split-even">
+        <Panel title="Recommended action" aside={<Forecast forecast={w.forecast} />}>
+          <div className="so-stack">
+            <p className="so-lead">{w.action}</p>
+            <Defs
+              items={[
+                ["Owner", `Workforce planning lead + ${name} managers`],
+                ["Watch", "SLA adherence, aged backlog, utilization"],
+              ]}
+            />
+            <Decision label="Decision needed">{w.decision}</Decision>
           </div>
-          <DriverList AUR={AUR} drivers={w.drivers} max={6} />
         </Panel>
-
-        <Panel AUR={AUR} glow accentEdge style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
-            <span style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase" }}>Recommended capacity action</span>
-            <ForecastPill AUR={AUR} forecast={w.forecast} />
-          </div>
-          <div style={{ fontFamily: aurSerif, fontSize: 24, color: AUR.text, letterSpacing: -0.4, lineHeight: 1.25, marginBottom: 16 }}>{w.action}.</div>
-          <div style={{ display: "grid", gridTemplateColumns: "84px 1fr", gap: "11px 16px", fontSize: 13.5, marginTop: "auto" }}>
-            <span style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, textTransform: "uppercase", letterSpacing: 0.5 }}>Owner</span><span style={{ color: AUR.text }}>Workforce planning lead + {WORK_TYPE_LABELS[workType]} managers</span>
-            <span style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, textTransform: "uppercase", letterSpacing: 0.5 }}>Watch</span><span style={{ color: AUR.text }}>SLA adherence · aged backlog · utilization</span>
-            <span style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, textTransform: "uppercase", letterSpacing: 0.5 }}>Decision</span><span style={{ color: AUR.accent }}>{w.decision}</span>
-          </div>
+        <Panel
+          title="What drives the risk"
+          aside={
+            <span>
+              <span className="so-meta">Risk score </span>
+              <span className={toneClass(riskTone(w.riskLevel))}>{w.riskScore}</span>
+            </span>
+          }
+        >
+          <Drivers drivers={w.drivers} />
         </Panel>
       </div>
-
-      <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, letterSpacing: 0.6, textTransform: "uppercase", marginTop: densityPreset.sectionGap, marginBottom: 16 }}>Team load · {WORK_TYPE_LABELS[workType]}</div>
-      <Panel AUR={AUR} pad={0} style={{ overflow: "hidden" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "1.5fr 1.2fr 0.7fr 0.8fr 1.1fr 0.7fr 28px", padding: "16px 22px", borderBottom: `1px solid ${AUR.border}` }}>
-          {["Team · manager","Utilization","SLA","Backlog","Flag","Risk",""].map((h, i) => (
-            <span key={i} style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, letterSpacing: 0.6, textTransform: "uppercase", textAlign: (i >= 2 && i <= 3) ? "right" : "left" }}>{h}</span>
-          ))}
-        </div>
-        {teams.map((t: any, i: number) => (
-          <Link key={t.team_id} to="/capacity" search={((prev: any) => ({ ...prev, workType, teamId: t.team_id })) as any}
-            style={{
-              display: "grid", gridTemplateColumns: "1.5fr 1.2fr 0.7fr 0.8fr 1.1fr 0.7fr 28px",
-              padding: "16px 22px", borderBottom: i === teams.length - 1 ? "none" : `1px solid ${AUR.border}`,
-              alignItems: "center", textDecoration: "none", color: AUR.text,
-            }}>
-            <div>
-              <span style={{ fontFamily: aurMono, fontSize: 12, color: AUR.text }}>{t.team_id.replace("TEAM_APAC_", "")}</span>
-              <div style={{ fontSize: 11.5, color: AUR.textFaint, marginTop: 2 }}>{t.name} · {t.contributors} heads{t.shift ? ` · ${t.shift}` : ""}</div>
-            </div>
-            <div style={{ paddingRight: 18 }}>
-              <div style={{ height: 6, background: AUR.surfaceHi, borderRadius: 6, overflow: "hidden" }}>
-                <div style={{ width: `${Math.min(100, (t.utilization / 140) * 100)}%`, height: "100%", background: t.utilization > 110 ? AUR.bad : t.utilization > 100 ? AUR.warn : AUR.good }} />
-              </div>
-              <div style={{ fontFamily: aurMono, fontSize: 10, color: AUR.textFaint, marginTop: 5 }}>{t.utilization}%</div>
-            </div>
-            <span style={{ fontFamily: aurMono, fontSize: 12.5, color: statusColor(AUR, classifyMetric("sla", t.sla)), textAlign: "right" }}>{t.sla.toFixed(1)}</span>
-            <span style={{ fontFamily: aurMono, fontSize: 12.5, color: AUR.text, textAlign: "right" }}>{fmt.num(t.backlog)}</span>
-            <span style={{ fontSize: 11, color: t.lowTenureHighComplex ? AUR.warn : AUR.textFaint }}>{t.lowTenureHighComplex ? "junior ↔ complex" : "—"}</span>
-            <AurRiskBadge AUR={AUR} level={t.riskLevel} />
-            <span style={{ color: AUR.textFaint, textAlign: "right", fontSize: 15 }}>→</span>
-          </Link>
-        ))}
-      </Panel>
-
-      <ThreadNav AUR={AUR} density={densityPreset} items={[
-        { kicker: "Module A", title: "Health for this work type", hint: `SLA, CSAT and escalations for ${WORK_TYPE_LABELS[workType]}.`, to: "/health", search: ((prev: any) => ({ ...prev, workType, teamId: undefined })) },
-        { kicker: "Module C", title: "Is quality slipping under load", hint: "Quality risk often trails capacity strain.", to: "/workforce", search: ((prev: any) => ({ ...prev, workType, teamId: undefined })) },
-        { kicker: "Module B", title: "Recurring escalations here", hint: "Capacity shortfalls show up as repeat patterns.", to: "/patterns", search: ((prev: any) => ({ ...prev, workType, teamId: undefined, patternId: undefined })) },
-      ]} />
+      <Section title="Team load">
+        <Table
+          label={`${name} team load`}
+          first="Team"
+          empty="No teams in this work type"
+          cols={[
+            utilizationCol,
+            { label: "SLA", w: "72px", right: true },
+            { label: "Backlog", w: "64px", right: true, low: true },
+            { label: "Staffing flag", w: "minmax(0, 1fr)", low: true },
+            { label: "Risk", w: "64px" },
+          ]}
+          rows={teams.map((t: any) => ({
+            key: t.team_id,
+            to: "/capacity",
+            search: merge({ workType, teamId: t.team_id }),
+            name: t.name,
+            sub: (
+              <>
+                <span className="so-mono">{shortTeam(t.team_id)}</span>, {t.contributors} heads
+                {t.shift ? `, ${t.shift} shift` : ""}
+              </>
+            ),
+            cells: [
+              <Utilization v={t.utilization} />,
+              <Sla v={t.sla} />,
+              fmt.num(t.backlog),
+              t.lowTenureHighComplex ? (
+                <span className="so-warn">Juniors on complex work</span>
+              ) : (
+                <span className="so-3">None</span>
+              ),
+              <RiskLevel level={t.riskLevel} />,
+            ],
+          }))}
+        />
+      </Section>
+      <NextSteps
+        items={[
+          {
+            page: "Health",
+            title: "Health for this work type",
+            hint: `SLA, CSAT and escalations for ${name}`,
+            to: "/health",
+            search: merge({ workType, teamId: undefined }),
+          },
+          {
+            page: "Workforce",
+            title: "Is quality slipping under load",
+            hint: "Quality risk often trails capacity strain",
+            to: "/workforce",
+            search: merge({ workType, teamId: undefined }),
+          },
+          {
+            page: "Patterns",
+            title: "Recurring escalations here",
+            hint: "Capacity shortfalls show up as repeat patterns",
+            to: "/patterns",
+            search: merge({ workType, teamId: undefined, patternId: undefined }),
+          },
+        ]}
+      />
     </>
   );
 }
 
 // ─── L3 · Team ──────────────────────────────────────────────────────────────
-function TeamLevel({ cap, teamId, AUR }: any) {
-  const { densityPreset } = useDash();
+function TeamLevel({ cap, teamId }: any) {
   const t = cap.teams.find((x: any) => x.team_id === teamId);
-  if (!t) return <div style={{ padding: 40, color: AUR.textFaint, textAlign: "center", fontStyle: "italic" }}>Team not found.</div>;
-  const tiles = [
-    { label: "Utilization", value: `${t.utilization}%`, status: t.utilization > 110 ? "bad" : t.utilization > 100 ? "warn" : "good" },
-    { label: "SLA",         value: `${t.sla.toFixed(1)}%`, status: classifyMetric("sla", t.sla) },
-    { label: "Backlog",     value: fmt.num(t.backlog), sub: "assigned items" },
-    { label: "Throughput",  value: fmt.num(t.throughput), sub: "items / wk" },
-    { label: "Open esc",    value: String(t.openEsc), status: classifyMetric("open", t.openEsc) },
-  ];
-
+  if (!t) return <Empty title="Team not found" />;
+  const name = WORK_TYPE_LABELS[t.work_type];
   return (
     <>
-      <Breadcrumb AUR={AUR} items={[
-        { label: "Module D · Capacity & SLA", to: "/capacity", search: ((prev: any) => ({ ...prev, workType: undefined, teamId: undefined })) },
-        { label: WORK_TYPE_LABELS[t.work_type], to: "/capacity", search: ((prev: any) => ({ ...prev, workType: t.work_type, teamId: undefined })) },
-        { label: t.team_id.replace("TEAM_APAC_", "") },
-      ]} />
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 24, flexWrap: "wrap" }}>
-        <div>
-          <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 10 }}>{WORK_TYPE_LABELS[t.work_type]}{t.city ? ` · ${t.city}` : ""}{t.shift ? ` · ${t.shift} shift` : ""}</div>
-          <h1 style={{ fontFamily: aurSerif, fontSize: 36, fontWeight: 400, letterSpacing: -1, margin: 0, lineHeight: 1.1, color: AUR.text }}>{t.name}'s team · capacity load</h1>
-          <p style={{ color: AUR.textDim, fontSize: 14, marginTop: 12, maxWidth: 720, lineHeight: 1.6 }}>
-            {t.contributors} contributors carrying {fmt.num(t.backlog)} items at {t.utilization}% utilization.{t.lowTenureHighComplex ? " Junior contributors are absorbing complex work here — a quality-risk flag, not just a capacity one." : ""}
-          </p>
-        </div>
-        <AurRiskBadge AUR={AUR} level={t.riskLevel} />
-      </div>
-
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(5, 1fr)", gap: 12, marginTop: 22 }}>
-        {tiles.map((s, i) => <SummaryTile key={i} AUR={AUR} {...s} />)}
-      </div>
-
-      <Panel AUR={AUR} glow accentEdge style={{ marginTop: densityPreset.sectionGap }}>
-        <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 12 }}>Recommended action</div>
-        <div style={{ fontFamily: aurSerif, fontSize: 24, color: AUR.text, letterSpacing: -0.4, lineHeight: 1.3 }}>{t.action}.</div>
-      </Panel>
-
-      <ThreadNav AUR={AUR} density={densityPreset} items={[
-        { kicker: "Module A", title: "This team's health record", hint: "Escalations, root causes and SLA.", to: "/health", search: ((prev: any) => ({ ...prev, workType: t.work_type, teamId: t.team_id })) },
-        { kicker: "Module C", title: "This team's quality detail", hint: "Is load translating into quality drift?", to: "/workforce", search: ((prev: any) => ({ ...prev, workType: t.work_type, teamId: t.team_id })) },
-        { kicker: "Module D", title: `Back to ${WORK_TYPE_LABELS[t.work_type]}`, hint: "Return to the work-type outlook.", to: "/capacity", search: ((prev: any) => ({ ...prev, workType: t.work_type, teamId: undefined })) },
-      ]} />
+      <PageHead
+        crumbs={[
+          HOME,
+          {
+            label: name,
+            to: "/capacity",
+            search: merge({ workType: t.work_type, teamId: undefined }),
+          },
+          { label: shortTeam(t.team_id) },
+        ]}
+        title={`${t.name}'s team`}
+        lede={`${t.contributors} contributors${t.city ? ` in ${t.city}` : ""}${t.shift ? `, ${t.shift} shift,` : ""} carrying ${fmt.num(t.backlog)} items at ${t.utilization}% utilization.${t.lowTenureHighComplex ? " Junior contributors are absorbing complex work here, which is a quality risk as well as a capacity one." : ""}`}
+        aside={<RiskLevel level={t.riskLevel} suffix=" capacity risk" />}
+      />
+      <Stats
+        items={[
+          {
+            label: "Utilization",
+            value: `${t.utilization}%`,
+            sub: <Target>{TARGETS.utilization}% limit</Target>,
+            tone: classifyMetric("utilization", t.utilization),
+          },
+          {
+            label: "SLA",
+            value: fmt.pct(t.sla),
+            target: `${TARGETS.sla}%`,
+            tone: classifyMetric("sla", t.sla),
+          },
+          { label: "Backlog", value: fmt.num(t.backlog), sub: "assigned items" },
+          { label: "Throughput", value: fmt.num(t.throughput), sub: "items a week" },
+          {
+            label: "Open escalations",
+            value: t.openEsc,
+            sub: "need closure",
+            tone: classifyMetric("open", t.openEsc),
+          },
+        ]}
+      />
+      <Section title="Recommended action">
+        <Panel>
+          <p className="so-lead">{t.action}</p>
+        </Panel>
+      </Section>
+      <NextSteps
+        items={[
+          {
+            page: "Health",
+            title: "This team's health record",
+            hint: "Escalations, root causes and SLA",
+            to: "/health",
+            search: merge({ workType: t.work_type, teamId: t.team_id }),
+          },
+          {
+            page: "Workforce",
+            title: "This team's quality detail",
+            hint: "Is load turning into quality drift",
+            to: "/workforce",
+            search: merge({ workType: t.work_type, teamId: t.team_id }),
+          },
+          {
+            page: "Capacity",
+            title: `Back to ${name}`,
+            hint: "The work-type outlook",
+            to: "/capacity",
+            search: merge({ workType: t.work_type, teamId: undefined }),
+          },
+        ]}
+      />
     </>
-  );
-}
-
-function SummaryTile({ label, value, sub, status, AUR }: any) {
-  return (
-    <Panel AUR={AUR} pad={16}>
-      <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, letterSpacing: 0.6, textTransform: "uppercase" }}>{label}</div>
-      <div style={{ fontFamily: aurSerif, fontSize: 30, color: status ? statusColor(AUR, status) : AUR.text, marginTop: 8, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>{value}</div>
-      {sub && <div style={{ fontSize: 11.5, color: AUR.textDim, marginTop: 8 }}>{sub}</div>}
-    </Panel>
   );
 }

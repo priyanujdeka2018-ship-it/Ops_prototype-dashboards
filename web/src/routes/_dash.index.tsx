@@ -1,121 +1,234 @@
-// Home — Command Center landing. KPI strip, **Leadership Attention** alerts
-// (read from data.leadership — emitted by the Python pipeline), module gateways.
-// Each alert threads into the relevant module's deep level via go(section, focus).
-import { createFileRoute, Link } from "@tanstack/react-router";
+// Home: headline readings with their weekly chart, leadership attention (read
+// from data.leadership, emitted by the Python pipeline), and the five modules.
+// Each alert threads into the relevant module's deep level via its target.
+import { createFileRoute } from "@tanstack/react-router";
 import { useDash } from "@/dashboards/app-context";
-import { useGo } from "@/dashboards/nav";
+import { FOCUS_KEYS } from "@/dashboards/nav";
+import { Empty, Loading, PageHead, Section, Table, toneClass, type Tone } from "@/dashboards/atoms";
+import { KpiBoard, type Kpi } from "@/dashboards/kpi-board";
 // @ts-expect-error jsx
-import { AurKpi, AurSection, aurMono, aurSerif, aurSans, Panel } from "@/dashboards/atoms.jsx";
-// @ts-expect-error jsx
-import { fmt, classifyMetric } from "@/dashboards/data-utils.jsx";
+import { fmt, classifyMetric, TARGETS, WORK_TYPE_LABELS } from "@/dashboards/data-utils.jsx";
 
 export const Route = createFileRoute("/_dash/")({
   head: () => ({
     meta: [
       { title: "Scale Ops · Regional Command Center" },
-      { name: "description", content: "One operating view across SLA, CSAT, escalations, workforce quality, and capacity for a regional operations leader." },
+      {
+        name: "description",
+        content:
+          "One operating view across SLA, CSAT, escalations, workforce quality, and capacity for a regional operations leader.",
+      },
     ],
   }),
   component: Home,
 });
 
+/** The Monday-start weeks the pipeline's trend series cover, ending at the reference week. */
+function trendWeeks(refDate: string, count: number): string[] {
+  const end = new Date(refDate);
+  end.setUTCDate(end.getUTCDate() - ((end.getUTCDay() + 6) % 7));
+  return Array.from({ length: count }, (_, i) => {
+    const d = new Date(end);
+    d.setUTCDate(d.getUTCDate() - 7 * (count - 1 - i));
+    return d.toISOString().slice(0, 10);
+  });
+}
+
+const isBreaching = (w: any) =>
+  classifyMetric("sla", w.sla) === "bad" ||
+  classifyMetric("quality", w.quality) === "bad" ||
+  w.sev1 > 2;
+
 function Home() {
-  const { data, AUR, densityPreset } = useDash();
-  const go = useGo();
-  if (!data) return <Loading AUR={AUR} />;
-  const k = data.kpis, d = data;
-  // Module C/D + leadership now come straight from the payload — no client derivation.
-  const wf = d.workforce, cap = d.capacity, ld = d.leadership;
+  const { data } = useDash();
+  if (!data) return <Loading />;
+  const d = data,
+    k = d.kpis,
+    region = d.capacity.region;
 
-  const slaStatus = classifyMetric("sla", k.sla_adherence);
-  const breachWts = d.workTypeRollup.filter((w: any) => classifyMetric("sla", w.sla) === "bad" || classifyMetric("quality", w.quality) === "bad" || w.sev1 > 2);
-  const headline = slaStatus === "good" && breachWts.length === 0
-    ? "The region is holding the line. A few watch-items, nothing on fire."
-    : `${breachWts.length} work ${breachWts.length === 1 ? "type is" : "types are"} breaching, and escalation pressure is building. Here's where to look first.`;
+  const breaching = d.workTypeRollup.filter(isBreaching);
+  const worst = [...breaching].sort((a: any, b: any) => a.sla - b.sla)[0];
+  const title =
+    breaching.length === 0
+      ? "Every work type is inside its limits"
+      : `${breaching.length === d.workTypeRollup.length ? "All" : `${breaching.length} of`} ${d.workTypeRollup.length} work types are in breach, led by ${WORK_TYPE_LABELS[worst.work_type]}`;
 
-  const gateways = [
-    { to: "/health",    eyebrow: "Module A",   title: "Regional Health",   stat: String(breachWts.length), statLabel: breachWts.length === 1 ? "work type breaching" : "work types breaching", status: breachWts.length ? "bad" : "good", body: "SLA, CSAT, quality and escalation pressure across every work type and team." },
-    { to: "/patterns",  eyebrow: "Module B",   title: "Escalation Patterns", stat: String(d.patterns.filter((p:any) => p.risk_level === "High").length), statLabel: "high-risk patterns", status: d.patterns.filter((p:any) => p.risk_level === "High").length ? "bad" : "warn", body: "Which breakdowns recur — scored, ranked, and turned into fixes." },
-    { to: "/clusters",  eyebrow: "Module B v2", title: "Semantic Clusters", stat: String((d.clusters ?? []).filter((c:any) => c.recurrence_status === "Accelerating" || c.recurrence_status === "Recurring").length), statLabel: "live themes", status: "warn", body: "Repeat themes detected even when teams describe the same breakdown differently." },
-    { to: "/workforce", eyebrow: "Module C",   title: "Workforce Quality", stat: String(wf.region.highRiskTeams), statLabel: "teams at quality risk", status: wf.region.highRiskTeams > 2 ? "bad" : wf.region.highRiskTeams ? "warn" : "good", body: "Where quality is drifting, and who needs coaching, calibration or support." },
-    { to: "/capacity",  eyebrow: "Module D",   title: "Capacity & SLA",    stat: String(cap.region.atRisk), statLabel: "work types at SLA risk", status: cap.region.atRisk > 2 ? "bad" : cap.region.atRisk ? "warn" : "good", body: "Next-week SLA forecast, staffing gaps, and where to rebalance." },
+  const weeks = trendWeeks(d.refDate, d.kpiTrends.sla.length);
+  const series = (values: number[]) => values.map((value, i) => ({ week: weeks[i], value }));
+  const escByWeek = new Map(d.weeklyTrend.map((w: any) => [w.week, w.count]));
+  const points = (digits: number) => (v: number) => `${v.toFixed(digits)} pt`;
+  const kpis: Kpi[] = [
+    {
+      id: "sla",
+      label: "SLA adherence",
+      value: fmt.pct(k.sla_adherence),
+      tone: classifyMetric("sla", k.sla_adherence),
+      target: TARGETS.sla,
+      covers: "the whole period",
+      weeks: series(d.kpiTrends.sla),
+      format: fmt.pct,
+      delta: points(1),
+      classify: (v) => classifyMetric("sla", v),
+      max: 100,
+    },
+    {
+      id: "csat",
+      label: "CSAT, 7 days",
+      value: fmt.dec(k.csat_7d, 2),
+      tone: classifyMetric("csat", k.csat_7d),
+      target: TARGETS.csat,
+      covers: "the last 7 days",
+      weeks: series(d.kpiTrends.csat),
+      format: (v) => fmt.dec(v, 2),
+      delta: (v) => v.toFixed(2),
+      classify: (v) => classifyMetric("csat", v),
+      max: 5,
+    },
+    {
+      id: "backlog",
+      label: "Backlog",
+      value: fmt.num(k.backlog),
+      sub: `${region.agedShare}% aged over 72h`,
+      tone: k.aged_backlog_72h > 800 ? "bad" : k.aged_backlog_72h > 250 ? "warn" : "good",
+      weeks: series(d.kpiTrends.backlog),
+      format: fmt.num,
+      delta: fmt.num,
+    },
+    {
+      id: "escalations",
+      label: "Escalations",
+      value: fmt.num(d.totals.escalations),
+      sub: `${d.totals.open} open, ${d.totals.sev1} sev 1`,
+      tone: d.totals.sev1 > 20 ? "bad" : d.totals.sev1 > 8 ? "warn" : "good",
+      covers: "the whole period",
+      weeks: weeks.map((week) => ({ week, value: Number(escByWeek.get(week) ?? 0) })),
+      format: fmt.num,
+      delta: fmt.num,
+    },
+    {
+      id: "quality",
+      label: "Average quality",
+      value: fmt.dec(k.avg_quality, 1),
+      tone: classifyMetric("quality", k.avg_quality),
+      target: TARGETS.quality,
+      covers: "the whole period",
+      weeks: series(d.kpiTrends.quality),
+      format: (v) => fmt.dec(v, 1),
+      delta: points(1),
+      classify: (v) => classifyMetric("quality", v),
+      max: 100,
+    },
   ];
 
-  const alertColor = (kind: string) => (kind === "pattern" ? AUR.bad : kind === "capacity" ? AUR.warn : AUR.accent);
+  const highPatterns = d.patterns.filter((p: any) => p.risk_level === "High").length;
+  const liveThemes = (d.clusters ?? []).filter(
+    (c: any) => c.recurrence_status === "Accelerating" || c.recurrence_status === "Recurring",
+  ).length;
+  const qualityTeams = d.workforce.region.highRiskTeams;
+  const level = (n: number, bad: number): Tone => (n > bad ? "bad" : n ? "warn" : "good");
+  const modules: { to: string; name: string; body: string; n: number; unit: string; tone: Tone }[] =
+    [
+      {
+        to: "/health",
+        name: "Health",
+        n: breaching.length,
+        unit: "work types in breach",
+        tone: level(breaching.length, 0),
+        body: "SLA, CSAT, quality and escalation pressure for every work type and team",
+      },
+      {
+        to: "/patterns",
+        name: "Patterns",
+        n: highPatterns,
+        unit: "high-risk patterns",
+        tone: level(highPatterns, 0),
+        body: "Breakdowns that recur, scored, ranked and turned into fixes",
+      },
+      {
+        to: "/clusters",
+        name: "Clusters",
+        n: liveThemes,
+        unit: "live themes",
+        tone: level(liveThemes, Infinity),
+        body: "The same breakdown, even when teams describe it differently",
+      },
+      {
+        to: "/workforce",
+        name: "Workforce",
+        n: qualityTeams,
+        unit: "teams at quality risk",
+        tone: level(qualityTeams, 2),
+        body: "Where quality is drifting, and who needs coaching or calibration",
+      },
+      {
+        to: "/capacity",
+        name: "Capacity",
+        n: region.atRisk,
+        unit: "work types at SLA risk",
+        tone: level(region.atRisk, 2),
+        body: "Next week's SLA forecast, staffing gaps and where to rebalance",
+      },
+    ];
+  // Moving to a module starts it at the top level, on the same data.
+  const unfocused = (focus: Record<string, unknown> = {}) =>
+    ((prev: any) => {
+      const next = { ...prev, status: undefined, risk: undefined, who: undefined };
+      for (const key of FOCUS_KEYS) next[key] = undefined;
+      return { ...next, ...focus };
+    }) as any;
+
+  const alerts = d.leadership.alerts;
+  const alertLabel: Record<string, string> = {
+    pattern: "Pattern",
+    capacity: "Capacity",
+    quality: "Quality",
+  };
 
   return (
     <>
-      <div style={{ marginBottom: densityPreset.sectionGap }}>
-        <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 14 }}>
-          {data.region} Region · Week of {data.weekStart} → {fmt.date(data.refDate)}
-        </div>
-        <h1 style={{ fontFamily: aurSerif, fontSize: 48, fontWeight: 400, letterSpacing: -1.5, margin: 0, lineHeight: 1.04, maxWidth: 920, color: AUR.text }}>{headline}</h1>
-      </div>
+      <PageHead title={title} wide />
+      <KpiBoard kpis={kpis} refDate={d.refDate} />
 
-      {/* KPI strip */}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(5, 1fr)", gap: densityPreset.gap }}>
-        <AurKpi AUR={AUR} label="SLA Adherence" value={fmt.pct(k.sla_adherence)} sub="target ≥ 95.0%" status={classifyMetric("sla", k.sla_adherence)} trendData={d.kpiTrends.sla} />
-        <AurKpi AUR={AUR} label="CSAT · 7-day"  value={fmt.dec(k.csat_7d, 2)}    sub="target ≥ 4.40" status={classifyMetric("csat", k.csat_7d)} trendData={d.kpiTrends.csat} />
-        <AurKpi AUR={AUR} label="Backlog"       value={fmt.num(k.backlog)} sub={`${cap.region.agedShare}% aged >72h`} status={k.aged_backlog_72h > 800 ? "bad" : k.aged_backlog_72h > 250 ? "warn" : "good"} trendData={d.kpiTrends.backlog} />
-        <AurKpi AUR={AUR} label="Escalations"   value={d.totals.escalations} sub={`${d.totals.open} open · ${d.totals.sev1} sev1`} status={d.totals.sev1 > 20 ? "bad" : d.totals.sev1 > 8 ? "warn" : "good"} trendData={d.weeklyTrend.map((w:any) => w.count)} />
-        <AurKpi AUR={AUR} label="Avg Quality"   value={fmt.dec(k.avg_quality, 1)} sub="100-pt scale" status={classifyMetric("quality", k.avg_quality)} trendData={d.kpiTrends.quality} />
-      </div>
+      <Section title="Needs attention this week" lede={d.leadership.headline.replace(/\.$/, "")}>
+        {alerts.length === 0 ? (
+          <Empty title="No leadership alerts this period" />
+        ) : (
+          <Table
+            label="Leadership alerts"
+            first="Alert"
+            cols={[{ label: "From", w: "minmax(0, 0.4fr)", low: true }]}
+            rows={alerts.map((a: any) => ({
+              key: a.title,
+              to: `/${a.target.section}`,
+              search: unfocused(a.target.focus),
+              name: a.title,
+              sub: a.body.replace(/\.$/, ""),
+              cells: [<span className="so-2">{alertLabel[a.kind] ?? a.kind}</span>],
+            }))}
+          />
+        )}
+      </Section>
 
-      {/* Leadership attention — straight from data.leadership */}
-      <AurSection AUR={AUR} density={densityPreset} eyebrow="Leadership attention" title="Three things that matter this week." lede={ld.headline}>
-        <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-          {ld.alerts.length === 0 && <Panel AUR={AUR}><div style={{ color: AUR.textFaint, fontStyle: "italic", textAlign: "center", padding: 24 }}>No leadership alerts this period. The region is holding the line.</div></Panel>}
-          {ld.alerts.map((a: any, i: number) => {
-            const color = alertColor(a.kind);
-            return (
-              <Panel key={i} AUR={AUR} hoverable accentEdge={a.kind === "pattern"} onClick={() => go(a.target.section, a.target.focus)}>
-                <div style={{ display: "grid", gridTemplateColumns: "1fr auto", gap: 20, alignItems: "center" }}>
-                  <div>
-                    <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 8 }}>
-                      <span style={{ width: 8, height: 8, borderRadius: "50%", background: color, boxShadow: `0 0 12px ${color}99` }} />
-                      <span style={{ fontFamily: aurMono, fontSize: 10.5, color, letterSpacing: 0.7, textTransform: "uppercase" }}>{a.kind} signal</span>
-                    </div>
-                    <div style={{ fontFamily: aurSerif, fontSize: 22, fontWeight: 400, color: AUR.text, letterSpacing: -0.4, marginBottom: 8, lineHeight: 1.2 }}>{a.title}</div>
-                    <div style={{ color: AUR.textDim, fontSize: 13.5, lineHeight: 1.6, maxWidth: 720 }}>{a.body}</div>
-                  </div>
-                  <span style={{ color: AUR.textFaint, fontSize: 22, alignSelf: "center" }}>→</span>
-                </div>
-              </Panel>
-            );
-          })}
-        </div>
-      </AurSection>
-
-      {/* module gateways */}
-      <AurSection AUR={AUR} density={densityPreset}
-        eyebrow="The operating view"
-        title="Five modules, one region."
-        lede="Every module reads the same live data. Open one to drill in — the threads will carry you across."
-      >
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: densityPreset.gap }}>
-          {gateways.map((g) => (
-            <Link key={g.to} to={g.to as any} search={((prev:any) => ({ s: prev.s, t: prev.t, d: prev.d, v: prev.v })) as any} style={{ textDecoration: "none" }}>
-              <Panel AUR={AUR} hoverable style={{ display: "flex", flexDirection: "column", gap: 12, minHeight: 188 }}>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
-                  <span style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase" }}>{g.eyebrow}</span>
-                  <span style={{ width: 8, height: 8, borderRadius: "50%", background: g.status === "good" ? AUR.good : g.status === "warn" ? AUR.warn : g.status === "bad" ? AUR.bad : AUR.textFaint }} />
-                </div>
-                <div style={{ display: "flex", alignItems: "baseline", gap: 12 }}>
-                  <span style={{ fontFamily: aurSerif, fontSize: 46, color: AUR.text, letterSpacing: -1, fontVariantNumeric: "tabular-nums" }}>{g.stat}</span>
-                  <span style={{ fontFamily: aurMono, fontSize: 11, color: AUR.textDim, maxWidth: 110, lineHeight: 1.3 }}>{g.statLabel}</span>
-                </div>
-                <div style={{ fontFamily: aurSerif, fontSize: 23, color: AUR.text, letterSpacing: -0.4 }}>{g.title}</div>
-                <div style={{ color: AUR.textDim, fontSize: 13, lineHeight: 1.55, flex: 1 }}>{g.body}</div>
-                <div style={{ color: AUR.accent, fontFamily: aurMono, fontSize: 11, letterSpacing: 0.5, textTransform: "uppercase", marginTop: 4 }}>Open module →</div>
-              </Panel>
-            </Link>
-          ))}
-        </div>
-      </AurSection>
+      <Section title="Modules">
+        <Table
+          label="Modules"
+          first="Module"
+          cols={[{ label: "Now", w: "minmax(120px, 0.6fr)" }]}
+          rows={modules.map((m) => ({
+            key: m.to,
+            to: m.to,
+            search: unfocused(),
+            name: m.name,
+            sub: m.body,
+            cells: [
+              <span>
+                <span className={`so-name ${toneClass(m.tone)}`}>{m.n}</span>
+                <span className="so-meta">{m.unit}</span>
+              </span>,
+            ],
+          }))}
+        />
+      </Section>
     </>
   );
-}
-
-export function Loading({ AUR }: { AUR: any }) {
-  return <div style={{ padding: 40, color: AUR.textDim, fontFamily: aurSans }}>Loading scenario…</div>;
 }

@@ -5,7 +5,7 @@
 // This workbench is the *audit surface*: the same payload, exposed as raw,
 // sortable, filterable tables so an analyst can check dashboard numbers against
 // the rows behind them. One payload (useScaleData via DashProvider), one source.
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import {
   useReactTable,
@@ -17,17 +17,22 @@ import {
   type SortingState,
 } from "@tanstack/react-table";
 import { useDash } from "@/dashboards/app-context";
-// @ts-expect-error jsx
-import { Breadcrumb, PillRow, Panel, aurMono, aurSerif, aurSans, AurChip } from "@/dashboards/atoms.jsx";
+import { ArrowDown, ArrowUp, Download } from "lucide-react";
+import { Chips, Empty, ICON, Loading, PageHead } from "@/dashboards/atoms";
 // @ts-expect-error jsx
 import { WORK_TYPE_LABELS } from "@/dashboards/data-utils.jsx";
-import { Loading } from "./_dash.index";
 
 export const Route = createFileRoute("/_dash/workbench")({
-  head: () => ({ meta: [
-    { title: "Analyst Workbench · Scale Ops" },
-    { name: "description", content: "Raw, filterable tables over the same payload the dashboards read — sort, filter, and export any collection for audit." },
-  ]}),
+  head: () => ({
+    meta: [
+      { title: "Analyst Workbench · Scale Ops" },
+      {
+        name: "description",
+        content:
+          "Raw, filterable tables over the same payload the dashboards read — sort, filter, and export any collection for audit.",
+      },
+    ],
+  }),
   component: Workbench,
 });
 
@@ -43,25 +48,55 @@ type CollectionDef = {
 };
 
 const COLLECTIONS: CollectionDef[] = [
-  { id: "teams", label: "Teams", desc: "One row per team", rows: (d) => d.teams ?? [],
-    filterCols: { work_type: "work_type", team: "team_id" } },
-  { id: "escalations", label: "Escalations", desc: "Raw escalation log", rows: (d) => d.escalations ?? [],
-    filterCols: { work_type: "work_type", team: "team_id", severity: "severity", status: "status" } },
-  { id: "patterns", label: "Patterns", desc: "Recurrence patterns", rows: (d) => d.patterns ?? [],
-    filterCols: { work_type: "work_type", status: "recurrence_status" } },
-  { id: "clusters", label: "Clusters", desc: "Semantic clusters", rows: (d) => d.clusters ?? [],
-    filterCols: { work_type: "work_type", status: "recurrence_status" } },
-  { id: "contributors", label: "Contributors", desc: "Workforce quality", rows: (d) => d.workforce?.contributors ?? [],
-    filterCols: { work_type: "work_type", team: "team_id", status: "status" } },
-  { id: "workTypeRollup", label: "Work types", desc: "Per-work-type rollup", rows: (d) => d.workTypeRollup ?? [],
-    filterCols: { work_type: "work_type" } },
+  {
+    id: "teams",
+    label: "Teams",
+    desc: "One row per team",
+    rows: (d) => d.teams ?? [],
+    filterCols: { work_type: "work_type", team: "team_id" },
+  },
+  {
+    id: "escalations",
+    label: "Escalations",
+    desc: "Raw escalation log",
+    rows: (d) => d.escalations ?? [],
+    filterCols: { work_type: "work_type", team: "team_id", severity: "severity", status: "status" },
+  },
+  {
+    id: "patterns",
+    label: "Patterns",
+    desc: "Recurrence patterns",
+    rows: (d) => d.patterns ?? [],
+    filterCols: { work_type: "work_type", status: "recurrence_status" },
+  },
+  {
+    id: "clusters",
+    label: "Clusters",
+    desc: "Semantic clusters",
+    rows: (d) => d.clusters ?? [],
+    filterCols: { work_type: "work_type", status: "recurrence_status" },
+  },
+  {
+    id: "contributors",
+    label: "Contributors",
+    desc: "Workforce quality",
+    rows: (d) => d.workforce?.contributors ?? [],
+    filterCols: { work_type: "work_type", team: "team_id", status: "status" },
+  },
+  {
+    id: "workTypeRollup",
+    label: "Work types",
+    desc: "Per-work-type rollup",
+    rows: (d) => d.workTypeRollup ?? [],
+    filterCols: { work_type: "work_type" },
+  },
 ];
 
 const FILTERS = [
   { key: "work_type", label: "All work types" },
-  { key: "team",      label: "All teams" },
-  { key: "severity",  label: "All severities" },
-  { key: "status",    label: "All statuses" },
+  { key: "team", label: "All teams" },
+  { key: "severity", label: "All severities" },
+  { key: "status", label: "All statuses" },
 ] as const;
 
 // Flatten a cell for display and CSV: arrays join, objects stringify.
@@ -93,7 +128,7 @@ const PAGE_SIZE = 25;
 type FilterKey = (typeof FILTERS)[number]["key"];
 
 function Workbench() {
-  const { data, AUR, densityPreset, scenario, vintage } = useDash();
+  const { data, scenario, vintage } = useDash();
   const [collectionId, setCollectionId] = useState("teams");
   const [filters, setFilters] = useState<Record<string, string | undefined>>({});
   const [sorting, setSorting] = useState<SortingState>([]);
@@ -127,7 +162,9 @@ function Workbench() {
   // Filter before the table so export sees exactly what the table shows.
   const filteredRows = useMemo(() => {
     return allRows.filter((r) =>
-      FILTERS.every(({ key }) => !applied[key] || cellText(r[collection.filterCols[key]!]) === applied[key]),
+      FILTERS.every(
+        ({ key }) => !applied[key] || cellText(r[collection.filterCols[key]!]) === applied[key],
+      ),
     );
   }, [allRows, applied, collection]);
 
@@ -156,7 +193,7 @@ function Workbench() {
     initialState: { pagination: { pageSize: PAGE_SIZE } },
   });
 
-  if (!data) return <Loading AUR={AUR} />;
+  if (!data) return <Loading />;
 
   // A vintage snapshot overrides the scenario, so name what is actually on screen.
   const source = vintage ?? scenario;
@@ -167,70 +204,90 @@ function Workbench() {
 
   return (
     <>
-      <Breadcrumb AUR={AUR} items={[{ label: "Workbench · Audit tables" }]} />
-      <div>
-        <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 10 }}>Analyst Workbench · Audit surface</div>
-        <h1 style={{ fontFamily: aurSerif, fontSize: 36, fontWeight: 400, letterSpacing: -1, margin: 0, lineHeight: 1.1, color: AUR.text }}>The rows behind the numbers.</h1>
-        <p style={{ color: AUR.textDim, fontSize: 14, marginTop: 12, maxWidth: 720, lineHeight: 1.6 }}>
-          The dashboards decide; this page audits. Six collections straight from the payload those dashboards read — sort them, filter them, and export the filtered rows.
-        </p>
-      </div>
+      <PageHead
+        title="The rows behind the numbers"
+        lede="Six collections, straight from the data the dashboards read. Sort them, filter them and export the rows you see."
+      />
 
-      {/* collection tabs */}
-      <div style={{ marginTop: densityPreset.sectionGap, display: "flex", flexDirection: "column", gap: 12 }}>
-        <PillRow
-          AUR={AUR}
+      <div className="so-filters">
+        <Chips
+          label="Collection"
           options={COLLECTIONS.map((c) => c.id)}
           value={collectionId}
-          onChange={(id: string) => { setCollectionId(id); setFilters({}); setSorting([]); }}
-          getLabel={(id: string) => COLLECTIONS.find((c) => c.id === id)!.label}
-          getCount={(id: string) => (data ? COLLECTIONS.find((c) => c.id === id)!.rows(data).length : 0)}
+          onChange={(id) => {
+            setCollectionId(id);
+            setFilters({});
+            setSorting([]);
+          }}
+          getLabel={(id) => COLLECTIONS.find((c) => c.id === id)!.label}
+          getCount={(id) => COLLECTIONS.find((c) => c.id === id)!.rows(data).length}
         />
 
-        {/* cross-cutting filters — rendered only where the collection has the column */}
-        <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" }}>
-          {FILTERS.map(({ key, label }) => {
-            const opts = options[key];
-            if (!opts) return null;
-            return (
-              <select
-                key={key}
-                value={applied[key] ?? ""}
-                onChange={(e) => setFilters((f) => ({ ...f, [key]: e.target.value || undefined }))}
-                style={{
-                  background: AUR.surface, color: applied[key] ? AUR.accent : AUR.textDim,
-                  border: `1px solid ${applied[key] ? AUR.accent + "55" : AUR.border}`,
-                  borderRadius: 999, padding: "6px 12px", fontFamily: aurSans, fontSize: 12, cursor: "pointer",
-                }}
-              >
-                <option value="">{label}</option>
-                {opts.map((v) => (
-                  <option key={v} value={v}>{key === "work_type" ? (WORK_TYPE_LABELS[v] || v) : v}</option>
-                ))}
-              </select>
-            );
-          })}
-          <span style={{ fontFamily: aurMono, fontSize: 11, color: AUR.textFaint }}>
-            {filteredRows.length.toLocaleString("en-US")} of {allRows.length.toLocaleString("en-US")} rows
+        {/* cross-cutting filters, rendered only where the collection has the column */}
+        <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+          {FILTERS.map(
+            ({ key, label }) =>
+              options[key] && (
+                <select
+                  key={key}
+                  aria-label={label.replace("All ", "Filter by ")}
+                  data-on={!!applied[key]}
+                  value={applied[key] ?? ""}
+                  onChange={(e) =>
+                    setFilters((f) => ({ ...f, [key]: e.target.value || undefined }))
+                  }
+                >
+                  <option value="">{label}</option>
+                  {options[key]!.map((v) => (
+                    <option key={v} value={v}>
+                      {key === "work_type" ? WORK_TYPE_LABELS[v] || v : v}
+                    </option>
+                  ))}
+                </select>
+              ),
+          )}
+          <span className="so-meta" aria-live="polite">
+            {filteredRows.length.toLocaleString("en-US")} of{" "}
+            {allRows.length.toLocaleString("en-US")} rows
           </span>
           <div style={{ marginLeft: "auto", display: "flex", gap: 8 }}>
-            <ExportBtn AUR={AUR} disabled={!filteredRows.length} onClick={() => download(`${stamp}.csv`, "text/csv", toCsv(filteredRows, keys))}>⤓ CSV</ExportBtn>
-            <ExportBtn AUR={AUR} disabled={!filteredRows.length} onClick={() => download(`${stamp}.json`, "application/json", JSON.stringify(filteredRows, null, 2))}>⤓ JSON</ExportBtn>
+            <button
+              type="button"
+              className="so-btn"
+              disabled={!filteredRows.length}
+              onClick={() => download(`${stamp}.csv`, "text/csv", toCsv(filteredRows, keys))}
+            >
+              <Download {...ICON} />
+              CSV
+            </button>
+            <button
+              type="button"
+              className="so-btn"
+              disabled={!filteredRows.length}
+              onClick={() =>
+                download(`${stamp}.json`, "application/json", JSON.stringify(filteredRows, null, 2))
+              }
+            >
+              <Download {...ICON} />
+              JSON
+            </button>
           </div>
         </div>
       </div>
 
       {allRows.length === 0 ? (
-        <Panel AUR={AUR} style={{ marginTop: densityPreset.gap, textAlign: "center", padding: "48px 24px" }}>
-          <div style={{ fontFamily: aurSerif, fontSize: 20, color: AUR.text, marginBottom: 6 }}>No rows in this collection</div>
-          <div style={{ fontSize: 13, color: AUR.textDim }}>
-            The current payload has no <span style={{ fontFamily: aurMono }}>{collection.label.toLowerCase()}</span> rows for <span style={{ fontFamily: aurMono }}>{source}</span>.
-          </div>
-        </Panel>
+        <Empty title="No rows in this collection">
+          The {source} data has no {collection.label.toLowerCase()}.
+        </Empty>
       ) : (
-        <Panel AUR={AUR} pad={0} style={{ marginTop: densityPreset.gap, overflow: "hidden" }}>
-          <div style={{ overflowX: "auto" }}>
-            <table style={{ borderCollapse: "collapse", width: "100%", fontSize: 12.5 }}>
+        <div className="so-panel so-table">
+          <div
+            className="so-audit"
+            tabIndex={0}
+            role="region"
+            aria-label={`${collection.label}: ${collection.desc}`}
+          >
+            <table>
               <thead>
                 {table.getHeaderGroups().map((hg) => (
                   <tr key={hg.id}>
@@ -239,16 +296,18 @@ function Workbench() {
                       return (
                         <th
                           key={h.id}
-                          onClick={h.column.getToggleSortingHandler()}
-                          style={{
-                            position: "sticky", top: 0, textAlign: "left", cursor: "pointer", whiteSpace: "nowrap",
-                            padding: "10px 14px", background: AUR.surfaceHi, color: dir ? AUR.accent : AUR.textFaint,
-                            fontFamily: aurMono, fontSize: 10, letterSpacing: 0.5, textTransform: "uppercase",
-                            borderBottom: `1px solid ${AUR.border}`, userSelect: "none",
-                          }}
+                          aria-sort={
+                            dir === "asc" ? "ascending" : dir === "desc" ? "descending" : undefined
+                          }
                         >
-                          {flexRender(h.column.columnDef.header, h.getContext())}
-                          {dir === "asc" ? " ↑" : dir === "desc" ? " ↓" : ""}
+                          <button type="button" onClick={h.column.getToggleSortingHandler()}>
+                            {flexRender(h.column.columnDef.header, h.getContext())}
+                            {dir === "asc" ? (
+                              <ArrowUp {...ICON} size={12} />
+                            ) : dir === "desc" ? (
+                              <ArrowDown {...ICON} size={12} />
+                            ) : null}
+                          </button>
                         </th>
                       );
                     })}
@@ -259,11 +318,7 @@ function Workbench() {
                 {table.getRowModel().rows.map((row) => (
                   <tr key={row.id}>
                     {row.getVisibleCells().map((cell) => (
-                      <td key={cell.id} style={{
-                        padding: "8px 14px", borderBottom: `1px solid ${AUR.border}`, color: AUR.textDim,
-                        fontFamily: aurMono, fontSize: 11.5, whiteSpace: "nowrap", maxWidth: 380,
-                        overflow: "hidden", textOverflow: "ellipsis", fontVariantNumeric: "tabular-nums",
-                      }}>
+                      <td key={cell.id}>
                         {flexRender(cell.column.columnDef.cell, cell.getContext())}
                       </td>
                     ))}
@@ -272,36 +327,33 @@ function Workbench() {
               </tbody>
             </table>
           </div>
-
           {pageCount > 1 && (
-            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "10px 14px", borderTop: `1px solid ${AUR.border}` }}>
-              <span style={{ fontFamily: aurMono, fontSize: 11, color: AUR.textFaint }}>
+            <div className="so-pager">
+              <span className="so-meta">
                 Page {pageIndex + 1} of {pageCount}
               </span>
               <div style={{ display: "flex", gap: 8 }}>
-                <ExportBtn AUR={AUR} disabled={!table.getCanPreviousPage()} onClick={() => table.previousPage()}>← Prev</ExportBtn>
-                <ExportBtn AUR={AUR} disabled={!table.getCanNextPage()} onClick={() => table.nextPage()}>Next →</ExportBtn>
+                <button
+                  type="button"
+                  className="so-btn"
+                  disabled={!table.getCanPreviousPage()}
+                  onClick={() => table.previousPage()}
+                >
+                  Previous
+                </button>
+                <button
+                  type="button"
+                  className="so-btn"
+                  disabled={!table.getCanNextPage()}
+                  onClick={() => table.nextPage()}
+                >
+                  Next
+                </button>
               </div>
             </div>
           )}
-        </Panel>
+        </div>
       )}
-
-      <div style={{ marginTop: densityPreset.gap, display: "flex", gap: 8, flexWrap: "wrap" }}>
-        <AurChip AUR={AUR}>{collection.desc}</AurChip>
-        <AurChip AUR={AUR}>{vintage ? "Vintage" : "Scenario"} · {source}</AurChip>
-        <AurChip AUR={AUR}>Export = filtered rows</AurChip>
-      </div>
     </>
-  );
-}
-
-function ExportBtn({ children, onClick, disabled, AUR }: any) {
-  return (
-    <button onClick={onClick} disabled={disabled} style={{
-      background: "transparent", border: `1px solid ${AUR.border}`, color: disabled ? AUR.textFaint : AUR.textDim,
-      borderRadius: 999, padding: "6px 13px", fontFamily: aurSans, fontSize: 12,
-      cursor: disabled ? "default" : "pointer", opacity: disabled ? 0.5 : 1, whiteSpace: "nowrap",
-    }}>{children}</button>
   );
 }
