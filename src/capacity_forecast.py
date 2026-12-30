@@ -745,12 +745,16 @@ def classify_sla_forecast_status(row: pd.Series | dict[str, object]) -> str:
     if aged_backlog > max(10, open_backlog * 0.20):
         watch_conditions += 1
         severe_conditions += 1
+    # A severe reading is also a watch reading, so a worse metric can never
+    # produce a safer status than a mildly bad one.
     if pd.notna(sla_adherence) and float(sla_adherence) < 0.85:
         severe_conditions += 1
+        watch_conditions += 1
     elif pd.notna(sla_adherence) and float(sla_adherence) < SLA_TARGET:
         watch_conditions += 1
     if pd.notna(utilization) and float(utilization) > 0.95:
         severe_conditions += 1
+        watch_conditions += 1
     elif pd.notna(utilization) and float(utilization) > HIGH_UTILIZATION:
         watch_conditions += 1
     if pd.notna(high_complexity_share) and float(high_complexity_share) > 0.40:

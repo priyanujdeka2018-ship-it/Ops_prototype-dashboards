@@ -4,9 +4,8 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { zodValidator, fallback } from "@tanstack/zod-adapter";
 import { z } from "zod";
-import { useDash } from "@/dashboards/app-context";
-// @ts-expect-error jsx
-import { AurSection, aurMono, aurSerif, aurSans } from "@/dashboards/atoms.jsx";
+import { ArrowRight } from "lucide-react";
+import { Chips, ICON, PageHead, Panel, Section } from "@/dashboards/atoms";
 // @ts-expect-error jsx
 import { AUDIENCE_LENS } from "@/dashboards/data-utils.jsx";
 
@@ -16,95 +15,120 @@ const search = z.object({
 
 export const Route = createFileRoute("/_dash/about")({
   validateSearch: zodValidator(search),
-  head: () => ({ meta: [
-    { title: "About · Scale Ops Command Center" },
-    { name: "description", content: "Why this dashboard exists, how each role would use it, and what changes for a production deployment." },
-  ]}),
+  head: () => ({
+    meta: [
+      { title: "About · Scale Ops Command Center" },
+      {
+        name: "description",
+        content:
+          "Why this dashboard exists, how each role would use it, and what changes for a production deployment.",
+      },
+    ],
+  }),
   component: About,
 });
 
+const PAGE_NAMES: Record<string, string> = {
+  "/health": "Health",
+  "/patterns": "Patterns",
+  "/clusters": "Clusters",
+  "/workforce": "Workforce",
+  "/capacity": "Capacity",
+  "/about": "About",
+};
+
+const NOTES = [
+  {
+    t: "Data pipeline",
+    b: "The Python pipeline in the repo generates the JSON snapshots. In production, a nightly Airflow DAG would write to object storage with a cached read at the edge, and forecast jobs would run with confidence bands and quality gates.",
+  },
+  {
+    t: "Auth and permissions",
+    b: "This prototype is single-tenant. Production needs SSO and role-based scopes, so a quality lead sees only their region's teams and a workforce planner only their work types.",
+  },
+  {
+    t: "AI scope",
+    b: "Embedding-based clustering of escalation summaries and an LLM-drafted weekly briefing. Risk scores, thresholds and recommendations stay deterministic, with an audit trail on every AI-generated artifact.",
+  },
+  {
+    t: "Performance",
+    b: "Static JSON keeps this prototype instant. Production would use server functions per module, a query cache and preloading on hover.",
+  },
+  {
+    t: "Extensibility",
+    b: "New modules slot in as routes under the same shell. Accent, density and scenario are search params, so any deep link carries its presentation.",
+  },
+  {
+    t: "Failure modes",
+    b: "If a snapshot is missing, fall back to the last known one. If an AI summary fails, show the deterministic table. If a threshold is breached during an incident, escalate through the same briefing channel.",
+  },
+];
+
 function About() {
-  const { AUR, densityPreset } = useDash();
   const { who } = Route.useSearch();
   const navigate = useNavigate({ from: "/about" });
   const active = AUDIENCE_LENS.find((a: any) => a.id === who) || AUDIENCE_LENS[0];
 
   return (
     <>
-      <div style={{ marginBottom: 24 }}>
-        <h1 style={{ fontFamily: aurSerif, fontSize: 40, fontWeight: 400, letterSpacing: -1.2, margin: 0, lineHeight: 1.05, maxWidth: 880, color: AUR.text }}>
-          Built for a 60-day operating view — and for the interview that comes first.
-        </h1>
-        <p style={{ color: AUR.textDim, fontSize: 15, marginTop: 14, maxWidth: 760, lineHeight: 1.6 }}>
-          Five modules, five operating questions. Below: how each role would land here on Monday morning, and how AI augments the job without making decisions for them.
-        </p>
+      <PageHead
+        wide
+        title="How each role would use this on a Monday morning"
+        lede="This is a prototype of a regional ops command center. Pick a role to see where they would start, and how AI supports the job without making decisions for them."
+        aside={
+          <Chips
+            label="Role"
+            options={AUDIENCE_LENS.map((a: any) => a.id)}
+            value={active.id}
+            getLabel={(id) => AUDIENCE_LENS.find((a: any) => a.id === id).title}
+            onChange={(id) => navigate({ search: ((prev: any) => ({ ...prev, who: id })) as any })}
+          />
+        }
+      />
+
+      <div className="so-split">
+        <Panel title={active.title}>
+          <p className="so-lead">{active.blurb.replace(/\.$/, "")}</p>
+          <h3 className="so-h3" style={{ margin: "24px 0 8px" }}>
+            Where AI helps
+          </h3>
+          <p className="so-2">{active.ai_leverage}</p>
+          <h3 className="so-h3" style={{ margin: "24px 0 8px" }}>
+            Where decisions stay human
+          </h3>
+          <ul className="so-2 so-stack" style={{ gap: 4 }}>
+            <li>Risk scoring is deterministic, explainable and reversible</li>
+            <li>The LLM only summarizes, clusters and drafts the briefing</li>
+            <li>Every recommendation names an owner and a metric to watch</li>
+            <li>Nothing fires on its own: a manager opens, reviews and approves</li>
+          </ul>
+        </Panel>
+        <Panel title="First pages to open">
+          <ul>
+            {active.opens.map((to: string) => (
+              <li key={to}>
+                <Link to={to as any} search={((prev: any) => prev) as any} className="so-more">
+                  {PAGE_NAMES[to] ?? to}
+                  <ArrowRight {...ICON} />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Panel>
       </div>
 
-      <AurSection AUR={AUR} density={densityPreset} eyebrow="Audience" title="Switch lens.">
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-          {AUDIENCE_LENS.map((a: any) => (
-            <button key={a.id} onClick={() => navigate({ search: ((prev: any) => ({ ...prev, who: a.id })) as any })}
-              style={{
-                background: who === a.id ? AUR.accent : "transparent",
-                color: who === a.id ? AUR.inkOnAccent : AUR.text,
-                border: `1px solid ${who === a.id ? AUR.accent : AUR.border}`,
-                borderRadius: 999, padding: "8px 18px", fontFamily: aurSans, fontSize: 13, fontWeight: 500, cursor: "pointer",
-              }}
-            >{a.title}</button>
-          ))}
+      <Section title="What changes for a live deployment">
+        <div className="so-panel so-pad">
+          <dl className="so-notes">
+            {NOTES.map((n) => (
+              <div key={n.t}>
+                <dt>{n.t}</dt>
+                <dd>{n.b}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
-      </AurSection>
-
-      <AurSection AUR={AUR} density={densityPreset} eyebrow={active.title} title={active.blurb}>
-        <div style={{ display: "grid", gridTemplateColumns: "1.4fr 1fr", gap: densityPreset.gap }}>
-          <div style={{ background: AUR.surface, border: `1px solid ${AUR.border}`, borderRadius: 14, padding: 24 }}>
-            <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.7, textTransform: "uppercase", marginBottom: 10 }}>How AI lands in production</div>
-            <p style={{ color: AUR.text, fontSize: 14.5, lineHeight: 1.65, margin: 0 }}>{active.ai_leverage}</p>
-
-            <div style={{ marginTop: 24, paddingTop: 20, borderTop: `1px solid ${AUR.border}` }}>
-              <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.textFaint, letterSpacing: 0.7, textTransform: "uppercase", marginBottom: 10 }}>Where decisions stay human</div>
-              <ul style={{ color: AUR.textDim, fontSize: 14, lineHeight: 1.7, paddingLeft: 20, margin: 0 }}>
-                <li>Risk scoring is deterministic, explainable, reversible.</li>
-                <li>LLM scope is bounded: summarization + clustering + briefing draft.</li>
-                <li>Every recommendation names an owner and a watch metric.</li>
-                <li>Nothing auto-fires. Manager opens, reviews, approves.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div style={{ background: AUR.surface, border: `1px solid ${AUR.border}`, borderRadius: 14, padding: 24 }}>
-            <div style={{ fontFamily: aurMono, fontSize: 10.5, color: AUR.accent, letterSpacing: 0.7, textTransform: "uppercase", marginBottom: 10 }}>First clicks for this role</div>
-            <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-              {active.opens.map((to: string) => (
-                <Link key={to} to={to as any} search={((prev:any)=>prev) as any}
-                  style={{ textDecoration: "none", color: AUR.text, padding: "12px 14px", border: `1px solid ${AUR.border}`, borderRadius: 10, display: "flex", justifyContent: "space-between", alignItems: "center" }}
-                >
-                  <span style={{ fontFamily: aurSerif, fontSize: 18 }}>{to}</span>
-                  <span style={{ color: AUR.accent, fontFamily: aurMono, fontSize: 11, letterSpacing: 0.5, textTransform: "uppercase" }}>Open →</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </div>
-      </AurSection>
-
-      <AurSection AUR={AUR} density={densityPreset} eyebrow="Production notes" title="What changes between this prototype and a live deploy.">
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: densityPreset.gap }}>
-          {[
-            { t: "Data pipeline", b: "Python pipeline in the repo generates the JSON snapshots. In production: nightly Airflow DAG → object storage → cached read at the edge. Forecast jobs run with confidence bands and quality gates." },
-            { t: "Auth & permissions", b: "Single-tenant prototype. Production: SSO + role-based scopes so a quality lead sees only their region's teams, a workforce planner sees only their work types." },
-            { t: "AI scope", b: "Embedding-based clustering on escalation summaries (Module B v2) and LLM-drafted weekly briefing. Everything else — risk scores, thresholds, recommendations — stays deterministic. Audit trail on every AI-generated artifact." },
-            { t: "Performance", b: "Static JSON keeps this prototype instant. In production: server functions per module, query cache, intentful preloading on hover so navigating between modules feels free." },
-            { t: "Extensibility", b: "New modules slot in as new routes under the same shell. Theme, density, and scenario are search params, so any deep link carries presentation context." },
-            { t: "Failure modes", b: "Snapshot is missing → fallback to last known. AI summary fails → show the deterministic table. Threshold breach during incident → escalate via the same briefing channel, not a new tool." },
-          ].map((n) => (
-            <div key={n.t} style={{ background: AUR.surface, border: `1px solid ${AUR.border}`, borderRadius: 14, padding: 22 }}>
-              <div style={{ fontFamily: aurSerif, fontSize: 19, color: AUR.text, marginBottom: 8 }}>{n.t}</div>
-              <div style={{ color: AUR.textDim, fontSize: 13.5, lineHeight: 1.6 }}>{n.b}</div>
-            </div>
-          ))}
-        </div>
-      </AurSection>
+      </Section>
     </>
   );
 }

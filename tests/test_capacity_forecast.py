@@ -217,3 +217,41 @@ def test_sla_forecast_status_stable():
         "rework_rate_7d": 0.02,
     }
     assert classify_sla_forecast_status(row) == "SLA likely stable"
+
+
+FORECAST_ORDER = ["SLA likely stable", "SLA watchlist", "SLA at risk", "SLA recovery needed"]
+
+
+def test_sla_forecast_very_low_sla_with_aged_backlog_is_at_risk():
+    """76% SLA with a fully aged queue used to be reported as likely stable."""
+    row = {
+        "new_items_7d": 72,
+        "completed_items_7d": 75,
+        "open_backlog": 216,
+        "aged_backlog_72h": 216,
+        "throughput_gap": 0.43,
+        "sla_adherence_7d": 0.76,
+        "utilization_rate": 0.35,
+        "high_complexity_share": 0.27,
+        "rework_rate_7d": 0.09,
+    }
+    assert classify_sla_forecast_status(row) == "SLA at risk"
+
+
+@pytest.mark.parametrize("metric, worsening", [
+    ("sla_adherence_7d", [0.98, 0.91, 0.86, 0.84, 0.70]),
+    ("utilization_rate", [0.50, 0.91, 0.95, 0.96, 1.20]),
+])
+@pytest.mark.parametrize("aged_backlog", [0, 100])
+def test_sla_forecast_never_improves_as_a_metric_worsens(metric, worsening, aged_backlog):
+    row = {
+        "new_items_7d": 50, "completed_items_7d": 50, "open_backlog": 100,
+        "aged_backlog_72h": aged_backlog, "throughput_gap": 0.0,
+        "sla_adherence_7d": 0.98, "utilization_rate": 0.5,
+        "high_complexity_share": 0.1, "rework_rate_7d": 0.02,
+    }
+    ranks = [
+        FORECAST_ORDER.index(classify_sla_forecast_status({**row, metric: value}))
+        for value in worsening
+    ]
+    assert ranks == sorted(ranks)
